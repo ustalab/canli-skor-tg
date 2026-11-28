@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-11-29T00:35:24+03:00",
+ "generated_at": "2026-11-29T00:54:53+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -9,32 +9,32 @@
  },
  "predictions": [],
  "stats": {
-  "settled": 6208,
-  "pending": 2,
+  "settled": 6209,
+  "pending": 1,
   "void": 611,
   "overall": {
-   "n": 12306,
+   "n": 12308,
    "hits": 6829,
-   "rate": 0.5549,
-   "roi": -0.162,
-   "profit": -1859.74,
-   "roi_n": 11483
+   "rate": 0.5548,
+   "roi": -0.1621,
+   "profit": -1861.74,
+   "roi_n": 11485
   },
   "ms1x2": {
-   "n": 6208,
+   "n": 6209,
    "hits": 3234,
    "rate": 0.5209,
-   "roi": -0.153,
-   "profit": -949.68,
-   "roi_n": 6208
+   "roi": -0.1531,
+   "profit": -950.68,
+   "roi_n": 6209
   },
   "alt_ust": {
-   "n": 6098,
+   "n": 6099,
    "hits": 3595,
-   "rate": 0.5895,
-   "roi": -0.1725,
-   "profit": -910.06,
-   "roi_n": 5275
+   "rate": 0.5894,
+   "roi": -0.1727,
+   "profit": -911.06,
+   "roi_n": 5276
   },
   "korner": {
    "n": 2755,
@@ -82,12 +82,12 @@
    },
    {
     "label": "≥ %65",
-    "n": 165,
+    "n": 166,
     "hits": 115,
-    "rate": 0.697,
-    "roi": -0.0302,
-    "profit": -4.98,
-    "roi_n": 165
+    "rate": 0.6928,
+    "roi": -0.036,
+    "profit": -5.98,
+    "roi_n": 166
    }
   ],
   "model": {
@@ -108,48 +108,48 @@
     "roi_n": 512
    },
    "app": {
-    "n": 368,
+    "n": 369,
     "hits": 238,
-    "rate": 0.6467,
-    "roi": -0.072,
-    "profit": -26.5,
-    "roi_n": 368
+    "rate": 0.645,
+    "roi": -0.0745,
+    "profit": -27.5,
+    "roi_n": 369
    }
   },
   "last7": {
    "ms1x2": {
-    "n": 12,
+    "n": 13,
     "hits": 8,
-    "rate": 0.6667,
-    "roi": -0.2825,
-    "profit": -3.39,
-    "roi_n": 12
+    "rate": 0.6154,
+    "roi": -0.3377,
+    "profit": -4.39,
+    "roi_n": 13
    },
    "alt_ust": {
-    "n": 12,
+    "n": 13,
     "hits": 9,
-    "rate": 0.75,
-    "roi": -0.1258,
-    "profit": -1.51,
-    "roi_n": 12
+    "rate": 0.6923,
+    "roi": -0.1931,
+    "profit": -2.51,
+    "roi_n": 13
    }
   },
   "channel": {
    "ms1x2": {
-    "n": 365,
+    "n": 366,
     "hits": 236,
-    "rate": 0.6466,
-    "roi": -0.07,
-    "profit": -25.56,
-    "roi_n": 365
+    "rate": 0.6448,
+    "roi": -0.0726,
+    "profit": -26.56,
+    "roi_n": 366
    },
    "alt_ust": {
-    "n": 363,
+    "n": 364,
     "hits": 245,
-    "rate": 0.6749,
-    "roi": -0.0797,
-    "profit": -27.4,
-    "roi_n": 344
+    "rate": 0.6731,
+    "roi": -0.0823,
+    "profit": -28.4,
+    "roi_n": 345
    },
    "korner": {
     "n": 256,
@@ -171,6 +171,122 @@
   }
  },
  "history": [
+  {
+   "match_id": 4480780,
+   "iddaa": 3331758,
+   "home": "Sporting Charleroi",
+   "away": "Waasland-Beveren",
+   "league": "Belçika · Pro Lig",
+   "date": "28/11/2026",
+   "kickoff": "22:45",
+   "kickoff_iso": "2026-11-28T22:45:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6588,
+   "probs": {
+    "1": 0.6588,
+    "X": 0.1702,
+    "2": 0.171
+   },
+   "odds": {
+    "1": 1.41,
+    "X": 3.8,
+    "2": 4.6,
+    "alt": 1.99,
+    "ust": 1.46
+   },
+   "pick_odd": 1.41,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.7598,
+    "odd": 1.46
+   },
+   "kg_var": 0.6828,
+   "xg": {
+    "home": 2.6606903669724775,
+    "away": 1.324741972477064
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4480780,
+     "iddaa": 3331758,
+     "home": "Sporting Charleroi",
+     "away": "Waasland-Beveren",
+     "league": "Belçika · Pro Lig",
+     "match_date": "28/11/2026",
+     "kickoff": "22:45",
+     "kickoff_ts": 1795895100.0,
+     "pick": "1",
+     "confidence": 0.6588186876347151,
+     "p1": 0.6588186876347151,
+     "px": 0.17017327400572207,
+     "p2": 0.17100803835956285,
+     "odd_1": 1.49,
+     "odd_x": 3.52,
+     "odd_2": 4.26,
+     "pick_odd": 1.49,
+     "au_pick": "Üst",
+     "au_prob": 0.759754383192679,
+     "odd_alt": 1.9,
+     "odd_ust": 1.51,
+     "au_odd": 1.46,
+     "kg_prob": 0.6828129069281156,
+     "model": "app",
+     "source": "oto",
+     "live": 0,
+     "p_over": 0.759754383192679,
+     "factors": "📈 Sıra: 3. vs 11. (18 takım, 28–13 puan) | 🏟 İç saha 1.8 p/m (4 maç) vs dış saha 0.2 p/m (4 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
+     "form_home": "GMGGB",
+     "form_away": "GBMMG",
+     "ppg_home": 2.2,
+     "ppg_away": 1.3,
+     "gf_home": 2.3,
+     "ga_home": 1.4,
+     "gf_away": 1.5,
+     "ga_away": 1.7,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 2.6606903669724775,
+     "xg_away": 1.324741972477064,
+     "kor_exp": 10.0,
+     "kor_line": 10.5,
+     "kor_pick": "Alt",
+     "kor_prob": 0.5788,
+     "kor_odd": 1.48,
+     "kor_src": "model+oran",
+     "kart_exp": 4.5,
+     "kart_line": 4.5,
+     "kart_pick": "Alt",
+     "kart_prob": 0.5406,
+     "kart_odd": null,
+     "kart_src": "model"
+    },
+    "updated_at": 1795895081.9275842
+   },
+   "factors": [
+    "📈 Sıra: 3. vs 11. (18 takım, 28–13 puan)",
+    "🏟 İç saha 1.8 p/m (4 maç) vs dış saha 0.2 p/m (4 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": null,
+   "cards": null,
+   "status": "bitti",
+   "live": null,
+   "result": {
+    "score": "0-0",
+    "outcome": "X",
+    "hit_1x2": false,
+    "hit_au": false
+   }
+  },
   {
    "match_id": 4481607,
    "iddaa": 3331469,
@@ -2985,105 +3101,6 @@
     "outcome": "1",
     "hit_1x2": true,
     "hit_au": false
-   }
-  },
-  {
-   "match_id": 4492369,
-   "iddaa": 3279475,
-   "home": "Atletico Madrid",
-   "away": "Barcelona",
-   "league": "İspanya · LaLiga",
-   "date": "08/11/2026",
-   "kickoff": "23:00",
-   "kickoff_iso": "2026-11-08T23:00:00+03:00",
-   "pick": "2",
-   "pick_label": "MS 2 (dep)",
-   "confidence": 0.4182,
-   "probs": {
-    "1": 0.3263,
-    "X": 0.2021,
-    "2": 0.4716
-   },
-   "odds": {
-    "1": 3.22,
-    "X": 3.89,
-    "2": 1.61,
-    "alt": 2.99,
-    "ust": 1.17
-   },
-   "pick_odd": 1.61,
-   "alt_ust": {
-    "pick": "Üst",
-    "p_over": 0.7146,
-    "odd": 1.17
-   },
-   "kg_var": 0.686,
-   "xg": {
-    "home": 1.71,
-    "away": 1.82
-   },
-   "form": {
-    "home": {
-     "last5": "GBGGM",
-     "ppg": 2.5,
-     "gf": 1.8,
-     "ga": 0.5,
-     "n": 10
-    },
-    "away": {
-     "last5": "GMMGG",
-     "ppg": 2.4,
-     "gf": 3.8,
-     "ga": 1.5,
-     "n": 10
-    }
-   },
-   "model": "form",
-   "source": "oto",
-   "model_label": "Maçkolik form + oran",
-   "data_status": "hazır",
-   "first_published": false,
-   "publication_basis": "latest_model",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": null,
-   "factors": [
-    "📊 H2H son 5 (ev açısından): 1G 0B 4M",
-    "⚽ H2H gol ort. 3.0",
-    "📈 Sıra: 3. vs 1. (20 takım, 28–30 puan)",
-    "🏟 İç saha 2.4 p/m (5 maç) vs dış saha 2.4 p/m (5 maç)",
-    "🚑 Eksik: ev 1 (1 sakat) · dep 5 (5 sakat)"
-   ],
-   "corners": {
-    "expected": 9.5,
-    "line": 10.5,
-    "pick": "Alt",
-    "prob": 0.6381,
-    "odd": 1.49,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 6,
-    "hit": true
-   },
-   "cards": {
-    "expected": 4.7,
-    "line": 4.5,
-    "pick": "Alt",
-    "prob": 0.516,
-    "odd": 1.85,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 5,
-    "hit": false
-   },
-   "status": "bitti",
-   "live": null,
-   "result": {
-    "score": "1-2",
-    "outcome": "2",
-    "hit_1x2": true,
-    "hit_au": true
    }
   }
  ],
