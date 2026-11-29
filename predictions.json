@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-11-29T20:24:29+03:00",
+ "generated_at": "2026-11-29T20:35:08+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -257,7 +257,7 @@
    },
    "status": "canli",
    "live": {
-    "minute": "60",
+    "minute": "71",
     "score": "2-0"
    },
    "result": null
@@ -395,7 +395,7 @@
    },
    "status": "canli",
    "live": {
-    "minute": "24",
+    "minute": "34",
     "score": "2-0"
    },
    "result": null
@@ -418,13 +418,13 @@
     "2": 0.1672
    },
    "odds": {
-    "1": 1.11,
-    "X": 6.32,
-    "2": 7.6,
+    "1": 1.14,
+    "X": 6.15,
+    "2": 7.05,
     "alt": 4.34,
     "ust": 1.0
    },
-   "pick_odd": 1.11,
+   "pick_odd": 1.14,
    "alt_ust": {
     "pick": "Üst",
     "p_over": 0.7982,
