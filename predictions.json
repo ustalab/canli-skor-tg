@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-11-29T17:35:09+03:00",
+ "generated_at": "2026-11-29T17:54:44+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -117,7 +117,7 @@
    "cards": null,
    "status": "canli",
    "live": {
-    "minute": "31",
+    "minute": "45",
     "score": "0-1"
    },
    "result": null
@@ -180,21 +180,21 @@
      "p1": 0.6200475155216396,
      "px": 0.19085265888152397,
      "p2": 0.18909982559683633,
-     "odd_1": 1.08,
-     "odd_x": 5.77,
-     "odd_2": 10.8,
-     "pick_odd": 1.08,
+     "odd_1": 1.09,
+     "odd_x": 5.73,
+     "odd_2": 10.5,
+     "pick_odd": 1.09,
      "au_pick": "Üst",
      "au_prob": 0.6877802238164181,
-     "odd_alt": 2.15,
+     "odd_alt": 2.16,
      "odd_ust": 1.38,
      "au_odd": 1.38,
      "kg_prob": 0.6364678144056316,
      "model": "app",
-     "source": "kanal",
+     "source": "oto",
      "live": 0,
      "p_over": 0.6877802238164181,
-     "factors": "📊 H2H son 5 (ev açısından): 5G 0B 0M | ⚽ H2H gol ort. 3.4 | 📈 Sıra: 6. vs 12. (18 takım, 20–14 puan) | 🏟 İç saha 1.8 p/m (4 maç) vs dış saha 1.0 p/m (5 maç) | 🚑 Eksik: ev 3 (3 sakat) · dep 2 (2 sakat)",
+     "factors": "📊 H2H son 5 (ev açısından): 5G 0B 0M | ⚽ H2H gol ort. 3.4 | 📈 Sıra: 6. vs 12. (18 takım, 20–14 puan) | 🏟 İç saha 1.8 p/m (4 maç) vs dış saha 1.0 p/m (5 maç) | 🚑 Eksik: ev 4 (4 sakat) · dep 2 (2 sakat)",
      "form_home": "MGGBG",
      "form_away": "GGMMM",
      "ppg_home": 1.7,
@@ -220,7 +220,7 @@
      "kart_odd": null,
      "kart_src": "model"
     },
-    "updated_at": 1795944067.1340013
+    "updated_at": 1795963111.812101
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 5G 0B 0M",
