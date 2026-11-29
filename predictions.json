@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-11-29T18:35:12+03:00",
+ "generated_at": "2026-11-29T18:55:33+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -117,7 +117,7 @@
    "cards": null,
    "status": "canli",
    "live": {
-    "minute": "71",
+    "minute": "90",
     "score": "0-1"
    },
    "result": null
@@ -181,8 +181,8 @@
      "px": 0.19085265888152397,
      "p2": 0.18909982559683633,
      "odd_1": 1.09,
-     "odd_x": 5.73,
-     "odd_2": 10.5,
+     "odd_x": 5.66,
+     "odd_2": 10.05,
      "pick_odd": 1.09,
      "au_pick": "Üst",
      "au_prob": 0.6877802238164181,
@@ -220,7 +220,7 @@
      "kart_odd": null,
      "kart_src": "model"
     },
-    "updated_at": 1795964970.726596
+    "updated_at": 1795967452.6966565
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 5G 0B 0M",
@@ -315,18 +315,18 @@
      "p1": 0.663946720565327,
      "px": 0.17155967584395643,
      "p2": 0.1644936035907166,
-     "odd_1": 1.06,
-     "odd_x": 6.65,
-     "odd_2": 10.45,
-     "pick_odd": 1.06,
+     "odd_1": 1.09,
+     "odd_x": 6.22,
+     "odd_2": 8.85,
+     "pick_odd": 1.09,
      "au_pick": "Üst",
      "au_prob": 0.7396413912946151,
-     "odd_alt": 2.92,
-     "odd_ust": 1.18,
+     "odd_alt": 3.04,
+     "odd_ust": 1.16,
      "au_odd": 1.18,
      "kg_prob": 0.6610377955153356,
      "model": "app",
-     "source": "kanal",
+     "source": "oto",
      "live": 0,
      "p_over": 0.7396413912946151,
      "factors": "📊 H2H son 5 (ev açısından): 4G 1B 0M | ⚽ H2H gol ort. 3.0 | 📈 Sıra: 3. vs 14. (20 takım, 30–10 puan) | 🏟 İç saha 2.4 p/m (5 maç) vs dış saha 0.2 p/m (4 maç) | 🚑 Eksik: ev 2 (2 sakat) · dep 3 (3 sakat)",
@@ -345,17 +345,17 @@
      "kor_exp": 9.9,
      "kor_line": 9.5,
      "kor_pick": "Üst",
-     "kor_prob": 0.5175,
-     "kor_odd": 1.59,
+     "kor_prob": 0.5203,
+     "kor_odd": 1.58,
      "kor_src": "model+oran",
-     "kart_exp": 3.6,
-     "kart_line": 3.5,
-     "kart_pick": "Alt",
-     "kart_prob": 0.5427,
-     "kart_odd": 1.37,
+     "kart_exp": 3.5,
+     "kart_line": 2.5,
+     "kart_pick": "Üst",
+     "kart_prob": 0.6266,
+     "kart_odd": 1.45,
      "kart_src": "model+oran"
     },
-    "updated_at": 1795944067.137442
+    "updated_at": 1795967452.7023122
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 4G 1B 0M",
