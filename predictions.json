@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-11-29T22:24:54+03:00",
+ "generated_at": "2026-11-29T22:36:13+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -481,7 +481,7 @@
    },
    "status": "canli",
    "live": {
-    "minute": "49",
+    "minute": "60",
     "score": "4-0"
    },
    "result": null
