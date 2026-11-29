@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-11-29T20:05:54+03:00",
+ "generated_at": "2026-11-29T20:24:29+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -257,8 +257,8 @@
    },
    "status": "canli",
    "live": {
-    "minute": "IY",
-    "score": "0-0"
+    "minute": "60",
+    "score": "2-0"
    },
    "result": null
   },
@@ -395,15 +395,94 @@
    },
    "status": "canli",
    "live": {
-    "minute": "5",
-    "score": "0-0"
+    "minute": "24",
+    "score": "2-0"
    },
+   "result": null
+  },
+  {
+   "match_id": 4428367,
+   "iddaa": 3336691,
+   "home": "Viking",
+   "away": "Valerenga",
+   "league": "Norveç · Eliteserien",
+   "date": "29/11/2026",
+   "kickoff": "21:15",
+   "kickoff_iso": "2026-11-29T21:15:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6717,
+   "probs": {
+    "1": 0.6717,
+    "X": 0.1611,
+    "2": 0.1672
+   },
+   "odds": {
+    "1": 1.11,
+    "X": 6.32,
+    "2": 7.6,
+    "alt": 4.34,
+    "ust": 1.0
+   },
+   "pick_odd": 1.11,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.7982,
+    "odd": 1.0
+   },
+   "kg_var": 0.7134,
+   "xg": {
+    "home": 2.8492807633766546,
+    "away": 1.4158254302774853
+   },
+   "form": null,
+   "model": "app",
+   "source": "oto",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": false,
+   "publication_basis": "latest_model",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": null,
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 1G 1B 3M",
+    "⚽ H2H gol ort. 4.2",
+    "📈 Sıra: 2. vs 8. (16 takım, 62–32 puan)",
+    "🏟 İç saha 2.6 p/m (5 maç) vs dış saha 1.0 p/m (6 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": {
+    "expected": 12.0,
+    "line": 11.5,
+    "pick": "Üst",
+    "prob": 0.5222,
+    "odd": 1.56,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "cards": {
+    "expected": 4.4,
+    "line": 4.5,
+    "pick": "Alt",
+    "prob": 0.5571,
+    "odd": null,
+    "source": "model",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "status": "bekliyor",
+   "live": null,
    "result": null
   }
  ],
  "stats": {
   "settled": 6211,
-  "pending": 2,
+  "pending": 3,
   "void": 611,
   "overall": {
    "n": 12312,
