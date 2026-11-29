@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-11-29T21:14:29+03:00",
+ "generated_at": "2026-11-29T21:34:33+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -240,8 +240,8 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 11,
+    "hit": true
    },
    "cards": {
     "expected": 4.1,
@@ -252,8 +252,8 @@
     "source": "model",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 1,
+    "hit": true
    },
    "status": "bitti",
    "live": null,
@@ -397,7 +397,7 @@
    },
    "status": "canli",
    "live": {
-    "minute": "53",
+    "minute": "73",
     "score": "3-0"
    },
    "result": null
@@ -477,8 +477,11 @@
     "actual": null,
     "hit": null
    },
-   "status": "bekliyor",
-   "live": null,
+   "status": "canli",
+   "live": {
+    "minute": "19",
+    "score": "1-0"
+   },
    "result": null
   }
  ],
@@ -511,17 +514,17 @@
    "roi_n": 5279
   },
   "korner": {
-   "n": 2755,
-   "hits": 1498,
-   "rate": 0.5437,
-   "roi": -0.1233,
-   "profit": -123.63,
-   "roi_n": 1003
+   "n": 2756,
+   "hits": 1499,
+   "rate": 0.5439,
+   "roi": -0.1226,
+   "profit": -123.07,
+   "roi_n": 1004
   },
   "kart": {
-   "n": 1779,
-   "hits": 971,
-   "rate": 0.5458,
+   "n": 1780,
+   "hits": 972,
+   "rate": 0.5461,
    "roi": -0.1849,
    "profit": -112.43,
    "roi_n": 608
@@ -626,17 +629,17 @@
     "roi_n": 348
    },
    "korner": {
-    "n": 256,
-    "hits": 139,
-    "rate": 0.543,
-    "roi": -0.1522,
-    "profit": -31.66,
-    "roi_n": 208
+    "n": 257,
+    "hits": 140,
+    "rate": 0.5447,
+    "roi": -0.1488,
+    "profit": -31.1,
+    "roi_n": 209
    },
    "kart": {
-    "n": 236,
-    "hits": 125,
-    "rate": 0.5297,
+    "n": 237,
+    "hits": 126,
+    "rate": 0.5316,
     "roi": -0.157,
     "profit": -23.08,
     "roi_n": 147
@@ -761,8 +764,8 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 11,
+    "hit": true
    },
    "cards": {
     "expected": 4.1,
@@ -773,8 +776,8 @@
     "source": "model",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 1,
+    "hit": true
    },
    "status": "bitti",
    "live": null,
