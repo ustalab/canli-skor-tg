@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-01T23:35:15+03:00",
+ "generated_at": "2026-12-02T00:24:29+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -3183,7 +3183,7 @@
   }
  ],
  "simulation": {
-  "day": "2026-12-01",
+  "day": "2026-12-02",
   "runs": 10000,
   "model": "Bağımsız Poisson; seçimdeki aynı gol beklentileri",
   "assumption": "Maçlar bağımsız varsayılır. Kupon yalnız MS 1X2 seçimlerini içerir; garanti değildir.",
