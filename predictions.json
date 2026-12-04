@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-04T21:55:51+03:00",
+ "generated_at": "2026-12-04T22:24:50+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -67,12 +67,12 @@
      "px": 0.1564086354055235,
      "p2": 0.13554594908102557,
      "odd_1": 1.0,
-     "odd_x": 7.72,
-     "odd_2": 11.05,
+     "odd_x": 7.28,
+     "odd_2": 10.1,
      "pick_odd": 1.0,
      "au_pick": "Üst",
      "au_prob": 0.7520999599551131,
-     "odd_alt": 4.2,
+     "odd_alt": 4.05,
      "odd_ust": 1.0,
      "au_odd": 1.0,
      "kg_prob": 0.6457735046569326,
@@ -106,7 +106,7 @@
      "kart_odd": 1.56,
      "kart_src": "model+oran"
     },
-    "updated_at": 1796410529.0222764
+    "updated_at": 1796412308.810739
    },
    "factors": [
     "📊 H2H son 4 (ev açısından): 4G 0B 0M",
