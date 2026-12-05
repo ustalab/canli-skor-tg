@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-05T17:34:50+03:00",
+ "generated_at": "2026-12-05T18:04:29+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -235,12 +235,14 @@
    ],
    "corners": null,
    "cards": null,
-   "status": "canli",
-   "live": {
-    "minute": "76",
-    "score": "0-1"
-   },
-   "result": null
+   "status": "bitti",
+   "live": null,
+   "result": {
+    "score": "1-1",
+    "outcome": "X",
+    "hit_1x2": false,
+    "hit_au": false
+   }
   },
   {
    "match_id": 4495531,
@@ -353,8 +355,8 @@
    "cards": null,
    "status": "canli",
    "live": {
-    "minute": "5",
-    "score": "0-1"
+    "minute": "34",
+    "score": "1-1"
    },
    "result": null
   },
@@ -467,7 +469,7 @@
    "cards": null,
    "status": "canli",
    "live": {
-    "minute": "5",
+    "minute": "34",
     "score": "0-1"
    },
    "result": null
@@ -583,8 +585,8 @@
    "cards": null,
    "status": "canli",
    "live": {
-    "minute": "4",
-    "score": "0-0"
+    "minute": "33",
+    "score": "1-0"
    },
    "result": null
   },
@@ -646,10 +648,10 @@
      "p1": 0.20577103106142813,
      "px": 0.17257167979463892,
      "p2": 0.621657289143933,
-     "odd_1": 9.35,
-     "odd_x": 6.0,
-     "odd_2": 1.08,
-     "pick_odd": 1.08,
+     "odd_1": 10.15,
+     "odd_x": 6.24,
+     "odd_2": 1.06,
+     "pick_odd": 1.06,
      "au_pick": "Üst",
      "au_prob": 0.8059444945862274,
      "odd_alt": 2.64,
@@ -657,10 +659,10 @@
      "au_odd": 1.22,
      "kg_prob": 0.7432256706672319,
      "model": "app",
-     "source": "kanal",
+     "source": "oto",
      "live": 0,
      "p_over": 0.8059444945862274,
-     "factors": "📊 H2H son 5 (ev açısından): 0G 2B 3M | ⚽ H2H gol ort. 3.2 | 📈 Sıra: 18. vs 6. (18 takım, 4–26 puan) | 🏟 İç saha 0.5 p/m (4 maç) vs dış saha 1.0 p/m (4 maç) | 🚑 Eksik: ev 3 (2 sakat, 1 cezalı) · dep 5 (5 sakat)",
+     "factors": "📊 H2H son 5 (ev açısından): 0G 2B 3M | ⚽ H2H gol ort. 3.2 | 📈 Sıra: 18. vs 6. (18 takım, 4–26 puan) | 🏟 İç saha 0.5 p/m (4 maç) vs dış saha 1.0 p/m (4 maç) | 🚑 Eksik: ev 3 (3 sakat) · dep 6 (6 sakat)",
      "form_home": "MBMBB",
      "form_away": "MMMMB",
      "ppg_home": 0.6,
@@ -672,9 +674,21 @@
      "n_home": 10,
      "n_away": 10,
      "xg_home": 1.5809858267716534,
-     "xg_away": 2.7455018832873166
+     "xg_away": 2.7455018832873166,
+     "kor_exp": 10.1,
+     "kor_line": 10.5,
+     "kor_pick": "Alt",
+     "kor_prob": 0.57,
+     "kor_odd": 1.6,
+     "kor_src": "model+oran",
+     "kart_exp": 3.4,
+     "kart_line": 2.5,
+     "kart_pick": "Üst",
+     "kart_prob": 0.6247,
+     "kart_odd": 1.4,
+     "kart_src": "model+oran"
     },
-    "updated_at": 1796461505.907811
+    "updated_at": 1796482295.3307805
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 0G 2B 3M",
@@ -791,32 +805,32 @@
   }
  ],
  "stats": {
-  "settled": 6216,
-  "pending": 6,
+  "settled": 6217,
+  "pending": 5,
   "void": 611,
   "overall": {
-   "n": 12322,
+   "n": 12324,
    "hits": 6837,
-   "rate": 0.5549,
-   "roi": -0.1623,
-   "profit": -1866.71,
-   "roi_n": 11499
+   "rate": 0.5548,
+   "roi": -0.1625,
+   "profit": -1868.71,
+   "roi_n": 11501
   },
   "ms1x2": {
-   "n": 6216,
+   "n": 6217,
    "hits": 3238,
-   "rate": 0.5209,
-   "roi": -0.1534,
-   "profit": -953.42,
-   "roi_n": 6216
+   "rate": 0.5208,
+   "roi": -0.1535,
+   "profit": -954.42,
+   "roi_n": 6217
   },
   "alt_ust": {
-   "n": 6106,
+   "n": 6107,
    "hits": 3599,
-   "rate": 0.5894,
-   "roi": -0.1729,
-   "profit": -913.29,
-   "roi_n": 5283
+   "rate": 0.5893,
+   "roi": -0.173,
+   "profit": -914.29,
+   "roi_n": 5284
   },
   "korner": {
    "n": 2759,
@@ -855,12 +869,12 @@
    },
    {
     "label": "%55–65",
-    "n": 607,
+    "n": 608,
     "hits": 443,
-    "rate": 0.7298,
-    "roi": -0.1324,
-    "profit": -80.37,
-    "roi_n": 607
+    "rate": 0.7286,
+    "roi": -0.1338,
+    "profit": -81.37,
+    "roi_n": 608
    },
    {
     "label": "≥ %65",
@@ -890,48 +904,48 @@
     "roi_n": 512
    },
    "app": {
-    "n": 376,
+    "n": 377,
     "hits": 242,
-    "rate": 0.6436,
-    "roi": -0.0804,
-    "profit": -30.24,
-    "roi_n": 376
+    "rate": 0.6419,
+    "roi": -0.0829,
+    "profit": -31.24,
+    "roi_n": 377
    }
   },
   "last7": {
    "ms1x2": {
     "n": 10,
-    "hits": 6,
-    "rate": 0.6,
-    "roi": -0.366,
-    "profit": -3.66,
+    "hits": 5,
+    "rate": 0.5,
+    "roi": -0.466,
+    "profit": -4.66,
     "roi_n": 10
    },
    "alt_ust": {
     "n": 10,
-    "hits": 6,
-    "rate": 0.6,
-    "roi": -0.313,
-    "profit": -3.13,
+    "hits": 5,
+    "rate": 0.5,
+    "roi": -0.413,
+    "profit": -4.13,
     "roi_n": 10
    }
   },
   "channel": {
    "ms1x2": {
-    "n": 372,
+    "n": 373,
     "hits": 239,
-    "rate": 0.6425,
-    "roi": -0.0791,
-    "profit": -29.42,
-    "roi_n": 372
+    "rate": 0.6408,
+    "roi": -0.0816,
+    "profit": -30.42,
+    "roi_n": 373
    },
    "alt_ust": {
-    "n": 370,
+    "n": 371,
     "hits": 248,
-    "rate": 0.6703,
-    "roi": -0.0874,
-    "profit": -30.69,
-    "roi_n": 351
+    "rate": 0.6685,
+    "roi": -0.09,
+    "profit": -31.69,
+    "roi_n": 352
    },
    "korner": {
     "n": 259,
@@ -953,6 +967,124 @@
   }
  },
  "history": [
+  {
+   "match_id": 4542773,
+   "iddaa": 3353800,
+   "home": "Amed SK",
+   "away": "Alanyaspor",
+   "league": "Türkiye · Süper Lig",
+   "date": "05/12/2026",
+   "kickoff": "16:00",
+   "kickoff_iso": "2026-12-05T16:00:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6486,
+   "probs": {
+    "1": 0.6486,
+    "X": 0.1865,
+    "2": 0.1649
+   },
+   "odds": {
+    "1": 1.38,
+    "X": 3.7,
+    "2": 4.87,
+    "alt": 1.79,
+    "ust": 1.55
+   },
+   "pick_odd": 1.38,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.6645,
+    "odd": 1.55
+   },
+   "kg_var": 0.6007,
+   "xg": {
+    "home": 2.326776075619296,
+    "away": 1.0954878313776621
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4542773,
+     "iddaa": 3353800,
+     "home": "Amed SK",
+     "away": "Alanyaspor",
+     "league": "Türkiye · Süper Lig",
+     "match_date": "05/12/2026",
+     "kickoff": "16:00",
+     "kickoff_ts": 1796475600.0,
+     "pick": "1",
+     "confidence": 0.6485599624891402,
+     "p1": 0.6485599624891402,
+     "px": 0.1865154884554774,
+     "p2": 0.16492454905538245,
+     "odd_1": 1.4,
+     "odd_x": 3.64,
+     "odd_2": 4.71,
+     "pick_odd": 1.4,
+     "au_pick": "Üst",
+     "au_prob": 0.6645350774747002,
+     "odd_alt": 1.87,
+     "odd_ust": 1.5,
+     "au_odd": 1.55,
+     "kg_prob": 0.6006520855686172,
+     "model": "app",
+     "source": "oto",
+     "live": 0,
+     "p_over": 0.6645350774747002,
+     "factors": "📊 H2H son 5 (ev açısından): 0G 1B 4M | ⚽ H2H gol ort. 2.6 | 📈 Sıra: 4. vs 14. (18 takım, 26–12 puan) | 🏟 İç saha 2.4 p/m (5 maç) vs dış saha 0.8 p/m (4 maç) | 🚑 Eksik: ev 3 (3 sakat) · dep 0",
+     "form_home": "GMMGG",
+     "form_away": "MMMMG",
+     "ppg_home": 1.9,
+     "ppg_away": 1.0,
+     "gf_home": 2.1,
+     "ga_home": 1.7,
+     "gf_away": 1.3,
+     "ga_away": 1.7,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 2.326776075619296,
+     "xg_away": 1.0954878313776621,
+     "kor_exp": 8.8,
+     "kor_line": 8.5,
+     "kor_pick": "Üst",
+     "kor_prob": 0.5039,
+     "kor_odd": 1.46,
+     "kor_src": "model+oran",
+     "kart_exp": 5.1,
+     "kart_line": 5.5,
+     "kart_pick": "Alt",
+     "kart_prob": 0.5959,
+     "kart_odd": null,
+     "kart_src": "model"
+    },
+    "updated_at": 1796473486.0871348
+   },
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 0G 1B 4M",
+    "⚽ H2H gol ort. 2.6",
+    "📈 Sıra: 4. vs 14. (18 takım, 26–12 puan)",
+    "🏟 İç saha 2.4 p/m (5 maç) vs dış saha 0.8 p/m (4 maç)",
+    "🚑 Eksik: ev 3 (3 sakat) · dep 0"
+   ],
+   "corners": null,
+   "cards": null,
+   "status": "bitti",
+   "live": null,
+   "result": {
+    "score": "1-1",
+    "outcome": "X",
+    "hit_1x2": false,
+    "hit_au": false
+   }
+  },
   {
    "match_id": 4488902,
    "iddaa": 3353585,
@@ -3855,146 +3987,6 @@
     "outcome": "1",
     "hit_1x2": true,
     "hit_au": false
-   }
-  },
-  {
-   "match_id": 4481940,
-   "iddaa": 3309639,
-   "home": "Volendam",
-   "away": "Ajax II",
-   "league": "Hollanda · Eerste Divisie",
-   "date": "20/11/2026",
-   "kickoff": "22:00",
-   "kickoff_iso": "2026-11-20T22:00:00+03:00",
-   "pick": "1",
-   "pick_label": "MS 1 (ev)",
-   "confidence": 0.6094,
-   "probs": {
-    "1": 0.6094,
-    "X": 0.1786,
-    "2": 0.212
-   },
-   "odds": {
-    "1": 1.57,
-    "X": 3.81,
-    "2": 2.99,
-    "alt": 3.24,
-    "ust": 1.08
-   },
-   "pick_odd": 1.57,
-   "alt_ust": {
-    "pick": "Üst",
-    "p_over": 0.7852,
-    "odd": 1.08
-   },
-   "kg_var": 0.7286,
-   "xg": {
-    "home": 2.6272619738689134,
-    "away": 1.5386199384515713
-   },
-   "form": null,
-   "model": "app",
-   "source": "kanal",
-   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
-   "data_status": "hazır",
-   "first_published": true,
-   "publication_basis": "first_published",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": {
-    "record": {
-     "match_id": 4481940,
-     "iddaa": 3309639,
-     "home": "Volendam",
-     "away": "Ajax II",
-     "league": "Hollanda · Eerste Divisie",
-     "match_date": "20/11/2026",
-     "kickoff": "22:00",
-     "kickoff_ts": 1795201200.0,
-     "pick": "1",
-     "confidence": 0.6093618055644768,
-     "p1": 0.6093618055644768,
-     "px": 0.1785904045436068,
-     "p2": 0.21204778989191647,
-     "odd_1": 1.57,
-     "odd_x": 3.81,
-     "odd_2": 2.99,
-     "pick_odd": 1.57,
-     "au_pick": "Üst",
-     "au_prob": 0.7852090585043122,
-     "odd_alt": 3.24,
-     "odd_ust": 1.08,
-     "au_odd": 1.08,
-     "kg_prob": 0.7285627749259667,
-     "model": "app",
-     "source": "oto",
-     "live": 0,
-     "p_over": 0.7852090585043122,
-     "factors": "📊 H2H son 5 (ev açısından): 4G 1B 0M | ⚽ H2H gol ort. 4.4 | 📈 Sıra: 8. vs 15. (20 takım, 22–16 puan) | 🏟 İç saha 2.2 p/m (4 maç) vs dış saha 1.6 p/m (5 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
-     "form_home": "GMMGM",
-     "form_away": "MGBBG",
-     "ppg_home": 1.3,
-     "ppg_away": 1.3,
-     "gf_home": 2.1,
-     "ga_home": 2.2,
-     "gf_away": 1.2,
-     "ga_away": 1.7,
-     "n_home": 10,
-     "n_away": 10,
-     "xg_home": 2.6272619738689134,
-     "xg_away": 1.5386199384515713,
-     "kor_exp": 10.9,
-     "kor_line": 10.5,
-     "kor_pick": "Üst",
-     "kor_prob": 0.5203,
-     "kor_odd": null,
-     "kor_src": "model",
-     "kart_exp": 3.7,
-     "kart_line": 3.5,
-     "kart_pick": "Alt",
-     "kart_prob": 0.5234,
-     "kart_odd": null,
-     "kart_src": "model"
-    },
-    "updated_at": 1795200955.1946778
-   },
-   "factors": [
-    "📊 H2H son 5 (ev açısından): 4G 1B 0M",
-    "⚽ H2H gol ort. 4.4",
-    "📈 Sıra: 8. vs 15. (20 takım, 22–16 puan)",
-    "🏟 İç saha 2.2 p/m (4 maç) vs dış saha 1.6 p/m (5 maç)",
-    "🚑 Eksik: kayıtlı sakat/cezalı yok"
-   ],
-   "corners": {
-    "expected": 10.9,
-    "line": 10.5,
-    "pick": "Üst",
-    "prob": 0.5203,
-    "odd": null,
-    "source": "model",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 17,
-    "hit": true
-   },
-   "cards": {
-    "expected": 3.7,
-    "line": 3.5,
-    "pick": "Alt",
-    "prob": 0.5234,
-    "odd": null,
-    "source": "model",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 4,
-    "hit": false
-   },
-   "status": "bitti",
-   "live": null,
-   "result": {
-    "score": "1-2",
-    "outcome": "2",
-    "hit_1x2": false,
-    "hit_au": true
    }
   }
  ],
