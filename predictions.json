@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-05T15:04:29+03:00",
+ "generated_at": "2026-12-05T15:36:50+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -66,13 +66,13 @@
      "p1": 0.6304558566337976,
      "px": 0.19365884358842503,
      "p2": 0.17588529977777742,
-     "odd_1": 1.1,
-     "odd_x": 5.68,
-     "odd_2": 8.96,
-     "pick_odd": 1.1,
+     "odd_1": 1.11,
+     "odd_x": 5.5,
+     "odd_2": 8.62,
+     "pick_odd": 1.11,
      "au_pick": "Üst",
      "au_prob": 0.6504061496877663,
-     "odd_alt": 2.43,
+     "odd_alt": 2.42,
      "odd_ust": 1.27,
      "au_odd": 1.25,
      "kg_prob": 0.5980757761886794,
@@ -93,20 +93,20 @@
      "n_away": 10,
      "xg_home": 2.243689613612194,
      "xg_away": 1.1057525700106343,
-     "kor_exp": 10.8,
-     "kor_line": 10.5,
-     "kor_pick": "Üst",
-     "kor_prob": 0.5063,
-     "kor_odd": 1.49,
+     "kor_exp": 11.0,
+     "kor_line": 11.5,
+     "kor_pick": "Alt",
+     "kor_prob": 0.5778,
+     "kor_odd": 1.53,
      "kor_src": "model+oran",
      "kart_exp": 4.0,
      "kart_line": 3.5,
      "kart_pick": "Üst",
-     "kart_prob": 0.5364,
-     "kart_odd": 1.55,
+     "kart_prob": 0.5421,
+     "kart_odd": 1.49,
      "kart_src": "model+oran"
     },
-    "updated_at": 1796472250.4433885
+    "updated_at": 1796473486.083975
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 3G 0B 2M",
@@ -117,8 +117,11 @@
    ],
    "corners": null,
    "cards": null,
-   "status": "bekliyor",
-   "live": null,
+   "status": "canli",
+   "live": {
+    "minute": "6",
+    "score": "0-1"
+   },
    "result": null
   },
   {
@@ -185,8 +188,8 @@
      "pick_odd": 1.4,
      "au_pick": "Üst",
      "au_prob": 0.6645350774747002,
-     "odd_alt": 1.79,
-     "odd_ust": 1.55,
+     "odd_alt": 1.87,
+     "odd_ust": 1.5,
      "au_odd": 1.55,
      "kg_prob": 0.6006520855686172,
      "model": "app",
@@ -219,7 +222,7 @@
      "kart_odd": null,
      "kart_src": "model"
     },
-    "updated_at": 1796472250.4470303
+    "updated_at": 1796473486.0871348
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 0G 1B 4M",
