@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-05T18:25:37+03:00",
+ "generated_at": "2026-12-05T18:34:29+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -469,7 +469,7 @@
    "cards": null,
    "status": "canli",
    "live": {
-    "minute": "IY",
+    "minute": "46",
     "score": "0-1"
    },
    "result": null
@@ -648,13 +648,13 @@
      "p1": 0.20577103106142813,
      "px": 0.17257167979463892,
      "p2": 0.621657289143933,
-     "odd_1": 10.15,
-     "odd_x": 6.24,
-     "odd_2": 1.06,
-     "pick_odd": 1.06,
+     "odd_1": 10.45,
+     "odd_x": 6.42,
+     "odd_2": 1.05,
+     "pick_odd": 1.05,
      "au_pick": "Üst",
      "au_prob": 0.8059444945862274,
-     "odd_alt": 2.74,
+     "odd_alt": 2.75,
      "odd_ust": 1.19,
      "au_odd": 1.22,
      "kg_prob": 0.7432256706672319,
@@ -688,7 +688,7 @@
      "kart_odd": 1.4,
      "kart_src": "model+oran"
     },
-    "updated_at": 1796483104.0298243
+    "updated_at": 1796484365.811199
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 0G 2B 3M",
@@ -699,8 +699,11 @@
    ],
    "corners": null,
    "cards": null,
-   "status": "bekliyor",
-   "live": null,
+   "status": "canli",
+   "live": {
+    "minute": "2",
+    "score": "0-0"
+   },
    "result": null
   },
   {
