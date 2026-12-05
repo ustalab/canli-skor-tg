@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-05T17:17:02+03:00",
+ "generated_at": "2026-12-05T17:34:50+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -117,12 +117,14 @@
    ],
    "corners": null,
    "cards": null,
-   "status": "canli",
-   "live": {
-    "minute": "84",
-    "score": "0-1"
-   },
-   "result": null
+   "status": "bitti",
+   "live": null,
+   "result": {
+    "score": "1-1",
+    "outcome": "X",
+    "hit_1x2": false,
+    "hit_au": false
+   }
   },
   {
    "match_id": 4542773,
@@ -235,7 +237,7 @@
    "cards": null,
    "status": "canli",
    "live": {
-    "minute": "59",
+    "minute": "76",
     "score": "0-1"
    },
    "result": null
@@ -349,8 +351,11 @@
    ],
    "corners": null,
    "cards": null,
-   "status": "bekliyor",
-   "live": null,
+   "status": "canli",
+   "live": {
+    "minute": "5",
+    "score": "0-1"
+   },
    "result": null
   },
   {
@@ -460,8 +465,11 @@
    ],
    "corners": null,
    "cards": null,
-   "status": "bekliyor",
-   "live": null,
+   "status": "canli",
+   "live": {
+    "minute": "5",
+    "score": "0-1"
+   },
    "result": null
   },
   {
@@ -573,8 +581,11 @@
    ],
    "corners": null,
    "cards": null,
-   "status": "bekliyor",
-   "live": null,
+   "status": "canli",
+   "live": {
+    "minute": "4",
+    "score": "0-0"
+   },
    "result": null
   },
   {
@@ -780,32 +791,32 @@
   }
  ],
  "stats": {
-  "settled": 6215,
-  "pending": 7,
+  "settled": 6216,
+  "pending": 6,
   "void": 611,
   "overall": {
-   "n": 12320,
+   "n": 12322,
    "hits": 6837,
-   "rate": 0.555,
-   "roi": -0.1622,
-   "profit": -1864.71,
-   "roi_n": 11497
+   "rate": 0.5549,
+   "roi": -0.1623,
+   "profit": -1866.71,
+   "roi_n": 11499
   },
   "ms1x2": {
-   "n": 6215,
+   "n": 6216,
    "hits": 3238,
-   "rate": 0.521,
-   "roi": -0.1532,
-   "profit": -952.42,
-   "roi_n": 6215
+   "rate": 0.5209,
+   "roi": -0.1534,
+   "profit": -953.42,
+   "roi_n": 6216
   },
   "alt_ust": {
-   "n": 6105,
+   "n": 6106,
    "hits": 3599,
-   "rate": 0.5895,
-   "roi": -0.1727,
-   "profit": -912.29,
-   "roi_n": 5282
+   "rate": 0.5894,
+   "roi": -0.1729,
+   "profit": -913.29,
+   "roi_n": 5283
   },
   "korner": {
    "n": 2759,
@@ -844,12 +855,12 @@
    },
    {
     "label": "%55–65",
-    "n": 606,
+    "n": 607,
     "hits": 443,
-    "rate": 0.731,
-    "roi": -0.131,
-    "profit": -79.37,
-    "roi_n": 606
+    "rate": 0.7298,
+    "roi": -0.1324,
+    "profit": -80.37,
+    "roi_n": 607
    },
    {
     "label": "≥ %65",
@@ -879,48 +890,48 @@
     "roi_n": 512
    },
    "app": {
-    "n": 375,
+    "n": 376,
     "hits": 242,
-    "rate": 0.6453,
-    "roi": -0.078,
-    "profit": -29.24,
-    "roi_n": 375
+    "rate": 0.6436,
+    "roi": -0.0804,
+    "profit": -30.24,
+    "roi_n": 376
    }
   },
   "last7": {
    "ms1x2": {
-    "n": 9,
+    "n": 10,
     "hits": 6,
-    "rate": 0.6667,
-    "roi": -0.2956,
-    "profit": -2.66,
-    "roi_n": 9
+    "rate": 0.6,
+    "roi": -0.366,
+    "profit": -3.66,
+    "roi_n": 10
    },
    "alt_ust": {
-    "n": 9,
+    "n": 10,
     "hits": 6,
-    "rate": 0.6667,
-    "roi": -0.2367,
-    "profit": -2.13,
-    "roi_n": 9
+    "rate": 0.6,
+    "roi": -0.313,
+    "profit": -3.13,
+    "roi_n": 10
    }
   },
   "channel": {
    "ms1x2": {
-    "n": 371,
+    "n": 372,
     "hits": 239,
-    "rate": 0.6442,
-    "roi": -0.0766,
-    "profit": -28.42,
-    "roi_n": 371
+    "rate": 0.6425,
+    "roi": -0.0791,
+    "profit": -29.42,
+    "roi_n": 372
    },
    "alt_ust": {
-    "n": 369,
+    "n": 370,
     "hits": 248,
-    "rate": 0.6721,
-    "roi": -0.0848,
-    "profit": -29.69,
-    "roi_n": 350
+    "rate": 0.6703,
+    "roi": -0.0874,
+    "profit": -30.69,
+    "roi_n": 351
    },
    "korner": {
     "n": 259,
@@ -938,10 +949,128 @@
     "profit": -22.16,
     "roi_n": 149
    },
-   "days": 46
+   "days": 47
   }
  },
  "history": [
+  {
+   "match_id": 4488902,
+   "iddaa": 3353585,
+   "home": "Middlesbrough",
+   "away": "Derby County",
+   "league": "İngiltere · Championship",
+   "date": "05/12/2026",
+   "kickoff": "15:30",
+   "kickoff_iso": "2026-12-05T15:30:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6305,
+   "probs": {
+    "1": 0.6305,
+    "X": 0.1937,
+    "2": 0.1759
+   },
+   "odds": {
+    "1": 1.0,
+    "X": 6.37,
+    "2": 11.25,
+    "alt": 2.5,
+    "ust": 1.25
+   },
+   "pick_odd": 1.0,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.6504,
+    "odd": 1.25
+   },
+   "kg_var": 0.5981,
+   "xg": {
+    "home": 2.243689613612194,
+    "away": 1.1057525700106343
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4488902,
+     "iddaa": 3353585,
+     "home": "Middlesbrough",
+     "away": "Derby County",
+     "league": "İngiltere · Championship",
+     "match_date": "05/12/2026",
+     "kickoff": "15:30",
+     "kickoff_ts": 1796473800.0,
+     "pick": "1",
+     "confidence": 0.6304558566337976,
+     "p1": 0.6304558566337976,
+     "px": 0.19365884358842503,
+     "p2": 0.17588529977777742,
+     "odd_1": 1.11,
+     "odd_x": 5.5,
+     "odd_2": 8.62,
+     "pick_odd": 1.11,
+     "au_pick": "Üst",
+     "au_prob": 0.6504061496877663,
+     "odd_alt": 2.42,
+     "odd_ust": 1.27,
+     "au_odd": 1.25,
+     "kg_prob": 0.5980757761886794,
+     "model": "app",
+     "source": "oto",
+     "live": 0,
+     "p_over": 0.6504061496877663,
+     "factors": "📊 H2H son 5 (ev açısından): 3G 0B 2M | ⚽ H2H gol ort. 2.2 | 📈 Sıra: 1. vs 24. (24 takım, 35–11 puan) | 🏟 İç saha 2.6 p/m (5 maç) vs dış saha 0.2 p/m (5 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
+     "form_home": "MBGGM",
+     "form_away": "MGMMB",
+     "ppg_home": 2.0,
+     "ppg_away": 0.6,
+     "gf_home": 1.8,
+     "ga_home": 1.0,
+     "gf_away": 0.7,
+     "ga_away": 2.1,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 2.243689613612194,
+     "xg_away": 1.1057525700106343,
+     "kor_exp": 11.0,
+     "kor_line": 11.5,
+     "kor_pick": "Alt",
+     "kor_prob": 0.5778,
+     "kor_odd": 1.53,
+     "kor_src": "model+oran",
+     "kart_exp": 4.0,
+     "kart_line": 3.5,
+     "kart_pick": "Üst",
+     "kart_prob": 0.5421,
+     "kart_odd": 1.49,
+     "kart_src": "model+oran"
+    },
+    "updated_at": 1796473486.083975
+   },
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 3G 0B 2M",
+    "⚽ H2H gol ort. 2.2",
+    "📈 Sıra: 1. vs 24. (24 takım, 35–11 puan)",
+    "🏟 İç saha 2.6 p/m (5 maç) vs dış saha 0.2 p/m (5 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": null,
+   "cards": null,
+   "status": "bitti",
+   "live": null,
+   "result": {
+    "score": "1-1",
+    "outcome": "X",
+    "hit_1x2": false,
+    "hit_au": false
+   }
+  },
   {
    "match_id": 4495530,
    "iddaa": 3352427,
@@ -3865,90 +3994,6 @@
     "score": "1-2",
     "outcome": "2",
     "hit_1x2": false,
-    "hit_au": true
-   }
-  },
-  {
-   "match_id": 4444928,
-   "iddaa": 3299190,
-   "home": "Fransa",
-   "away": "Türkiye",
-   "league": "UEFA Uluslar Ligi · A Ligi Grup 1",
-   "date": "15/11/2026",
-   "kickoff": "22:45",
-   "kickoff_iso": "2026-11-15T22:45:00+03:00",
-   "pick": "1",
-   "pick_label": "MS 1 (ev)",
-   "confidence": 0.6115,
-   "probs": {
-    "1": 0.6115,
-    "X": 0.204,
-    "2": 0.1846
-   },
-   "odds": {
-    "1": 1.06,
-    "X": 7.68,
-    "2": 12.1,
-    "alt": 3.5,
-    "ust": 1.11
-   },
-   "pick_odd": 1.06,
-   "alt_ust": {
-    "pick": "Üst",
-    "p_over": 0.616,
-    "odd": 1.11
-   },
-   "kg_var": 0.5777,
-   "xg": {
-    "home": 2.1087000000000002,
-    "away": 1.0716
-   },
-   "form": null,
-   "model": "app",
-   "source": "oto",
-   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
-   "data_status": "hazır",
-   "first_published": false,
-   "publication_basis": "latest_model",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": null,
-   "factors": [
-    "📊 H2H son 5 (ev açısından): 3G 1B 1M",
-    "⚽ H2H gol ort. 2.8",
-    "📈 Sıra: 2. vs 4. (4 takım, 10–0 puan)",
-    "🏟 İç saha 1.7 p/m (6 maç) vs dış saha 0.8 p/m (4 maç)",
-    "🚑 Eksik: ev 10 (9 sakat, 1 diğer) · dep 5 (4 sakat, 1 cezalı)"
-   ],
-   "corners": {
-    "expected": 9.7,
-    "line": 9.5,
-    "pick": "Alt",
-    "prob": 0.5049,
-    "odd": 1.63,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 13,
-    "hit": false
-   },
-   "cards": {
-    "expected": 3.8,
-    "line": 3.5,
-    "pick": "Üst",
-    "prob": 0.5023,
-    "odd": 1.58,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 3,
-    "hit": false
-   },
-   "status": "bitti",
-   "live": null,
-   "result": {
-    "score": "2-1",
-    "outcome": "1",
-    "hit_1x2": true,
     "hit_au": true
    }
   }
