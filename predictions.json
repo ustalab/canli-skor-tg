@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-06T18:23:40+03:00",
+ "generated_at": "2026-12-06T18:35:41+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -352,9 +352,14 @@
    ],
    "corners": null,
    "cards": null,
-   "status": "bekliyor",
+   "status": "bitti",
    "live": null,
-   "result": null
+   "result": {
+    "score": "7-0",
+    "outcome": "1",
+    "hit_1x2": true,
+    "hit_au": true
+   }
   },
   {
    "match_id": 4428379,
@@ -572,32 +577,32 @@
   }
  ],
  "stats": {
-  "settled": 6224,
-  "pending": 3,
+  "settled": 6225,
+  "pending": 2,
   "void": 611,
   "overall": {
-   "n": 12338,
-   "hits": 6844,
-   "rate": 0.5547,
+   "n": 12340,
+   "hits": 6846,
+   "rate": 0.5548,
    "roi": -0.1628,
-   "profit": -1874.81,
-   "roi_n": 11515
+   "profit": -1874.68,
+   "roi_n": 11517
   },
   "ms1x2": {
-   "n": 6224,
-   "hits": 3241,
-   "rate": 0.5207,
-   "roi": -0.154,
-   "profit": -958.19,
-   "roi_n": 6224
+   "n": 6225,
+   "hits": 3242,
+   "rate": 0.5208,
+   "roi": -0.1539,
+   "profit": -958.13,
+   "roi_n": 6225
   },
   "alt_ust": {
-   "n": 6114,
-   "hits": 3603,
-   "rate": 0.5893,
+   "n": 6115,
+   "hits": 3604,
+   "rate": 0.5894,
    "roi": -0.1732,
-   "profit": -916.62,
-   "roi_n": 5291
+   "profit": -916.55,
+   "roi_n": 5292
   },
   "korner": {
    "n": 2759,
@@ -636,12 +641,12 @@
    },
    {
     "label": "%55–65",
-    "n": 610,
-    "hits": 443,
-    "rate": 0.7262,
-    "roi": -0.1367,
-    "profit": -83.37,
-    "roi_n": 610
+    "n": 611,
+    "hits": 444,
+    "rate": 0.7267,
+    "roi": -0.1364,
+    "profit": -83.31,
+    "roi_n": 611
    },
    {
     "label": "≥ %65",
@@ -671,48 +676,48 @@
     "roi_n": 512
    },
    "app": {
-    "n": 384,
-    "hits": 245,
-    "rate": 0.638,
-    "roi": -0.0912,
-    "profit": -35.01,
-    "roi_n": 384
+    "n": 385,
+    "hits": 246,
+    "rate": 0.639,
+    "roi": -0.0908,
+    "profit": -34.95,
+    "roi_n": 385
    }
   },
   "last7": {
    "ms1x2": {
-    "n": 13,
-    "hits": 7,
-    "rate": 0.5385,
-    "roi": -0.4238,
-    "profit": -5.51,
-    "roi_n": 13
+    "n": 14,
+    "hits": 8,
+    "rate": 0.5714,
+    "roi": -0.3893,
+    "profit": -5.45,
+    "roi_n": 14
    },
    "alt_ust": {
-    "n": 13,
-    "hits": 7,
-    "rate": 0.5385,
-    "roi": -0.3623,
-    "profit": -4.71,
-    "roi_n": 13
+    "n": 14,
+    "hits": 8,
+    "rate": 0.5714,
+    "roi": -0.3314,
+    "profit": -4.64,
+    "roi_n": 14
    }
   },
   "channel": {
    "ms1x2": {
-    "n": 380,
-    "hits": 242,
-    "rate": 0.6368,
-    "roi": -0.09,
-    "profit": -34.19,
-    "roi_n": 380
+    "n": 381,
+    "hits": 243,
+    "rate": 0.6378,
+    "roi": -0.0896,
+    "profit": -34.13,
+    "roi_n": 381
    },
    "alt_ust": {
-    "n": 378,
-    "hits": 252,
-    "rate": 0.6667,
-    "roi": -0.0948,
-    "profit": -34.02,
-    "roi_n": 359
+    "n": 379,
+    "hits": 253,
+    "rate": 0.6675,
+    "roi": -0.0943,
+    "profit": -33.95,
+    "roi_n": 360
    },
    "korner": {
     "n": 259,
@@ -734,6 +739,124 @@
   }
  },
  "history": [
+  {
+   "match_id": 4481961,
+   "iddaa": 3347718,
+   "home": "Heracles",
+   "away": "Emmen",
+   "league": "Hollanda · Eerste Divisie",
+   "date": "06/12/2026",
+   "kickoff": "16:30",
+   "kickoff_iso": "2026-12-06T16:30:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6254,
+   "probs": {
+    "1": 0.6254,
+    "X": 0.1753,
+    "2": 0.1993
+   },
+   "odds": {
+    "1": 1.06,
+    "X": 5.72,
+    "2": 7.66,
+    "alt": 3.2,
+    "ust": 1.07
+   },
+   "pick_odd": 1.06,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.7828,
+    "odd": 1.07
+   },
+   "kg_var": 0.72,
+   "xg": {
+    "home": 2.6600354239738686,
+    "away": 1.4879379710634824
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4481961,
+     "iddaa": 3347718,
+     "home": "Heracles",
+     "away": "Emmen",
+     "league": "Hollanda · Eerste Divisie",
+     "match_date": "06/12/2026",
+     "kickoff": "16:30",
+     "kickoff_ts": 1796563800.0,
+     "pick": "1",
+     "confidence": 0.6253989522068675,
+     "p1": 0.6253989522068675,
+     "px": 0.17531202863762563,
+     "p2": 0.199289019155507,
+     "odd_1": 1.0,
+     "odd_x": 6.54,
+     "odd_2": 9.86,
+     "pick_odd": 1.0,
+     "au_pick": "Üst",
+     "au_prob": 0.7827866648717353,
+     "odd_alt": 3.28,
+     "odd_ust": 1.06,
+     "au_odd": 1.07,
+     "kg_prob": 0.7200127932357206,
+     "model": "app",
+     "source": "oto",
+     "live": 0,
+     "p_over": 0.7827866648717353,
+     "factors": "📊 H2H son 5 (ev açısından): 4G 0B 1M | ⚽ H2H gol ort. 3.2 | 📈 Sıra: 1. vs 7. (20 takım, 42–25 puan) | 🏟 İç saha 3.0 p/m (4 maç) vs dış saha 1.7 p/m (6 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
+     "form_home": "GGGGB",
+     "form_away": "MMMMM",
+     "ppg_home": 2.1,
+     "ppg_away": 1.3,
+     "gf_home": 2.6,
+     "ga_home": 1.2,
+     "gf_away": 1.4,
+     "ga_away": 1.9,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 2.6600354239738686,
+     "xg_away": 1.4879379710634824,
+     "kor_exp": 11.9,
+     "kor_line": 11.5,
+     "kor_pick": "Üst",
+     "kor_prob": 0.5163,
+     "kor_odd": null,
+     "kor_src": "model",
+     "kart_exp": 4.0,
+     "kart_line": 4.5,
+     "kart_pick": "Alt",
+     "kart_prob": 0.6242,
+     "kart_odd": null,
+     "kart_src": "model"
+    },
+    "updated_at": 1796563388.9361126
+   },
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 4G 0B 1M",
+    "⚽ H2H gol ort. 3.2",
+    "📈 Sıra: 1. vs 7. (20 takım, 42–25 puan)",
+    "🏟 İç saha 3.0 p/m (4 maç) vs dış saha 1.7 p/m (6 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": null,
+   "cards": null,
+   "status": "bitti",
+   "live": null,
+   "result": {
+    "score": "7-0",
+    "outcome": "1",
+    "hit_1x2": true,
+    "hit_au": true
+   }
+  },
   {
    "match_id": 4542777,
    "iddaa": 3356125,
@@ -3584,146 +3707,6 @@
     "outcome": "2",
     "hit_1x2": false,
     "hit_au": true
-   }
-  },
-  {
-   "match_id": 4542752,
-   "iddaa": 3319509,
-   "home": "Trabzonspor",
-   "away": "Eyüpspor",
-   "league": "Türkiye · Süper Lig",
-   "date": "22/11/2026",
-   "kickoff": "19:00",
-   "kickoff_iso": "2026-11-22T19:00:00+03:00",
-   "pick": "1",
-   "pick_label": "MS 1 (ev)",
-   "confidence": 0.7993,
-   "probs": {
-    "1": 0.7993,
-    "X": 0.1262,
-    "2": 0.0745
-   },
-   "odds": {
-    "1": 1.0,
-    "X": 8.51,
-    "2": 17.35,
-    "alt": 2.91,
-    "ust": 1.19
-   },
-   "pick_odd": 1.0,
-   "alt_ust": {
-    "pick": "Üst",
-    "p_over": 0.7113,
-    "odd": 1.19
-   },
-   "kg_var": 0.5185,
-   "xg": {
-    "home": 2.883956504854369,
-    "away": 0.7967184466019417
-   },
-   "form": null,
-   "model": "app",
-   "source": "kanal",
-   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
-   "data_status": "hazır",
-   "first_published": true,
-   "publication_basis": "first_published",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": {
-    "record": {
-     "match_id": 4542752,
-     "iddaa": 3319509,
-     "home": "Trabzonspor",
-     "away": "Eyüpspor",
-     "league": "Türkiye · Süper Lig",
-     "match_date": "22/11/2026",
-     "kickoff": "19:00",
-     "kickoff_ts": 1795363200.0,
-     "pick": "1",
-     "confidence": 0.7992678418762884,
-     "p1": 0.7992678418762884,
-     "px": 0.12622270168053146,
-     "p2": 0.07450945644318015,
-     "odd_1": 1.0,
-     "odd_x": 9.89,
-     "odd_2": 17.35,
-     "pick_odd": 1.0,
-     "au_pick": "Üst",
-     "au_prob": 0.7112819276349966,
-     "odd_alt": 3.6,
-     "odd_ust": 1.1,
-     "au_odd": 1.19,
-     "kg_prob": 0.5184869690618782,
-     "model": "app",
-     "source": "oto",
-     "live": 0,
-     "p_over": 0.7112819276349966,
-     "factors": "📊 H2H son 4 (ev açısından): 3G 1B 0M | ⚽ H2H gol ort. 1.0 | 📈 Sıra: 2. vs 18. (18 takım, 25–3 puan) | 🏟 İç saha 1.8 p/m (5 maç) vs dış saha 0.6 p/m (5 maç) | 🚑 Eksik: ev 8 (4 sakat, 1 cezalı, 3 diğer) · dep 3 (3 sakat)",
-     "form_home": "GGMGM",
-     "form_away": "MMMGM",
-     "ppg_home": 2.1,
-     "ppg_away": 0.6,
-     "gf_home": 1.9,
-     "ga_home": 1.0,
-     "gf_away": 0.7,
-     "ga_away": 3.0,
-     "n_home": 10,
-     "n_away": 10,
-     "xg_home": 2.883956504854369,
-     "xg_away": 0.7967184466019417,
-     "kor_exp": 9.7,
-     "kor_line": 9.5,
-     "kor_pick": "Alt",
-     "kor_prob": 0.5068,
-     "kor_odd": 1.8,
-     "kor_src": "model+oran",
-     "kart_exp": 3.9,
-     "kart_line": 3.5,
-     "kart_pick": "Üst",
-     "kart_prob": 0.5247,
-     "kart_odd": null,
-     "kart_src": "model"
-    },
-    "updated_at": 1795361822.206524
-   },
-   "factors": [
-    "📊 H2H son 4 (ev açısından): 3G 1B 0M",
-    "⚽ H2H gol ort. 1.0",
-    "📈 Sıra: 2. vs 18. (18 takım, 25–3 puan)",
-    "🏟 İç saha 1.8 p/m (5 maç) vs dış saha 0.6 p/m (5 maç)",
-    "🚑 Eksik: ev 8 (4 sakat, 1 cezalı, 3 diğer) · dep 3 (3 sakat)"
-   ],
-   "corners": {
-    "expected": 9.7,
-    "line": 9.5,
-    "pick": "Alt",
-    "prob": 0.5068,
-    "odd": 1.8,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 15,
-    "hit": false
-   },
-   "cards": {
-    "expected": 3.9,
-    "line": 3.5,
-    "pick": "Üst",
-    "prob": 0.5247,
-    "odd": null,
-    "source": "model",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 2,
-    "hit": false
-   },
-   "status": "bitti",
-   "live": null,
-   "result": {
-    "score": "1-0",
-    "outcome": "1",
-    "hit_1x2": true,
-    "hit_au": false
    }
   }
  ],
