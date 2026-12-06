@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-06T15:34:33+03:00",
+ "generated_at": "2026-12-06T15:43:29+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -72,8 +72,8 @@
      "pick_odd": 1.25,
      "au_pick": "Üst",
      "au_prob": 0.6307083936580825,
-     "odd_alt": 1.66,
-     "odd_ust": 1.66,
+     "odd_alt": 1.64,
+     "odd_ust": 1.69,
      "au_odd": 1.65,
      "kg_prob": 0.5516976132941755,
      "model": "app",
@@ -106,7 +106,7 @@
      "kart_odd": null,
      "kart_src": "model"
     },
-    "updated_at": 1796559879.6735306
+    "updated_at": 1796561009.022568
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 1G 1B 3M",
@@ -219,7 +219,7 @@
      "kart_odd": null,
      "kart_src": "model"
     },
-    "updated_at": 1796559879.6766553
+    "updated_at": 1796561009.0266771
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 1G 3B 1M",
@@ -291,13 +291,13 @@
      "p1": 0.6253989522068675,
      "px": 0.17531202863762563,
      "p2": 0.199289019155507,
-     "odd_1": 1.06,
-     "odd_x": 5.72,
-     "odd_2": 7.66,
-     "pick_odd": 1.06,
+     "odd_1": 1.0,
+     "odd_x": 6.13,
+     "odd_2": 9.0,
+     "pick_odd": 1.0,
      "au_pick": "Üst",
      "au_prob": 0.7827866648717353,
-     "odd_alt": 3.14,
+     "odd_alt": 3.13,
      "odd_ust": 1.08,
      "au_odd": 1.07,
      "kg_prob": 0.7200127932357206,
@@ -331,7 +331,7 @@
      "kart_odd": null,
      "kart_src": "model"
     },
-    "updated_at": 1796559879.6778202
+    "updated_at": 1796561009.0286255
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 4G 0B 1M",
