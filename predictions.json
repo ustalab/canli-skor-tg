@@ -1,152 +1,13 @@
 {
  "version": 2,
- "generated_at": "2026-12-08T23:03:29+03:00",
+ "generated_at": "2026-12-09T00:05:31+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
  "model": {
   "text": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson (k=5). 1X2 ≥%60, A/Ü ≥%58. Korner/kart deneysel; ana güvene dahil değil."
  },
- "predictions": [
-  {
-   "match_id": 4488909,
-   "iddaa": 3361282,
-   "home": "Birmingham",
-   "away": "Watford",
-   "league": "İngiltere · Championship",
-   "date": "08/12/2026",
-   "kickoff": "23:00",
-   "kickoff_iso": "2026-12-08T23:00:00+03:00",
-   "pick": "1",
-   "pick_label": "MS 1 (ev)",
-   "confidence": 0.6621,
-   "probs": {
-    "1": 0.6621,
-    "X": 0.1884,
-    "2": 0.1495
-   },
-   "odds": {
-    "1": 1.27,
-    "X": 4.18,
-    "2": 5.8,
-    "alt": 1.97,
-    "ust": 1.44
-   },
-   "pick_odd": 1.27,
-   "alt_ust": {
-    "pick": "Üst",
-    "p_over": 0.6229,
-    "odd": 1.44
-   },
-   "kg_var": 0.5546,
-   "xg": {
-    "home": 2.244911705376803,
-    "away": 0.9684556431564741
-   },
-   "form": null,
-   "model": "app",
-   "source": "kanal",
-   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
-   "data_status": "hazır",
-   "first_published": true,
-   "publication_basis": "first_published",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": {
-    "record": {
-     "match_id": 4488909,
-     "iddaa": 3361282,
-     "home": "Birmingham",
-     "away": "Watford",
-     "league": "İngiltere · Championship",
-     "match_date": "08/12/2026",
-     "kickoff": "23:00",
-     "kickoff_ts": 1796760000.0,
-     "pick": "1",
-     "confidence": 0.6621074318492413,
-     "p1": 0.6621074318492413,
-     "px": 0.18837878976007535,
-     "p2": 0.14951377839068336,
-     "odd_1": 1.31,
-     "odd_x": 3.95,
-     "odd_2": 5.42,
-     "pick_odd": 1.31,
-     "au_pick": "Üst",
-     "au_prob": 0.6228790610163043,
-     "odd_alt": 1.87,
-     "odd_ust": 1.5,
-     "au_odd": 1.44,
-     "kg_prob": 0.5546151235326381,
-     "model": "app",
-     "source": "oto",
-     "live": 0,
-     "p_over": 0.6228790610163043,
-     "factors": "📊 H2H son 5 (ev açısından): 1G 1B 3M | ⚽ H2H gol ort. 2.4 | 📈 Sıra: 6. vs 20. (24 takım, 32–16 puan) | 🏟 İç saha 2.4 p/m (5 maç) vs dış saha 0.2 p/m (5 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
-     "form_home": "GMGMM",
-     "form_away": "BMMBM",
-     "ppg_home": 1.8,
-     "ppg_away": 0.8,
-     "gf_home": 2.0,
-     "ga_home": 1.0,
-     "gf_away": 0.7,
-     "ga_away": 1.6,
-     "n_home": 10,
-     "n_away": 10,
-     "xg_home": 2.244911705376803,
-     "xg_away": 0.9684556431564741,
-     "kor_exp": 10.1,
-     "kor_line": 10.5,
-     "kor_pick": "Alt",
-     "kor_prob": 0.5673,
-     "kor_odd": 1.57,
-     "kor_src": "model+oran",
-     "kart_exp": 4.7,
-     "kart_line": 4.5,
-     "kart_pick": "Alt",
-     "kart_prob": 0.5111,
-     "kart_odd": 1.45,
-     "kart_src": "model+oran"
-    },
-    "updated_at": 1796760156.057158
-   },
-   "factors": [
-    "📊 H2H son 5 (ev açısından): 1G 1B 3M",
-    "⚽ H2H gol ort. 2.4",
-    "📈 Sıra: 6. vs 20. (24 takım, 32–16 puan)",
-    "🏟 İç saha 2.4 p/m (5 maç) vs dış saha 0.2 p/m (5 maç)",
-    "🚑 Eksik: kayıtlı sakat/cezalı yok"
-   ],
-   "corners": {
-    "expected": 10.1,
-    "line": 10.5,
-    "pick": "Alt",
-    "prob": 0.5673,
-    "odd": 1.57,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": null,
-    "hit": null
-   },
-   "cards": {
-    "expected": 4.7,
-    "line": 4.5,
-    "pick": "Alt",
-    "prob": 0.5174,
-    "odd": 1.42,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": null,
-    "hit": null
-   },
-   "status": "canli",
-   "live": {
-    "minute": "3",
-    "score": "0-0"
-   },
-   "result": null
-  }
- ],
+ "predictions": [],
  "stats": {
   "settled": 6227,
   "pending": 1,
@@ -3240,50 +3101,13 @@
   }
  ],
  "simulation": {
-  "day": "2026-12-08",
+  "day": "2026-12-09",
   "runs": 10000,
   "model": "Bağımsız Poisson; seçimdeki aynı gol beklentileri",
   "assumption": "Maçlar bağımsız varsayılır. Kupon yalnız MS 1X2 seçimlerini içerir; garanti değildir.",
-  "matches": [
-   {
-    "match_id": 4488909,
-    "home": "Birmingham",
-    "away": "Watford",
-    "pick": "1",
-    "top_scores": [
-     {
-      "score": "2-0",
-      "prob": 0.0965
-     },
-     {
-      "score": "2-1",
-      "prob": 0.0955
-     },
-     {
-      "score": "1-1",
-      "prob": 0.0952
-     }
-    ],
-    "probs": {
-     "1": 0.6588,
-     "X": 0.1946,
-     "2": 0.1466
-    },
-    "p_over25": 0.621,
-    "p_under25": 0.379,
-    "kg_var": 0.5637
-   }
-  ],
+  "matches": [],
   "missing": [],
-  "coupon": {
-   "legs": 1,
-   "market": "1X2",
-   "all_hit": 0.6588,
-   "hit_distribution": {
-    "0": 0.3412,
-    "1": 0.6588
-   }
-  }
+  "coupon": null
  },
  "historical_note": "Eski kanal A/Ü olasılıkları saklanmadığından güvenilir eşik backtesti yapılamaz; geçmiş ilk sürümler geri kurulamaz."
 }
