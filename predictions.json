@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-11T22:09:52+03:00",
+ "generated_at": "2026-12-11T22:51:07+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -141,8 +141,8 @@
    },
    "status": "canli",
    "live": {
-    "minute": "7",
-    "score": "0-0"
+    "minute": "IY",
+    "score": "3-0"
    },
    "result": null
   },
@@ -204,18 +204,18 @@
      "p1": 0.62275652982663,
      "px": 0.19997504132748783,
      "p2": 0.17726842884588218,
-     "odd_1": 1.4,
+     "odd_1": 1.38,
      "odd_x": 3.83,
-     "odd_2": 4.46,
-     "pick_odd": 1.4,
+     "odd_2": 4.64,
+     "pick_odd": 1.38,
      "au_pick": "Üst",
      "au_prob": 0.6223365552169565,
-     "odd_alt": 2.1,
-     "odd_ust": 1.38,
+     "odd_alt": 2.04,
+     "odd_ust": 1.41,
      "au_odd": 1.38,
      "kg_prob": 0.5774081623917094,
      "model": "app",
-     "source": "kanal",
+     "source": "oto",
      "live": 0,
      "p_over": 0.6223365552169565,
      "factors": "📊 H2H son 5 (ev açısından): 3G 1B 1M | ⚽ H2H gol ort. 2.4 | 📈 Sıra: 7. vs 14. (18 takım, 19–13 puan) | 🏟 İç saha 1.8 p/m (5 maç) vs dış saha 1.8 p/m (4 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
@@ -231,11 +231,11 @@
      "n_away": 10,
      "xg_home": 2.151042998027614,
      "xg_away": 1.0597131074054151,
-     "kor_exp": 11.2,
+     "kor_exp": 11.0,
      "kor_line": 10.5,
      "kor_pick": "Üst",
-     "kor_prob": 0.5496,
-     "kor_odd": 1.48,
+     "kor_prob": 0.5285,
+     "kor_odd": 1.58,
      "kor_src": "model+oran",
      "kart_exp": 5.3,
      "kart_line": 5.5,
@@ -244,7 +244,7 @@
      "kart_odd": null,
      "kart_src": "model"
     },
-    "updated_at": 1796979785.1898608
+    "updated_at": 1797017621.7043526
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 3G 1B 1M",
@@ -277,8 +277,11 @@
     "actual": null,
     "hit": null
    },
-   "status": "bekliyor",
-   "live": null,
+   "status": "canli",
+   "live": {
+    "minute": "4",
+    "score": "0-0"
+   },
    "result": null
   }
  ],
@@ -392,20 +395,20 @@
   },
   "last7": {
    "ms1x2": {
-    "n": 17,
-    "hits": 9,
-    "rate": 0.5294,
-    "roi": -0.4053,
+    "n": 16,
+    "hits": 8,
+    "rate": 0.5,
+    "roi": -0.4306,
     "profit": -6.89,
-    "roi_n": 17
+    "roi_n": 16
    },
    "alt_ust": {
-    "n": 17,
+    "n": 16,
     "hits": 8,
-    "rate": 0.4706,
-    "roi": -0.4212,
-    "profit": -7.16,
-    "roi_n": 17
+    "rate": 0.5,
+    "roi": -0.385,
+    "profit": -6.16,
+    "roi_n": 16
    }
   },
   "channel": {
