@@ -1,16 +1,287 @@
 {
  "version": 2,
- "generated_at": "2026-12-11T11:40:06+03:00",
+ "generated_at": "2026-12-11T12:21:31+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
  "model": {
   "text": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson (k=5). 1X2 ≥%60, A/Ü ≥%58. Korner/kart deneysel; ana güvene dahil değil."
  },
- "predictions": [],
+ "predictions": [
+  {
+   "match_id": 4481972,
+   "iddaa": 3368471,
+   "home": "Heracles",
+   "away": "Volendam",
+   "league": "Hollanda · Eerste Divisie",
+   "date": "11/12/2026",
+   "kickoff": "22:00",
+   "kickoff_iso": "2026-12-11T22:00:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6818,
+   "probs": {
+    "1": 0.6818,
+    "X": 0.1613,
+    "2": 0.1568
+   },
+   "odds": {
+    "1": 1.06,
+    "X": 5.78,
+    "2": 7.38,
+    "alt": 3.35,
+    "ust": 1.05
+   },
+   "pick_odd": 1.06,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.7762,
+    "odd": 1.05
+   },
+   "kg_var": 0.6862,
+   "xg": {
+    "home": 2.7862719253647876,
+    "away": 1.3140045884386597
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4481972,
+     "iddaa": 3368471,
+     "home": "Heracles",
+     "away": "Volendam",
+     "league": "Hollanda · Eerste Divisie",
+     "match_date": "11/12/2026",
+     "kickoff": "22:00",
+     "kickoff_ts": 1797015600.0,
+     "pick": "1",
+     "confidence": 0.6818193658473424,
+     "p1": 0.6818193658473424,
+     "px": 0.16134086507366482,
+     "p2": 0.15683976907899277,
+     "odd_1": 1.06,
+     "odd_x": 5.78,
+     "odd_2": 7.38,
+     "pick_odd": 1.06,
+     "au_pick": "Üst",
+     "au_prob": 0.7762245325014118,
+     "odd_alt": 3.35,
+     "odd_ust": 1.05,
+     "au_odd": 1.05,
+     "kg_prob": 0.6861757705766733,
+     "model": "app",
+     "source": "kanal",
+     "live": 0,
+     "p_over": 0.7762245325014118,
+     "factors": "📊 H2H son 5 (ev açısından): 0G 2B 3M | ⚽ H2H gol ort. 3.0 | 📈 Sıra: 1. vs 8. (20 takım, 45–25 puan) | 🏟 İç saha 3.0 p/m (5 maç) vs dış saha 1.2 p/m (6 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
+     "form_home": "GGGBG",
+     "form_away": "MGMMG",
+     "ppg_home": 2.3,
+     "ppg_away": 1.3,
+     "gf_home": 3.1,
+     "ga_home": 1.0,
+     "gf_away": 1.9,
+     "ga_away": 1.8,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 2.7862719253647876,
+     "xg_away": 1.3140045884386597,
+     "kor_exp": 12.6,
+     "kor_line": 12.5,
+     "kor_pick": "Alt",
+     "kor_prob": 0.5198,
+     "kor_odd": null,
+     "kor_src": "model",
+     "kart_exp": 3.0,
+     "kart_line": 3.5,
+     "kart_pick": "Alt",
+     "kart_prob": 0.6412,
+     "kart_odd": null,
+     "kart_src": "model"
+    },
+    "updated_at": 1796979785.1647193
+   },
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 0G 2B 3M",
+    "⚽ H2H gol ort. 3.0",
+    "📈 Sıra: 1. vs 8. (20 takım, 45–25 puan)",
+    "🏟 İç saha 3.0 p/m (5 maç) vs dış saha 1.2 p/m (6 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": {
+    "expected": 12.6,
+    "line": 12.5,
+    "pick": "Alt",
+    "prob": 0.5198,
+    "odd": null,
+    "source": "model",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "cards": {
+    "expected": 3.0,
+    "line": 3.5,
+    "pick": "Alt",
+    "prob": 0.6412,
+    "odd": null,
+    "source": "model",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "status": "bekliyor",
+   "live": null,
+   "result": null
+  },
+  {
+   "match_id": 4480789,
+   "iddaa": 3368594,
+   "home": "Genk",
+   "away": "OH Leuven",
+   "league": "Belçika · Pro Lig",
+   "date": "11/12/2026",
+   "kickoff": "22:45",
+   "kickoff_iso": "2026-12-11T22:45:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6228,
+   "probs": {
+    "1": 0.6228,
+    "X": 0.2,
+    "2": 0.1773
+   },
+   "odds": {
+    "1": 1.4,
+    "X": 3.83,
+    "2": 4.46,
+    "alt": 2.1,
+    "ust": 1.38
+   },
+   "pick_odd": 1.4,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.6223,
+    "odd": 1.38
+   },
+   "kg_var": 0.5774,
+   "xg": {
+    "home": 2.151042998027614,
+    "away": 1.0597131074054151
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4480789,
+     "iddaa": 3368594,
+     "home": "Genk",
+     "away": "OH Leuven",
+     "league": "Belçika · Pro Lig",
+     "match_date": "11/12/2026",
+     "kickoff": "22:45",
+     "kickoff_ts": 1797018300.0,
+     "pick": "1",
+     "confidence": 0.62275652982663,
+     "p1": 0.62275652982663,
+     "px": 0.19997504132748783,
+     "p2": 0.17726842884588218,
+     "odd_1": 1.4,
+     "odd_x": 3.83,
+     "odd_2": 4.46,
+     "pick_odd": 1.4,
+     "au_pick": "Üst",
+     "au_prob": 0.6223365552169565,
+     "odd_alt": 2.1,
+     "odd_ust": 1.38,
+     "au_odd": 1.38,
+     "kg_prob": 0.5774081623917094,
+     "model": "app",
+     "source": "kanal",
+     "live": 0,
+     "p_over": 0.6223365552169565,
+     "factors": "📊 H2H son 5 (ev açısından): 3G 1B 1M | ⚽ H2H gol ort. 2.4 | 📈 Sıra: 7. vs 14. (18 takım, 19–13 puan) | 🏟 İç saha 1.8 p/m (5 maç) vs dış saha 1.8 p/m (4 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
+     "form_home": "MMGBG",
+     "form_away": "GGMBG",
+     "ppg_home": 1.6,
+     "ppg_away": 1.9,
+     "gf_home": 1.9,
+     "ga_home": 1.1,
+     "gf_away": 1.5,
+     "ga_away": 0.9,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 2.151042998027614,
+     "xg_away": 1.0597131074054151,
+     "kor_exp": 11.2,
+     "kor_line": 10.5,
+     "kor_pick": "Üst",
+     "kor_prob": 0.5496,
+     "kor_odd": 1.48,
+     "kor_src": "model+oran",
+     "kart_exp": 5.3,
+     "kart_line": 5.5,
+     "kart_pick": "Alt",
+     "kart_prob": 0.5782,
+     "kart_odd": null,
+     "kart_src": "model"
+    },
+    "updated_at": 1796979785.1898608
+   },
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 3G 1B 1M",
+    "⚽ H2H gol ort. 2.4",
+    "📈 Sıra: 7. vs 14. (18 takım, 19–13 puan)",
+    "🏟 İç saha 1.8 p/m (5 maç) vs dış saha 1.8 p/m (4 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": {
+    "expected": 11.2,
+    "line": 10.5,
+    "pick": "Üst",
+    "prob": 0.5496,
+    "odd": 1.48,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "cards": {
+    "expected": 5.3,
+    "line": 5.5,
+    "pick": "Alt",
+    "prob": 0.5782,
+    "odd": null,
+    "source": "model",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "status": "bekliyor",
+   "live": null,
+   "result": null
+  }
+ ],
  "stats": {
   "settled": 6231,
-  "pending": 0,
+  "pending": 2,
   "void": 611,
   "overall": {
    "n": 12352,
@@ -3177,9 +3448,75 @@
   "runs": 10000,
   "model": "Bağımsız Poisson; seçimdeki aynı gol beklentileri",
   "assumption": "Maçlar bağımsız varsayılır. Kupon yalnız MS 1X2 seçimlerini içerir; garanti değildir.",
-  "matches": [],
+  "matches": [
+   {
+    "match_id": 4481972,
+    "home": "Heracles",
+    "away": "Volendam",
+    "pick": "1",
+    "top_scores": [
+     {
+      "score": "2-1",
+      "prob": 0.0901
+     },
+     {
+      "score": "3-1",
+      "prob": 0.0742
+     },
+     {
+      "score": "1-1",
+      "prob": 0.0624
+     }
+    ],
+    "probs": {
+     "1": 0.6741,
+     "X": 0.169,
+     "2": 0.1569
+    },
+    "p_over25": 0.7793,
+    "p_under25": 0.2207,
+    "kg_var": 0.6929
+   },
+   {
+    "match_id": 4480789,
+    "home": "Genk",
+    "away": "OH Leuven",
+    "pick": "1",
+    "top_scores": [
+     {
+      "score": "2-1",
+      "prob": 0.0953
+     },
+     {
+      "score": "1-1",
+      "prob": 0.0943
+     },
+     {
+      "score": "2-0",
+      "prob": 0.0926
+     }
+    ],
+    "probs": {
+     "1": 0.6235,
+     "X": 0.2004,
+     "2": 0.1761
+    },
+    "p_over25": 0.6276,
+    "p_under25": 0.37239999999999995,
+    "kg_var": 0.581
+   }
+  ],
   "missing": [],
-  "coupon": null
+  "coupon": {
+   "legs": 2,
+   "market": "1X2",
+   "all_hit": 0.4192,
+   "hit_distribution": {
+    "0": 0.1216,
+    "1": 0.4592,
+    "2": 0.4192
+   }
+  }
  },
  "historical_note": "Eski kanal A/Ü olasılıkları saklanmadığından güvenilir eşik backtesti yapılamaz; geçmiş ilk sürümler geri kurulamaz."
 }
