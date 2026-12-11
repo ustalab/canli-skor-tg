@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-12T00:40:25+03:00",
+ "generated_at": "2026-12-12T01:11:11+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -37,17 +37,17 @@
    "roi_n": 5300
   },
   "korner": {
-   "n": 2763,
-   "hits": 1501,
-   "rate": 0.5433,
-   "roi": -0.1256,
-   "profit": -126.94,
-   "roi_n": 1011
+   "n": 2764,
+   "hits": 1502,
+   "rate": 0.5434,
+   "roi": -0.125,
+   "profit": -126.46,
+   "roi_n": 1012
   },
   "kart": {
-   "n": 1787,
-   "hits": 977,
-   "rate": 0.5467,
+   "n": 1788,
+   "hits": 978,
+   "rate": 0.547,
    "roi": -0.1845,
    "profit": -113.1,
    "roi_n": 613
@@ -152,17 +152,17 @@
     "roi_n": 368
    },
    "korner": {
-    "n": 263,
-    "hits": 141,
-    "rate": 0.5361,
-    "roi": -0.1653,
-    "profit": -35.53,
-    "roi_n": 215
+    "n": 264,
+    "hits": 142,
+    "rate": 0.5379,
+    "roi": -0.1623,
+    "profit": -35.05,
+    "roi_n": 216
    },
    "kart": {
-    "n": 243,
-    "hits": 130,
-    "rate": 0.535,
+    "n": 244,
+    "hits": 131,
+    "rate": 0.5369,
     "roi": -0.1563,
     "profit": -23.75,
     "roi_n": 152
@@ -287,8 +287,8 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 13,
+    "hit": true
    },
    "cards": {
     "expected": 5.3,
@@ -299,8 +299,8 @@
     "source": "model",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 3,
+    "hit": true
    },
    "status": "bitti",
    "live": null,
