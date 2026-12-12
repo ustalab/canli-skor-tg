@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-12T22:40:19+03:00",
+ "generated_at": "2026-12-12T23:09:44+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -290,8 +290,8 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 7,
+    "hit": false
    },
    "cards": {
     "expected": 4.0,
@@ -302,57 +302,62 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 4,
+    "hit": true
    },
-   "status": "bekliyor",
+   "status": "bitti",
    "live": null,
-   "result": null
+   "result": {
+    "score": "0-6",
+    "outcome": "2",
+    "hit_1x2": true,
+    "hit_au": true
+   }
   }
  ],
  "stats": {
-  "settled": 6235,
-  "pending": 1,
+  "settled": 6236,
+  "pending": 0,
   "void": 611,
   "overall": {
-   "n": 12360,
-   "hits": 6859,
-   "rate": 0.5549,
+   "n": 12362,
+   "hits": 6861,
+   "rate": 0.555,
    "roi": -0.1628,
-   "profit": -1878.39,
-   "roi_n": 11537
+   "profit": -1878.33,
+   "roi_n": 11539
   },
   "ms1x2": {
-   "n": 6235,
-   "hits": 3249,
-   "rate": 0.5211,
+   "n": 6236,
+   "hits": 3250,
+   "rate": 0.5212,
    "roi": -0.1539,
    "profit": -959.66,
-   "roi_n": 6235
+   "roi_n": 6236
   },
   "alt_ust": {
-   "n": 6125,
-   "hits": 3610,
-   "rate": 0.5894,
-   "roi": -0.1733,
-   "profit": -918.73,
-   "roi_n": 5302
+   "n": 6126,
+   "hits": 3611,
+   "rate": 0.5895,
+   "roi": -0.1732,
+   "profit": -918.67,
+   "roi_n": 5303
   },
   "korner": {
-   "n": 2766,
+   "n": 2767,
    "hits": 1503,
-   "rate": 0.5434,
-   "roi": -0.1252,
-   "profit": -126.99,
-   "roi_n": 1014
+   "rate": 0.5432,
+   "roi": -0.1261,
+   "profit": -127.99,
+   "roi_n": 1015
   },
   "kart": {
-   "n": 1790,
-   "hits": 979,
-   "rate": 0.5469,
-   "roi": -0.1847,
-   "profit": -113.61,
-   "roi_n": 615
+   "n": 1791,
+   "hits": 980,
+   "rate": 0.5472,
+   "roi": -0.1833,
+   "profit": -112.89,
+   "roi_n": 616
   },
   "bands": [
    {
@@ -384,12 +389,12 @@
    },
    {
     "label": "≥ %65",
-    "n": 177,
-    "hits": 122,
-    "rate": 0.6893,
-    "roi": -0.0537,
+    "n": 178,
+    "hits": 123,
+    "rate": 0.691,
+    "roi": -0.0534,
     "profit": -9.51,
-    "roi_n": 177
+    "roi_n": 178
    }
   ],
   "model": {
@@ -410,12 +415,12 @@
     "roi_n": 512
    },
    "app": {
-    "n": 395,
-    "hits": 253,
-    "rate": 0.6405,
-    "roi": -0.0924,
+    "n": 396,
+    "hits": 254,
+    "rate": 0.6414,
+    "roi": -0.0921,
     "profit": -36.48,
-    "roi_n": 395
+    "roi_n": 396
    }
   },
   "last7": {
@@ -431,48 +436,188 @@
     "n": 14,
     "hits": 9,
     "rate": 0.6429,
-    "roi": -0.1964,
-    "profit": -2.75,
+    "roi": -0.2043,
+    "profit": -2.86,
     "roi_n": 14
    }
   },
   "channel": {
    "ms1x2": {
-    "n": 389,
-    "hits": 248,
-    "rate": 0.6375,
-    "roi": -0.0932,
+    "n": 390,
+    "hits": 249,
+    "rate": 0.6385,
+    "roi": -0.0929,
     "profit": -36.25,
-    "roi_n": 389
+    "roi_n": 390
    },
    "alt_ust": {
-    "n": 387,
-    "hits": 257,
-    "rate": 0.6641,
-    "roi": -0.1,
-    "profit": -36.8,
-    "roi_n": 368
+    "n": 388,
+    "hits": 258,
+    "rate": 0.6649,
+    "roi": -0.0996,
+    "profit": -36.74,
+    "roi_n": 369
    },
    "korner": {
-    "n": 264,
+    "n": 265,
     "hits": 142,
-    "rate": 0.5379,
-    "roi": -0.1623,
-    "profit": -35.05,
-    "roi_n": 216
+    "rate": 0.5358,
+    "roi": -0.1661,
+    "profit": -36.05,
+    "roi_n": 217
    },
    "kart": {
-    "n": 244,
-    "hits": 131,
-    "rate": 0.5369,
-    "roi": -0.1563,
-    "profit": -23.75,
-    "roi_n": 152
+    "n": 245,
+    "hits": 132,
+    "rate": 0.5388,
+    "roi": -0.1505,
+    "profit": -23.03,
+    "roi_n": 153
    },
-   "days": 52
+   "days": 53
   }
  },
  "history": [
+  {
+   "match_id": 4492415,
+   "iddaa": 3374381,
+   "home": "Malaga",
+   "away": "Barcelona",
+   "league": "İspanya · LaLiga",
+   "date": "12/12/2026",
+   "kickoff": "20:30",
+   "kickoff_iso": "2026-12-12T20:30:00+03:00",
+   "pick": "2",
+   "pick_label": "MS 2 (dep)",
+   "confidence": 0.68,
+   "probs": {
+    "1": 0.1571,
+    "X": 0.1629,
+    "2": 0.68
+   },
+   "odds": {
+    "1": 10.9,
+    "X": 7.41,
+    "2": 1.0,
+    "alt": 3.86,
+    "ust": 1.06
+   },
+   "pick_odd": 1.0,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.7686,
+    "odd": 1.06
+   },
+   "kg_var": 0.6797,
+   "xg": {
+    "home": 1.2949381036673933,
+    "away": 2.7514474571078438
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4492415,
+     "iddaa": 3374381,
+     "home": "Malaga",
+     "away": "Barcelona",
+     "league": "İspanya · LaLiga",
+     "match_date": "12/12/2026",
+     "kickoff": "20:30",
+     "kickoff_ts": 1797096600.0,
+     "pick": "2",
+     "confidence": 0.6800258257413753,
+     "p1": 0.15706352569652382,
+     "px": 0.1629106485621009,
+     "p2": 0.6800258257413753,
+     "odd_1": 14.0,
+     "odd_x": 8.57,
+     "odd_2": 1.0,
+     "pick_odd": 1.0,
+     "au_pick": "Üst",
+     "au_prob": 0.7686148354240061,
+     "odd_alt": 4.07,
+     "odd_ust": 1.0,
+     "au_odd": 1.06,
+     "kg_prob": 0.6797352472599316,
+     "model": "app",
+     "source": "oto",
+     "live": 0,
+     "p_over": 0.7686148354240061,
+     "factors": "📊 H2H son 5 (ev açısından): 2G 0B 3M | ⚽ H2H gol ort. 1.8 | 📈 Sıra: 20. vs 1. (20 takım, 5–45 puan) | 🏟 İç saha 0.2 p/m (4 maç) vs dış saha 3.0 p/m (3 maç) | 🚑 Eksik: ev 4 (4 sakat) · dep 6 (6 sakat)",
+     "form_home": "MMMGM",
+     "form_away": "GGGGG",
+     "ppg_home": 0.8,
+     "ppg_away": 2.7,
+     "gf_home": 1.5,
+     "ga_home": 2.2,
+     "gf_away": 3.2,
+     "ga_away": 1.1,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 1.2949381036673933,
+     "xg_away": 2.7514474571078438,
+     "kor_exp": 9.8,
+     "kor_line": 9.5,
+     "kor_pick": "Üst",
+     "kor_prob": 0.5086,
+     "kor_odd": 1.47,
+     "kor_src": "model+oran",
+     "kart_exp": 3.9,
+     "kart_line": 3.5,
+     "kart_pick": "Üst",
+     "kart_prob": 0.5173,
+     "kart_odd": 1.83,
+     "kart_src": "model+oran"
+    },
+    "updated_at": 1797096199.9289515
+   },
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 2G 0B 3M",
+    "⚽ H2H gol ort. 1.8",
+    "📈 Sıra: 20. vs 1. (20 takım, 5–45 puan)",
+    "🏟 İç saha 0.2 p/m (4 maç) vs dış saha 3.0 p/m (3 maç)",
+    "🚑 Eksik: ev 4 (4 sakat) · dep 6 (6 sakat)"
+   ],
+   "corners": {
+    "expected": 9.8,
+    "line": 9.5,
+    "pick": "Üst",
+    "prob": 0.5051,
+    "odd": 1.48,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": 7,
+    "hit": false
+   },
+   "cards": {
+    "expected": 4.0,
+    "line": 3.5,
+    "pick": "Üst",
+    "prob": 0.5345,
+    "odd": 1.72,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": 4,
+    "hit": true
+   },
+   "status": "bitti",
+   "live": null,
+   "result": {
+    "score": "0-6",
+    "outcome": "2",
+    "hit_1x2": true,
+    "hit_au": true
+   }
+  },
   {
    "match_id": 4495540,
    "iddaa": 3373002,
@@ -3389,122 +3534,6 @@
     "outcome": "1",
     "hit_1x2": true,
     "hit_au": true
-   }
-  },
-  {
-   "match_id": 4481122,
-   "iddaa": 3336432,
-   "home": "Brighton & Hove Albion",
-   "away": "Newcastle United",
-   "league": "İngiltere · Premier Lig",
-   "date": "29/11/2026",
-   "kickoff": "17:05",
-   "kickoff_iso": "2026-11-29T17:05:00+03:00",
-   "pick": "1",
-   "pick_label": "MS 1 (ev)",
-   "confidence": 0.6212,
-   "probs": {
-    "1": 0.6212,
-    "X": 0.1978,
-    "2": 0.181
-   },
-   "odds": {
-    "1": 1.35,
-    "X": 4.12,
-    "2": 4.88,
-    "alt": 2.21,
-    "ust": 1.36
-   },
-   "pick_odd": 1.35,
-   "alt_ust": {
-    "pick": "Üst",
-    "p_over": 0.6393,
-    "odd": 1.36
-   },
-   "kg_var": 0.5932,
-   "xg": {
-    "home": 2.191981754385965,
-    "away": 1.1018358054226476
-   },
-   "form": null,
-   "model": "app",
-   "source": "kanal",
-   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
-   "data_status": "hazır",
-   "first_published": true,
-   "publication_basis": "first_published",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": {
-    "record": {
-     "match_id": 4481122,
-     "iddaa": 3336432,
-     "home": "Brighton & Hove Albion",
-     "away": "Newcastle United",
-     "league": "İngiltere · Premier Lig",
-     "match_date": "29/11/2026",
-     "kickoff": "17:05",
-     "kickoff_ts": 1795961100.0,
-     "pick": "1",
-     "confidence": 0.6212252495192113,
-     "p1": 0.6212252495192113,
-     "px": 0.19780768929989062,
-     "p2": 0.18096706118089803,
-     "odd_1": 1.42,
-     "odd_x": 3.88,
-     "odd_2": 4.38,
-     "pick_odd": 1.42,
-     "au_pick": "Üst",
-     "au_prob": 0.6393304095935403,
-     "odd_alt": 2.24,
-     "odd_ust": 1.35,
-     "au_odd": 1.36,
-     "kg_prob": 0.5931561672518864,
-     "model": "app",
-     "source": "oto",
-     "live": 0,
-     "p_over": 0.6393304095935403,
-     "factors": "📈 Sıra: 2. vs 13. (20 takım, 22–13 puan) | 🏟 İç saha 3.0 p/m (4 maç) vs dış saha 1.2 p/m (6 maç) | 🚑 Eksik: ev 8 (7 sakat, 1 cezalı) · dep 3 (2 sakat, 1 diğer)",
-     "form_home": "GGGMG",
-     "form_away": "GMMBB",
-     "ppg_home": 2.0,
-     "ppg_away": 1.1,
-     "gf_home": 1.9,
-     "ga_home": 0.6,
-     "gf_away": 1.0,
-     "ga_away": 1.7,
-     "n_home": 10,
-     "n_away": 10,
-     "xg_home": 2.191981754385965,
-     "xg_away": 1.1018358054226476,
-     "kor_exp": 10.4,
-     "kor_line": 10.5,
-     "kor_pick": "Alt",
-     "kor_prob": 0.5358,
-     "kor_odd": 1.58,
-     "kor_src": "model+oran",
-     "kart_exp": 4.5,
-     "kart_line": 4.5,
-     "kart_pick": "Alt",
-     "kart_prob": 0.5421,
-     "kart_odd": 1.59,
-     "kart_src": "model+oran"
-    },
-    "updated_at": 1795961281.962374
-   },
-   "factors": [
-    "📈 Sıra: 2. vs 13. (20 takım, 22–13 puan)",
-    "🏟 İç saha 3.0 p/m (4 maç) vs dış saha 1.2 p/m (6 maç)",
-    "🚑 Eksik: ev 7 (5 sakat, 1 cezalı, 1 diğer) · dep 2 (2 sakat)"
-   ],
-   "corners": null,
-   "cards": null,
-   "status": "bitti",
-   "live": null,
-   "result": {
-    "score": "0-1",
-    "outcome": "2",
-    "hit_1x2": false,
-    "hit_au": false
    }
   }
  ],
