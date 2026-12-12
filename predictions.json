@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-12T19:39:47+03:00",
+ "generated_at": "2026-12-12T19:51:01+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -150,8 +150,8 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 12,
+    "hit": false
    },
    "cards": {
     "expected": 4.2,
@@ -162,8 +162,8 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 7,
+    "hit": true
    },
    "status": "bitti",
    "live": null,
@@ -232,14 +232,14 @@
      "p1": 0.15706352569652382,
      "px": 0.1629106485621009,
      "p2": 0.6800258257413753,
-     "odd_1": 12.15,
-     "odd_x": 7.74,
+     "odd_1": 13.55,
+     "odd_x": 8.3,
      "odd_2": 1.0,
      "pick_odd": 1.0,
      "au_pick": "Üst",
      "au_prob": 0.7686148354240061,
-     "odd_alt": 3.65,
-     "odd_ust": 1.08,
+     "odd_alt": 3.97,
+     "odd_ust": 1.05,
      "au_odd": 1.06,
      "kg_prob": 0.6797352472599316,
      "model": "app",
@@ -272,7 +272,7 @@
      "kart_odd": 1.83,
      "kart_src": "model+oran"
     },
-    "updated_at": 1797091880.700165
+    "updated_at": 1797093646.9724
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 2G 0B 3M",
@@ -339,20 +339,20 @@
    "roi_n": 5302
   },
   "korner": {
-   "n": 2765,
+   "n": 2766,
    "hits": 1503,
-   "rate": 0.5436,
-   "roi": -0.1244,
-   "profit": -125.99,
-   "roi_n": 1013
+   "rate": 0.5434,
+   "roi": -0.1252,
+   "profit": -126.99,
+   "roi_n": 1014
   },
   "kart": {
-   "n": 1789,
-   "hits": 978,
-   "rate": 0.5467,
-   "roi": -0.1858,
-   "profit": -114.1,
-   "roi_n": 614
+   "n": 1790,
+   "hits": 979,
+   "rate": 0.5469,
+   "roi": -0.1847,
+   "profit": -113.61,
+   "roi_n": 615
   },
   "bands": [
    {
@@ -533,8 +533,8 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 12,
+    "hit": false
    },
    "cards": {
     "expected": 4.2,
@@ -545,8 +545,8 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 7,
+    "hit": true
    },
    "status": "bitti",
    "live": null,
