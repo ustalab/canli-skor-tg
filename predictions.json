@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-12T15:09:44+03:00",
+ "generated_at": "2026-12-12T15:39:44+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -331,20 +331,20 @@
   },
   "last7": {
    "ms1x2": {
-    "n": 18,
+    "n": 17,
     "hits": 9,
-    "rate": 0.5,
-    "roi": -0.435,
-    "profit": -7.83,
-    "roi_n": 18
+    "rate": 0.5294,
+    "roi": -0.4018,
+    "profit": -6.83,
+    "roi_n": 17
    },
    "alt_ust": {
-    "n": 18,
+    "n": 17,
     "hits": 9,
-    "rate": 0.5,
-    "roi": -0.395,
-    "profit": -7.11,
-    "roi_n": 18
+    "rate": 0.5294,
+    "roi": -0.3594,
+    "profit": -6.11,
+    "roi_n": 17
    }
   },
   "channel": {
