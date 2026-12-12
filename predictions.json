@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-12T13:52:33+03:00",
+ "generated_at": "2026-12-12T14:09:44+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -8,6 +8,83 @@
   "text": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson (k=5). 1X2 ≥%60, A/Ü ≥%58. Korner/kart deneysel; ana güvene dahil değil."
  },
  "predictions": [
+  {
+   "match_id": 4488928,
+   "iddaa": 3372929,
+   "home": "Queens Park Rangers",
+   "away": "Watford",
+   "league": "İngiltere · Championship",
+   "date": "12/12/2026",
+   "kickoff": "15:30",
+   "kickoff_iso": "2026-12-12T15:30:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6364,
+   "probs": {
+    "1": 0.6364,
+    "X": 0.2025,
+    "2": 0.1611
+   },
+   "odds": {
+    "1": 1.32,
+    "X": 3.94,
+    "2": 5.32,
+    "alt": 1.93,
+    "ust": 1.47
+   },
+   "pick_odd": 1.32,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.5804,
+    "odd": 1.47
+   },
+   "kg_var": 0.5325,
+   "xg": {
+    "home": 2.0773145738908396,
+    "away": 0.9385418767954037
+   },
+   "form": null,
+   "model": "app",
+   "source": "oto",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": false,
+   "publication_basis": "latest_model",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": null,
+   "factors": [
+    "📈 Sıra: 10. vs 21. (24 takım, 29–17 puan)",
+    "🏟 İç saha 1.6 p/m (5 maç) vs dış saha 0.4 p/m (5 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": {
+    "expected": 10.2,
+    "line": 10.5,
+    "pick": "Alt",
+    "prob": 0.5593,
+    "odd": 1.47,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "cards": {
+    "expected": 4.9,
+    "line": 4.5,
+    "pick": "Üst",
+    "prob": 0.5251,
+    "odd": 1.5,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "status": "bekliyor",
+   "live": null,
+   "result": null
+  },
   {
    "match_id": 4492415,
    "iddaa": 3374381,
@@ -146,7 +223,7 @@
  ],
  "stats": {
   "settled": 6233,
-  "pending": 1,
+  "pending": 2,
   "void": 611,
   "overall": {
    "n": 12356,
