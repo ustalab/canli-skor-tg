@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-13T16:39:44+03:00",
+ "generated_at": "2026-12-13T17:22:10+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -320,10 +320,10 @@
      "p1": 0.6156526373102589,
      "px": 0.1901948560448335,
      "p2": 0.1941525066449076,
-     "odd_1": 1.13,
-     "odd_x": 5.29,
-     "odd_2": 7.84,
-     "pick_odd": 1.13,
+     "odd_1": 1.11,
+     "odd_x": 5.51,
+     "odd_2": 8.58,
+     "pick_odd": 1.11,
      "au_pick": "Üst",
      "au_prob": 0.699533920942963,
      "odd_alt": 2.34,
@@ -360,7 +360,7 @@
      "kart_odd": 1.42,
      "kart_src": "model+oran"
     },
-    "updated_at": 1797169180.0690188
+    "updated_at": 1797169959.3169549
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 4G 1B 0M",
@@ -370,8 +370,11 @@
    ],
    "corners": null,
    "cards": null,
-   "status": "bekliyor",
-   "live": null,
+   "status": "canli",
+   "live": {
+    "minute": "23",
+    "score": "1-1"
+   },
    "result": null
   },
   {
@@ -434,8 +437,8 @@
      "pick_odd": 1.52,
      "au_pick": null,
      "au_prob": null,
-     "odd_alt": 1.87,
-     "odd_ust": 1.5,
+     "odd_alt": 1.83,
+     "odd_ust": 1.53,
      "au_odd": null,
      "kg_prob": 0.5094628396891769,
      "model": "app",
@@ -468,7 +471,7 @@
      "kart_odd": 1.44,
      "kart_src": "model+oran"
     },
-    "updated_at": 1797169180.0651233
+    "updated_at": 1797169959.309633
    },
    "factors": [
     "📈 Sıra: 6. vs 13. (20 takım, 24–18 puan)",
@@ -477,8 +480,11 @@
    ],
    "corners": null,
    "cards": null,
-   "status": "bekliyor",
-   "live": null,
+   "status": "canli",
+   "live": {
+    "minute": "22",
+    "score": "1-0"
+   },
    "result": null
   },
   {
