@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-13T18:09:48+03:00",
+ "generated_at": "2026-12-13T18:51:44+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -372,8 +372,8 @@
    "cards": null,
    "status": "canli",
    "live": {
-    "minute": "51",
-    "score": "2-2"
+    "minute": "90",
+    "score": "3-3"
    },
    "result": null
   },
@@ -482,8 +482,8 @@
    "cards": null,
    "status": "canli",
    "live": {
-    "minute": "49",
-    "score": "1-0"
+    "minute": "90",
+    "score": "2-1"
    },
    "result": null
   },
@@ -546,17 +546,17 @@
      "px": 0.17348058056674834,
      "p2": 0.15008597526020823,
      "odd_1": 1.0,
-     "odd_x": 9.86,
-     "odd_2": 16.3,
+     "odd_x": 8.79,
+     "odd_2": 13.7,
      "pick_odd": 1.0,
      "au_pick": "Üst",
      "au_prob": 0.6984592720328662,
-     "odd_alt": 4.18,
+     "odd_alt": 4.41,
      "odd_ust": 1.0,
      "au_odd": 1.0,
      "kg_prob": 0.6149409171745707,
      "model": "app",
-     "source": "kanal",
+     "source": "oto",
      "live": 0,
      "p_over": 0.6984592720328662,
      "factors": "📊 H2H son 5 (ev açısından): 3G 1B 1M | ⚽ H2H gol ort. 4.2 | 📈 Sıra: 1. vs 8. (16 takım, 71–34 puan) | 🏟 İç saha 2.0 p/m (5 maç) vs dış saha 1.5 p/m (4 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
@@ -571,9 +571,21 @@
      "n_home": 10,
      "n_away": 10,
      "xg_home": 2.4980016006585566,
-     "xg_away": 1.108820737674929
+     "xg_away": 1.108820737674929,
+     "kor_exp": 10.7,
+     "kor_line": 11.5,
+     "kor_pick": "Alt",
+     "kor_prob": 0.6108,
+     "kor_odd": 1.53,
+     "kor_src": "model+oran",
+     "kart_exp": 3.7,
+     "kart_line": 3.5,
+     "kart_pick": "Alt",
+     "kart_prob": 0.5126,
+     "kart_odd": null,
+     "kart_src": "model"
     },
-    "updated_at": 1797154331.8867033
+    "updated_at": 1797176270.718768
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 3G 1B 1M",
@@ -584,6 +596,85 @@
    ],
    "corners": null,
    "cards": null,
+   "status": "bekliyor",
+   "live": null,
+   "result": null
+  },
+  {
+   "match_id": 4428389,
+   "iddaa": 3375413,
+   "home": "Viking",
+   "away": "HamKam",
+   "league": "Norveç · Eliteserien",
+   "date": "13/12/2026",
+   "kickoff": "19:00",
+   "kickoff_iso": "2026-12-13T19:00:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6617,
+   "probs": {
+    "1": 0.6617,
+    "X": 0.172,
+    "2": 0.1663
+   },
+   "odds": {
+    "1": 1.0,
+    "X": 8.44,
+    "2": 13.05,
+    "alt": 4.44,
+    "ust": 1.0
+   },
+   "pick_odd": 1.0,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.7411,
+    "odd": 1.0
+   },
+   "kg_var": 0.6637,
+   "xg": {
+    "home": 2.6013037546876423,
+    "away": 1.2618330741790909
+   },
+   "form": null,
+   "model": "app",
+   "source": "oto",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": false,
+   "publication_basis": "latest_model",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": null,
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 3G 1B 1M",
+    "⚽ H2H gol ort. 4.4",
+    "📈 Sıra: 2. vs 12. (16 takım, 68–32 puan)",
+    "🏟 İç saha 3.0 p/m (5 maç) vs dış saha 1.4 p/m (5 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": {
+    "expected": 11.3,
+    "line": 11.5,
+    "pick": "Alt",
+    "prob": 0.5479,
+    "odd": 1.59,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "cards": {
+    "expected": 4.0,
+    "line": 4.5,
+    "pick": "Alt",
+    "prob": 0.629,
+    "odd": null,
+    "source": "model",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
    "status": "bekliyor",
    "live": null,
    "result": null
@@ -792,7 +883,7 @@
  ],
  "stats": {
   "settled": 6238,
-  "pending": 5,
+  "pending": 6,
   "void": 611,
   "overall": {
    "n": 12365,
