@@ -1,16 +1,287 @@
 {
  "version": 2,
- "generated_at": "2026-12-14T11:56:41+03:00",
+ "generated_at": "2026-12-14T12:17:50+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
  "model": {
   "text": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson (k=5). 1X2 ≥%60, A/Ü ≥%58. Korner/kart deneysel; ana güvene dahil değil."
  },
- "predictions": [],
+ "predictions": [
+  {
+   "match_id": 4481957,
+   "iddaa": 3452200,
+   "home": "Volendam",
+   "away": "FC Eindhoven",
+   "league": "Hollanda · Eerste Divisie",
+   "date": "14/12/2026",
+   "kickoff": "22:00",
+   "kickoff_iso": "2026-12-14T22:00:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.637,
+   "probs": {
+    "1": 0.637,
+    "X": 0.1766,
+    "2": 0.1863
+   },
+   "odds": {
+    "1": 1.48,
+    "X": 3.71,
+    "2": 3.28,
+    "alt": 2.78,
+    "ust": 1.12
+   },
+   "pick_odd": 1.48,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.7549,
+    "odd": 1.12
+   },
+   "kg_var": 0.689,
+   "xg": {
+    "home": 2.58573463356974,
+    "away": 1.367193466993999
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4481957,
+     "iddaa": 3452200,
+     "home": "Volendam",
+     "away": "FC Eindhoven",
+     "league": "Hollanda · Eerste Divisie",
+     "match_date": "14/12/2026",
+     "kickoff": "22:00",
+     "kickoff_ts": 1797274800.0,
+     "pick": "1",
+     "confidence": 0.6370474898836948,
+     "p1": 0.6370474898836948,
+     "px": 0.1766337387355734,
+     "p2": 0.18631877138073177,
+     "odd_1": 1.48,
+     "odd_x": 3.71,
+     "odd_2": 3.28,
+     "pick_odd": 1.48,
+     "au_pick": "Üst",
+     "au_prob": 0.7549179983254165,
+     "odd_alt": 2.78,
+     "odd_ust": 1.12,
+     "au_odd": 1.12,
+     "kg_prob": 0.6890365722726204,
+     "model": "app",
+     "source": "kanal",
+     "live": 0,
+     "p_over": 0.7549179983254165,
+     "factors": "📊 H2H son 5 (ev açısından): 2G 2B 1M | ⚽ H2H gol ort. 5.0 | 📈 Sıra: 12. vs 17. (20 takım, 25–20 puan) | 🏟 İç saha 1.5 p/m (4 maç) vs dış saha 1.0 p/m (3 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
+     "form_home": "GMMGM",
+     "form_away": "GGGGM",
+     "ppg_home": 1.3,
+     "ppg_away": 1.5,
+     "gf_home": 1.9,
+     "ga_home": 2.1,
+     "gf_away": 1.6,
+     "ga_away": 1.7,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 2.58573463356974,
+     "xg_away": 1.367193466993999,
+     "kor_exp": 11.8,
+     "kor_line": 11.5,
+     "kor_pick": "Üst",
+     "kor_prob": 0.5068,
+     "kor_odd": null,
+     "kor_src": "model",
+     "kart_exp": 4.6,
+     "kart_line": 4.5,
+     "kart_pick": "Alt",
+     "kart_prob": 0.5232,
+     "kart_odd": null,
+     "kart_src": "model"
+    },
+    "updated_at": 1797239116.3206196
+   },
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 2G 2B 1M",
+    "⚽ H2H gol ort. 5.0",
+    "📈 Sıra: 12. vs 17. (20 takım, 25–20 puan)",
+    "🏟 İç saha 1.5 p/m (4 maç) vs dış saha 1.0 p/m (3 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": {
+    "expected": 11.8,
+    "line": 11.5,
+    "pick": "Üst",
+    "prob": 0.5068,
+    "odd": null,
+    "source": "model",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "cards": {
+    "expected": 4.6,
+    "line": 4.5,
+    "pick": "Alt",
+    "prob": 0.5232,
+    "odd": null,
+    "source": "model",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "status": "bekliyor",
+   "live": null,
+   "result": null
+  },
+  {
+   "match_id": 4475186,
+   "iddaa": 3377957,
+   "home": "Juventus",
+   "away": "Monza",
+   "league": "İtalya · Serie A",
+   "date": "14/12/2026",
+   "kickoff": "22:45",
+   "kickoff_iso": "2026-12-14T22:45:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6466,
+   "probs": {
+    "1": 0.6466,
+    "X": 0.1854,
+    "2": 0.168
+   },
+   "odds": {
+    "1": 1.2,
+    "X": 4.46,
+    "2": 6.95,
+    "alt": 1.87,
+    "ust": 1.5
+   },
+   "pick_odd": 1.2,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.6763,
+    "odd": 1.5
+   },
+   "kg_var": 0.6124,
+   "xg": {
+    "home": 2.3560244530244536,
+    "away": 1.1285007239382239
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4475186,
+     "iddaa": 3377957,
+     "home": "Juventus",
+     "away": "Monza",
+     "league": "İtalya · Serie A",
+     "match_date": "14/12/2026",
+     "kickoff": "22:45",
+     "kickoff_ts": 1797277500.0,
+     "pick": "1",
+     "confidence": 0.6466456254379451,
+     "p1": 0.6466456254379451,
+     "px": 0.18538497262580816,
+     "p2": 0.16796940193624665,
+     "odd_1": 1.2,
+     "odd_x": 4.46,
+     "odd_2": 6.95,
+     "pick_odd": 1.2,
+     "au_pick": "Üst",
+     "au_prob": 0.6762811003470397,
+     "odd_alt": 1.87,
+     "odd_ust": 1.5,
+     "au_odd": 1.5,
+     "kg_prob": 0.6123540389285771,
+     "model": "app",
+     "source": "kanal",
+     "live": 0,
+     "p_over": 0.6762811003470397,
+     "factors": "📊 H2H son 5 (ev açısından): 4G 0B 1M | ⚽ H2H gol ort. 2.6 | 📈 Sıra: 7. vs 14. (20 takım, 24–13 puan) | 🏟 İç saha 3.0 p/m (5 maç) vs dış saha 0.2 p/m (5 maç) | 🚑 Eksik: ev 7 (5 sakat, 1 cezalı, 1 diğer) · dep 4 (4 sakat)",
+     "form_home": "GMGGG",
+     "form_away": "MMGMG",
+     "ppg_home": 2.2,
+     "ppg_away": 1.0,
+     "gf_home": 2.5,
+     "ga_home": 1.1,
+     "gf_away": 1.6,
+     "ga_away": 1.9,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 2.3560244530244536,
+     "xg_away": 1.1285007239382239,
+     "kor_exp": 10.0,
+     "kor_line": 10.5,
+     "kor_pick": "Alt",
+     "kor_prob": 0.5799,
+     "kor_odd": 1.49,
+     "kor_src": "model+oran",
+     "kart_exp": 3.1,
+     "kart_line": 2.5,
+     "kart_pick": "Üst",
+     "kart_prob": 0.553,
+     "kart_odd": 1.4,
+     "kart_src": "model+oran"
+    },
+    "updated_at": 1797239116.325247
+   },
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 4G 0B 1M",
+    "⚽ H2H gol ort. 2.6",
+    "📈 Sıra: 7. vs 14. (20 takım, 24–13 puan)",
+    "🏟 İç saha 3.0 p/m (5 maç) vs dış saha 0.2 p/m (5 maç)",
+    "🚑 Eksik: ev 7 (5 sakat, 1 cezalı, 1 diğer) · dep 4 (4 sakat)"
+   ],
+   "corners": {
+    "expected": 10.0,
+    "line": 10.5,
+    "pick": "Alt",
+    "prob": 0.5799,
+    "odd": 1.49,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "cards": {
+    "expected": 3.1,
+    "line": 2.5,
+    "pick": "Üst",
+    "prob": 0.553,
+    "odd": 1.4,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "status": "bekliyor",
+   "live": null,
+   "result": null
+  }
+ ],
  "stats": {
   "settled": 6244,
-  "pending": 0,
+  "pending": 2,
   "void": 611,
   "overall": {
    "n": 12376,
@@ -3181,9 +3452,75 @@
   "runs": 10000,
   "model": "Bağımsız Poisson; seçimdeki aynı gol beklentileri",
   "assumption": "Maçlar bağımsız varsayılır. Kupon yalnız MS 1X2 seçimlerini içerir; garanti değildir.",
-  "matches": [],
+  "matches": [
+   {
+    "match_id": 4481957,
+    "home": "Volendam",
+    "away": "FC Eindhoven",
+    "pick": "1",
+    "top_scores": [
+     {
+      "score": "2-1",
+      "prob": 0.0882
+     },
+     {
+      "score": "3-1",
+      "prob": 0.0791
+     },
+     {
+      "score": "1-1",
+      "prob": 0.0722
+     }
+    ],
+    "probs": {
+     "1": 0.6389,
+     "X": 0.1772,
+     "2": 0.1839
+    },
+    "p_over25": 0.7512,
+    "p_under25": 0.24880000000000002,
+    "kg_var": 0.6885
+   },
+   {
+    "match_id": 4475186,
+    "home": "Juventus",
+    "away": "Monza",
+    "pick": "1",
+    "top_scores": [
+     {
+      "score": "2-1",
+      "prob": 0.1003
+     },
+     {
+      "score": "2-0",
+      "prob": 0.0872
+     },
+     {
+      "score": "1-1",
+      "prob": 0.0795
+     }
+    ],
+    "probs": {
+     "1": 0.652,
+     "X": 0.1814,
+     "2": 0.1666
+    },
+    "p_over25": 0.6779,
+    "p_under25": 0.32210000000000005,
+    "kg_var": 0.6113
+   }
+  ],
   "missing": [],
-  "coupon": null
+  "coupon": {
+   "legs": 2,
+   "market": "1X2",
+   "all_hit": 0.4158,
+   "hit_distribution": {
+    "0": 0.1249,
+    "1": 0.4593,
+    "2": 0.4158
+   }
+  }
  },
  "historical_note": "Eski kanal A/Ü olasılıkları saklanmadığından güvenilir eşik backtesti yapılamaz; geçmiş ilk sürümler geri kurulamaz."
 }
