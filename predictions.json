@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-14T21:36:41+03:00",
+ "generated_at": "2026-12-14T22:35:25+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -66,14 +66,14 @@
      "p1": 0.6370474898836948,
      "px": 0.1766337387355734,
      "p2": 0.18631877138073177,
-     "odd_1": 1.42,
-     "odd_x": 3.93,
+     "odd_1": 1.46,
+     "odd_x": 3.7,
      "odd_2": 3.45,
-     "pick_odd": 1.42,
+     "pick_odd": 1.46,
      "au_pick": "Üst",
      "au_prob": 0.7549179983254165,
-     "odd_alt": 3.12,
-     "odd_ust": 1.08,
+     "odd_alt": 2.59,
+     "odd_ust": 1.16,
      "au_odd": 1.12,
      "kg_prob": 0.6890365722726204,
      "model": "app",
@@ -106,7 +106,7 @@
      "kart_odd": null,
      "kart_src": "model"
     },
-    "updated_at": 1797271820.5326269
+    "updated_at": 1797273550.9983892
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 2G 2B 1M",
@@ -139,8 +139,11 @@
     "actual": null,
     "hit": null
    },
-   "status": "bekliyor",
-   "live": null,
+   "status": "canli",
+   "live": {
+    "minute": "35",
+    "score": "1-0"
+   },
    "result": null
   },
   {
@@ -201,21 +204,21 @@
      "p1": 0.6466456254379451,
      "px": 0.18538497262580816,
      "p2": 0.16796940193624665,
-     "odd_1": 1.2,
-     "odd_x": 4.46,
-     "odd_2": 6.95,
-     "pick_odd": 1.2,
+     "odd_1": 1.23,
+     "odd_x": 4.39,
+     "odd_2": 6.17,
+     "pick_odd": 1.23,
      "au_pick": "Üst",
      "au_prob": 0.6762811003470397,
-     "odd_alt": 1.87,
-     "odd_ust": 1.5,
+     "odd_alt": 2.01,
+     "odd_ust": 1.42,
      "au_odd": 1.5,
      "kg_prob": 0.6123540389285771,
      "model": "app",
-     "source": "kanal",
+     "source": "oto",
      "live": 0,
      "p_over": 0.6762811003470397,
-     "factors": "📊 H2H son 5 (ev açısından): 4G 0B 1M | ⚽ H2H gol ort. 2.6 | 📈 Sıra: 7. vs 14. (20 takım, 24–13 puan) | 🏟 İç saha 3.0 p/m (5 maç) vs dış saha 0.2 p/m (5 maç) | 🚑 Eksik: ev 7 (5 sakat, 1 cezalı, 1 diğer) · dep 4 (4 sakat)",
+     "factors": "📊 H2H son 5 (ev açısından): 4G 0B 1M | ⚽ H2H gol ort. 2.6 | 📈 Sıra: 7. vs 14. (20 takım, 24–13 puan) | 🏟 İç saha 3.0 p/m (5 maç) vs dış saha 0.2 p/m (5 maç) | 🚑 Eksik: ev 6 (4 sakat, 1 cezalı, 1 diğer) · dep 4 (4 sakat)",
      "form_home": "GMGGG",
      "form_away": "MMGMG",
      "ppg_home": 2.2,
@@ -231,7 +234,7 @@
      "kor_exp": 10.0,
      "kor_line": 10.5,
      "kor_pick": "Alt",
-     "kor_prob": 0.5799,
+     "kor_prob": 0.5807,
      "kor_odd": 1.49,
      "kor_src": "model+oran",
      "kart_exp": 3.1,
@@ -241,7 +244,7 @@
      "kart_odd": 1.4,
      "kart_src": "model+oran"
     },
-    "updated_at": 1797239116.325247
+    "updated_at": 1797276078.5259573
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 4G 0B 1M",
