@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-14T20:36:26+03:00",
+ "generated_at": "2026-12-14T21:36:41+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -66,18 +66,18 @@
      "p1": 0.6370474898836948,
      "px": 0.1766337387355734,
      "p2": 0.18631877138073177,
-     "odd_1": 1.48,
-     "odd_x": 3.71,
-     "odd_2": 3.28,
-     "pick_odd": 1.48,
+     "odd_1": 1.42,
+     "odd_x": 3.93,
+     "odd_2": 3.45,
+     "pick_odd": 1.42,
      "au_pick": "Üst",
      "au_prob": 0.7549179983254165,
-     "odd_alt": 2.78,
-     "odd_ust": 1.12,
+     "odd_alt": 3.12,
+     "odd_ust": 1.08,
      "au_odd": 1.12,
      "kg_prob": 0.6890365722726204,
      "model": "app",
-     "source": "kanal",
+     "source": "oto",
      "live": 0,
      "p_over": 0.7549179983254165,
      "factors": "📊 H2H son 5 (ev açısından): 2G 2B 1M | ⚽ H2H gol ort. 5.0 | 📈 Sıra: 12. vs 17. (20 takım, 25–20 puan) | 🏟 İç saha 1.5 p/m (4 maç) vs dış saha 1.0 p/m (3 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
@@ -106,7 +106,7 @@
      "kart_odd": null,
      "kart_src": "model"
     },
-    "updated_at": 1797239116.3206196
+    "updated_at": 1797271820.5326269
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 2G 2B 1M",
