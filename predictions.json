@@ -1,152 +1,13 @@
 {
  "version": 2,
- "generated_at": "2026-12-18T23:55:13+03:00",
+ "generated_at": "2026-12-19T00:06:36+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
  "model": {
   "text": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson (k=5). 1X2 ≥%60, A/Ü ≥%58. Korner/kart deneysel; ana güvene dahil değil."
  },
- "predictions": [
-  {
-   "match_id": 4495548,
-   "iddaa": 3386933,
-   "home": "Bayern Münih",
-   "away": "Werder Bremen",
-   "league": "Almanya · Bundesliga",
-   "date": "18/12/2026",
-   "kickoff": "22:30",
-   "kickoff_iso": "2026-12-18T22:30:00+03:00",
-   "pick": "1",
-   "pick_label": "MS 1 (ev)",
-   "confidence": 0.6516,
-   "probs": {
-    "1": 0.6516,
-    "X": 0.1706,
-    "2": 0.1778
-   },
-   "odds": {
-    "1": 1.17,
-    "X": 5.39,
-    "2": 6.34,
-    "alt": 3.3,
-    "ust": 1.11
-   },
-   "pick_odd": 1.17,
-   "alt_ust": {
-    "pick": "Üst",
-    "p_over": 0.7701,
-    "odd": 1.11
-   },
-   "kg_var": 0.6963,
-   "xg": {
-    "home": 2.6804470742932285,
-    "away": 1.3764290538521307
-   },
-   "form": null,
-   "model": "app",
-   "source": "kanal",
-   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
-   "data_status": "hazır",
-   "first_published": true,
-   "publication_basis": "first_published",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": {
-    "record": {
-     "match_id": 4495548,
-     "iddaa": 3386933,
-     "home": "Bayern Münih",
-     "away": "Werder Bremen",
-     "league": "Almanya · Bundesliga",
-     "match_date": "18/12/2026",
-     "kickoff": "22:30",
-     "kickoff_ts": 1797622200.0,
-     "pick": "1",
-     "confidence": 0.6515917493351152,
-     "p1": 0.6515917493351152,
-     "px": 0.17063984677660685,
-     "p2": 0.17776840388827791,
-     "odd_1": 1.08,
-     "odd_x": 6.56,
-     "odd_2": 8.19,
-     "pick_odd": 1.08,
-     "au_pick": "Üst",
-     "au_prob": 0.7701125465929051,
-     "odd_alt": 4.21,
-     "odd_ust": 1.0,
-     "au_odd": 1.11,
-     "kg_prob": 0.6962919464522989,
-     "model": "app",
-     "source": "oto",
-     "live": 0,
-     "p_over": 0.7701125465929051,
-     "factors": "📊 H2H son 5 (ev açısından): 4G 0B 1M | ⚽ H2H gol ort. 3.2 | 📈 Sıra: 4. vs 7. (18 takım, 26–19 puan) | 🏟 İç saha 1.6 p/m (5 maç) vs dış saha 0.8 p/m (5 maç) | 🚑 Eksik: ev 6 (5 sakat, 1 cezalı) · dep 11 (10 sakat, 1 cezalı)",
-     "form_home": "BGGMM",
-     "form_away": "MGBMM",
-     "ppg_home": 1.5,
-     "ppg_away": 1.2,
-     "gf_home": 1.9,
-     "ga_home": 1.5,
-     "gf_away": 1.9,
-     "ga_away": 1.8,
-     "n_home": 10,
-     "n_away": 10,
-     "xg_home": 2.6804470742932285,
-     "xg_away": 1.3764290538521307,
-     "kor_exp": 10.2,
-     "kor_line": 10.5,
-     "kor_pick": "Alt",
-     "kor_prob": 0.559,
-     "kor_odd": 1.56,
-     "kor_src": "model+oran",
-     "kart_exp": 3.4,
-     "kart_line": 2.5,
-     "kart_pick": "Üst",
-     "kart_prob": 0.6145,
-     "kart_odd": 1.39,
-     "kart_src": "model+oran"
-    },
-    "updated_at": 1797622001.09194
-   },
-   "factors": [
-    "📊 H2H son 5 (ev açısından): 4G 0B 1M",
-    "⚽ H2H gol ort. 3.2",
-    "📈 Sıra: 4. vs 7. (18 takım, 26–19 puan)",
-    "🏟 İç saha 1.6 p/m (5 maç) vs dış saha 0.8 p/m (5 maç)",
-    "🚑 Eksik: ev 6 (5 sakat, 1 cezalı) · dep 11 (10 sakat, 1 cezalı)"
-   ],
-   "corners": {
-    "expected": 10.4,
-    "line": 10.5,
-    "pick": "Alt",
-    "prob": 0.5349,
-    "odd": 1.69,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": null,
-    "hit": null
-   },
-   "cards": {
-    "expected": 3.5,
-    "line": 3.5,
-    "pick": "Alt",
-    "prob": 0.5614,
-    "odd": 1.43,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": null,
-    "hit": null
-   },
-   "status": "canli",
-   "live": {
-    "minute": "65",
-    "score": "1-0"
-   },
-   "result": null
-  }
- ],
+ "predictions": [],
  "stats": {
   "settled": 6246,
   "pending": 1,
@@ -3360,50 +3221,13 @@
   }
  ],
  "simulation": {
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "runs": 10000,
   "model": "Bağımsız Poisson; seçimdeki aynı gol beklentileri",
   "assumption": "Maçlar bağımsız varsayılır. Kupon yalnız MS 1X2 seçimlerini içerir; garanti değildir.",
-  "matches": [
-   {
-    "match_id": 4495548,
-    "home": "Bayern Münih",
-    "away": "Werder Bremen",
-    "pick": "1",
-    "top_scores": [
-     {
-      "score": "2-1",
-      "prob": 0.0827
-     },
-     {
-      "score": "3-1",
-      "prob": 0.0704
-     },
-     {
-      "score": "2-0",
-      "prob": 0.0647
-     }
-    ],
-    "probs": {
-     "1": 0.6488,
-     "X": 0.1684,
-     "2": 0.1828
-    },
-    "p_over25": 0.761,
-    "p_under25": 0.239,
-    "kg_var": 0.6926
-   }
-  ],
+  "matches": [],
   "missing": [],
-  "coupon": {
-   "legs": 1,
-   "market": "1X2",
-   "all_hit": 0.6488,
-   "hit_distribution": {
-    "0": 0.3512,
-    "1": 0.6488
-   }
-  }
+  "coupon": null
  },
  "historical_note": "Eski kanal A/Ü olasılıkları saklanmadığından güvenilir eşik backtesti yapılamaz; geçmiş ilk sürümler geri kurulamaz."
 }
