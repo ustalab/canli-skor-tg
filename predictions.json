@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-19T00:06:36+03:00",
+ "generated_at": "2026-12-19T01:25:25+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -9,48 +9,48 @@
  },
  "predictions": [],
  "stats": {
-  "settled": 6246,
-  "pending": 1,
+  "settled": 6247,
+  "pending": 0,
   "void": 611,
   "overall": {
-   "n": 12380,
-   "hits": 6876,
+   "n": 12382,
+   "hits": 6877,
    "rate": 0.5554,
-   "roi": -0.1625,
-   "profit": -1878.3,
-   "roi_n": 11557
+   "roi": -0.1626,
+   "profit": -1879.13,
+   "roi_n": 11559
   },
   "ms1x2": {
-   "n": 6246,
-   "hits": 3258,
-   "rate": 0.5216,
-   "roi": -0.1537,
-   "profit": -959.99,
-   "roi_n": 6246
+   "n": 6247,
+   "hits": 3259,
+   "rate": 0.5217,
+   "roi": -0.1536,
+   "profit": -959.82,
+   "roi_n": 6247
   },
   "alt_ust": {
-   "n": 6134,
+   "n": 6135,
    "hits": 3618,
-   "rate": 0.5898,
-   "roi": -0.1729,
-   "profit": -918.31,
-   "roi_n": 5311
+   "rate": 0.5897,
+   "roi": -0.1731,
+   "profit": -919.31,
+   "roi_n": 5312
   },
   "korner": {
-   "n": 2771,
-   "hits": 1505,
-   "rate": 0.5431,
-   "roi": -0.1272,
-   "profit": -129.5,
-   "roi_n": 1018
+   "n": 2772,
+   "hits": 1506,
+   "rate": 0.5433,
+   "roi": -0.1264,
+   "profit": -128.81,
+   "roi_n": 1019
   },
   "kart": {
-   "n": 1795,
-   "hits": 983,
-   "rate": 0.5476,
-   "roi": -0.1823,
-   "profit": -112.49,
-   "roi_n": 617
+   "n": 1796,
+   "hits": 984,
+   "rate": 0.5479,
+   "roi": -0.1813,
+   "profit": -112.06,
+   "roi_n": 618
   },
   "bands": [
    {
@@ -82,12 +82,12 @@
    },
    {
     "label": "≥ %65",
-    "n": 182,
-    "hits": 127,
-    "rate": 0.6978,
-    "roi": -0.0523,
-    "profit": -9.51,
-    "roi_n": 182
+    "n": 183,
+    "hits": 128,
+    "rate": 0.6995,
+    "roi": -0.051,
+    "profit": -9.34,
+    "roi_n": 183
    }
   ],
   "model": {
@@ -108,69 +108,209 @@
     "roi_n": 512
    },
    "app": {
-    "n": 406,
-    "hits": 262,
-    "rate": 0.6453,
-    "roi": -0.0907,
-    "profit": -36.81,
-    "roi_n": 406
+    "n": 407,
+    "hits": 263,
+    "rate": 0.6462,
+    "roi": -0.09,
+    "profit": -36.64,
+    "roi_n": 407
    }
   },
   "last7": {
    "ms1x2": {
-    "n": 13,
-    "hits": 11,
-    "rate": 0.8462,
-    "roi": 0.02,
-    "profit": 0.26,
-    "roi_n": 13
+    "n": 14,
+    "hits": 12,
+    "rate": 0.8571,
+    "roi": 0.0307,
+    "profit": 0.43,
+    "roi_n": 14
    },
    "alt_ust": {
-    "n": 11,
+    "n": 12,
     "hits": 10,
-    "rate": 0.9091,
-    "roi": 0.0991,
-    "profit": 1.09,
-    "roi_n": 11
+    "rate": 0.8333,
+    "roi": 0.0075,
+    "profit": 0.09,
+    "roi_n": 12
    }
   },
   "channel": {
    "ms1x2": {
-    "n": 399,
-    "hits": 256,
-    "rate": 0.6416,
-    "roi": -0.0917,
-    "profit": -36.58,
-    "roi_n": 399
+    "n": 400,
+    "hits": 257,
+    "rate": 0.6425,
+    "roi": -0.091,
+    "profit": -36.41,
+    "roi_n": 400
    },
    "alt_ust": {
-    "n": 395,
+    "n": 396,
     "hits": 264,
-    "rate": 0.6684,
-    "roi": -0.0968,
-    "profit": -36.38,
-    "roi_n": 376
+    "rate": 0.6667,
+    "roi": -0.0992,
+    "profit": -37.38,
+    "roi_n": 377
    },
    "korner": {
-    "n": 267,
-    "hits": 144,
-    "rate": 0.5393,
-    "roi": -0.1631,
-    "profit": -35.56,
-    "roi_n": 218
+    "n": 268,
+    "hits": 145,
+    "rate": 0.541,
+    "roi": -0.1592,
+    "profit": -34.87,
+    "roi_n": 219
    },
    "kart": {
-    "n": 247,
-    "hits": 134,
-    "rate": 0.5425,
-    "roi": -0.1469,
-    "profit": -22.63,
-    "roi_n": 154
+    "n": 248,
+    "hits": 135,
+    "rate": 0.5444,
+    "roi": -0.1432,
+    "profit": -22.2,
+    "roi_n": 155
    },
-   "days": 55
+   "days": 56
   }
  },
  "history": [
+  {
+   "match_id": 4495548,
+   "iddaa": 3386933,
+   "home": "Bayern Münih",
+   "away": "Werder Bremen",
+   "league": "Almanya · Bundesliga",
+   "date": "18/12/2026",
+   "kickoff": "22:30",
+   "kickoff_iso": "2026-12-18T22:30:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6516,
+   "probs": {
+    "1": 0.6516,
+    "X": 0.1706,
+    "2": 0.1778
+   },
+   "odds": {
+    "1": 1.17,
+    "X": 5.39,
+    "2": 6.34,
+    "alt": 3.3,
+    "ust": 1.11
+   },
+   "pick_odd": 1.17,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.7701,
+    "odd": 1.11
+   },
+   "kg_var": 0.6963,
+   "xg": {
+    "home": 2.6804470742932285,
+    "away": 1.3764290538521307
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4495548,
+     "iddaa": 3386933,
+     "home": "Bayern Münih",
+     "away": "Werder Bremen",
+     "league": "Almanya · Bundesliga",
+     "match_date": "18/12/2026",
+     "kickoff": "22:30",
+     "kickoff_ts": 1797622200.0,
+     "pick": "1",
+     "confidence": 0.6515917493351152,
+     "p1": 0.6515917493351152,
+     "px": 0.17063984677660685,
+     "p2": 0.17776840388827791,
+     "odd_1": 1.08,
+     "odd_x": 6.56,
+     "odd_2": 8.19,
+     "pick_odd": 1.08,
+     "au_pick": "Üst",
+     "au_prob": 0.7701125465929051,
+     "odd_alt": 4.21,
+     "odd_ust": 1.0,
+     "au_odd": 1.11,
+     "kg_prob": 0.6962919464522989,
+     "model": "app",
+     "source": "oto",
+     "live": 0,
+     "p_over": 0.7701125465929051,
+     "factors": "📊 H2H son 5 (ev açısından): 4G 0B 1M | ⚽ H2H gol ort. 3.2 | 📈 Sıra: 4. vs 7. (18 takım, 26–19 puan) | 🏟 İç saha 1.6 p/m (5 maç) vs dış saha 0.8 p/m (5 maç) | 🚑 Eksik: ev 6 (5 sakat, 1 cezalı) · dep 11 (10 sakat, 1 cezalı)",
+     "form_home": "BGGMM",
+     "form_away": "MGBMM",
+     "ppg_home": 1.5,
+     "ppg_away": 1.2,
+     "gf_home": 1.9,
+     "ga_home": 1.5,
+     "gf_away": 1.9,
+     "ga_away": 1.8,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 2.6804470742932285,
+     "xg_away": 1.3764290538521307,
+     "kor_exp": 10.2,
+     "kor_line": 10.5,
+     "kor_pick": "Alt",
+     "kor_prob": 0.559,
+     "kor_odd": 1.56,
+     "kor_src": "model+oran",
+     "kart_exp": 3.4,
+     "kart_line": 2.5,
+     "kart_pick": "Üst",
+     "kart_prob": 0.6145,
+     "kart_odd": 1.39,
+     "kart_src": "model+oran"
+    },
+    "updated_at": 1797622001.09194
+   },
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 4G 0B 1M",
+    "⚽ H2H gol ort. 3.2",
+    "📈 Sıra: 4. vs 7. (18 takım, 26–19 puan)",
+    "🏟 İç saha 1.6 p/m (5 maç) vs dış saha 0.8 p/m (5 maç)",
+    "🚑 Eksik: ev 6 (5 sakat, 1 cezalı) · dep 11 (10 sakat, 1 cezalı)"
+   ],
+   "corners": {
+    "expected": 10.4,
+    "line": 10.5,
+    "pick": "Alt",
+    "prob": 0.5349,
+    "odd": 1.69,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": 9,
+    "hit": true
+   },
+   "cards": {
+    "expected": 3.5,
+    "line": 3.5,
+    "pick": "Alt",
+    "prob": 0.5614,
+    "odd": 1.43,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": 0,
+    "hit": true
+   },
+   "status": "bitti",
+   "live": null,
+   "result": {
+    "score": "2-0",
+    "outcome": "1",
+    "hit_1x2": true,
+    "hit_au": false
+   }
+  },
   {
    "match_id": 4475186,
    "iddaa": 3377957,
@@ -3100,123 +3240,6 @@
     "outcome": "X",
     "hit_1x2": false,
     "hit_au": false
-   }
-  },
-  {
-   "match_id": 4492402,
-   "iddaa": 3357103,
-   "home": "Barcelona",
-   "away": "Celta Vigo",
-   "league": "İspanya · LaLiga",
-   "date": "05/12/2026",
-   "kickoff": "23:00",
-   "kickoff_iso": "2026-12-05T23:00:00+03:00",
-   "pick": "1",
-   "pick_label": "MS 1 (ev)",
-   "confidence": 0.6925,
-   "probs": {
-    "1": 0.6925,
-    "X": 0.1715,
-    "2": 0.136
-   },
-   "odds": {
-    "1": 1.0,
-    "X": 7.13,
-    "2": 11.9,
-    "alt": 2.93,
-    "ust": 1.17
-   },
-   "pick_odd": 1.0,
-   "alt_ust": {
-    "pick": "Üst",
-    "p_over": 0.6749,
-    "odd": 1.17
-   },
-   "kg_var": 0.5819,
-   "xg": {
-    "home": 2.4666603110973533,
-    "away": 1.010249260950317
-   },
-   "form": null,
-   "model": "app",
-   "source": "kanal",
-   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
-   "data_status": "hazır",
-   "first_published": true,
-   "publication_basis": "first_published",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": {
-    "record": {
-     "match_id": 4492402,
-     "iddaa": 3357103,
-     "home": "Barcelona",
-     "away": "Celta Vigo",
-     "league": "İspanya · LaLiga",
-     "match_date": "05/12/2026",
-     "kickoff": "23:00",
-     "kickoff_ts": 1796500800.0,
-     "pick": "1",
-     "confidence": 0.6925400180042532,
-     "p1": 0.6925400180042532,
-     "px": 0.17145891880508043,
-     "p2": 0.13600106319066638,
-     "odd_1": 1.05,
-     "odd_x": 6.47,
-     "odd_2": 10.3,
-     "pick_odd": 1.05,
-     "au_pick": "Üst",
-     "au_prob": 0.6748608804266327,
-     "odd_alt": 2.83,
-     "odd_ust": 1.17,
-     "au_odd": 1.17,
-     "kg_prob": 0.5819067427175937,
-     "model": "app",
-     "source": "oto",
-     "live": 0,
-     "p_over": 0.6748608804266327,
-     "factors": "📊 H2H son 5 (ev açısından): 4G 0B 1M | ⚽ H2H gol ort. 3.8 | 📈 Sıra: 1. vs 15. (20 takım, 42–13 puan) | 🏟 İç saha 2.4 p/m (5 maç) vs dış saha 1.2 p/m (5 maç)",
-     "form_home": "GGGGG",
-     "form_away": "GMMMM",
-     "ppg_home": 2.4,
-     "ppg_away": 0.8,
-     "gf_home": 3.3,
-     "ga_home": 1.5,
-     "gf_away": 1.1,
-     "ga_away": 1.3,
-     "n_home": 10,
-     "n_away": 10,
-     "xg_home": 2.4666603110973533,
-     "xg_away": 1.010249260950317,
-     "kor_exp": 9.6,
-     "kor_line": 9.5,
-     "kor_pick": "Alt",
-     "kor_prob": 0.5222,
-     "kor_odd": 1.63,
-     "kor_src": "model+oran",
-     "kart_exp": 4.2,
-     "kart_line": 3.5,
-     "kart_pick": "Üst",
-     "kart_prob": 0.5624,
-     "kart_odd": 1.63,
-     "kart_src": "model+oran"
-    },
-    "updated_at": 1796500552.6896603
-   },
-   "factors": [
-    "📊 H2H son 5 (ev açısından): 4G 0B 1M",
-    "⚽ H2H gol ort. 3.8",
-    "📈 Sıra: 1. vs 15. (20 takım, 42–13 puan)",
-    "🏟 İç saha 2.4 p/m (5 maç) vs dış saha 1.2 p/m (5 maç)"
-   ],
-   "corners": null,
-   "cards": null,
-   "status": "bitti",
-   "live": null,
-   "result": {
-    "score": "4-1",
-    "outcome": "1",
-    "hit_1x2": true,
-    "hit_au": true
    }
   }
  ],
