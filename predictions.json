@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-19T14:36:12+03:00",
+ "generated_at": "2026-12-19T15:07:08+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -139,18 +139,18 @@
      "p1": 0.6166666986548249,
      "px": 0.19368042318873235,
      "p2": 0.18965287815644266,
-     "odd_1": 1.36,
-     "odd_x": 3.94,
-     "odd_2": 4.69,
-     "pick_odd": 1.36,
+     "odd_1": 1.34,
+     "odd_x": 4.04,
+     "odd_2": 4.8,
+     "pick_odd": 1.34,
      "au_pick": "Üst",
      "au_prob": 0.6746057089102221,
-     "odd_alt": 2.13,
-     "odd_ust": 1.36,
+     "odd_alt": 2.22,
+     "odd_ust": 1.33,
      "au_odd": 1.36,
      "kg_prob": 0.6264581734687859,
      "model": "app",
-     "source": "kanal",
+     "source": "oto",
      "live": 0,
      "p_over": 0.6746057089102221,
      "factors": "📈 Sıra: 8. vs 13. (18 takım, 24–15 puan) | 🏟 İç saha 2.6 p/m (5 maç) vs dış saha 1.4 p/m (5 maç) | 🚑 Eksik: ev 7 (6 sakat, 1 cezalı) · dep 5 (4 sakat, 1 cezalı)",
@@ -179,7 +179,7 @@
      "kart_odd": null,
      "kart_src": "model"
     },
-    "updated_at": 1797671104.7175684
+    "updated_at": 1797681274.5648637
    },
    "factors": [
     "📈 Sıra: 8. vs 13. (18 takım, 24–15 puan)",
