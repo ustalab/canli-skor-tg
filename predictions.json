@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-19T19:56:11+03:00",
+ "generated_at": "2026-12-19T20:25:40+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -368,8 +368,8 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 12,
+    "hit": false
    },
    "cards": {
     "expected": 4.8,
@@ -380,12 +380,17 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 7,
+    "hit": false
    },
-   "status": "bekliyor",
+   "status": "bitti",
    "live": null,
-   "result": null
+   "result": {
+    "score": "3-2",
+    "outcome": "1",
+    "hit_1x2": true,
+    "hit_au": true
+   }
   },
   {
    "match_id": 4542794,
@@ -519,7 +524,7 @@
    },
    "status": "canli",
    "live": {
-    "minute": "47",
+    "minute": "66",
     "score": "1-0"
    },
    "result": null
@@ -824,20 +829,20 @@
    "roi_n": 5315
   },
   "korner": {
-   "n": 2775,
+   "n": 2776,
    "hits": 1508,
-   "rate": 0.5434,
-   "roi": -0.1259,
-   "profit": -128.66,
-   "roi_n": 1022
+   "rate": 0.5432,
+   "roi": -0.1267,
+   "profit": -129.66,
+   "roi_n": 1023
   },
   "kart": {
-   "n": 1799,
+   "n": 1800,
    "hits": 984,
-   "rate": 0.547,
-   "roi": -0.184,
-   "profit": -114.06,
-   "roi_n": 620
+   "rate": 0.5467,
+   "roi": -0.1853,
+   "profit": -115.06,
+   "roi_n": 621
   },
   "bands": [
    {
@@ -1018,8 +1023,8 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 12,
+    "hit": false
    },
    "cards": {
     "expected": 4.8,
@@ -1030,8 +1035,8 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 7,
+    "hit": false
    },
    "status": "bitti",
    "live": null,
