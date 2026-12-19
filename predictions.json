@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-19T13:55:36+03:00",
+ "generated_at": "2026-12-19T14:26:12+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -8,6 +8,79 @@
   "text": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson (k=5). 1X2 ≥%60, A/Ü ≥%58. Korner/kart deneysel; ana güvene dahil değil."
  },
  "predictions": [
+  {
+   "match_id": 4488941,
+   "iddaa": 3392578,
+   "home": "Swansea City",
+   "away": "Preston North End",
+   "league": "İngiltere · Championship",
+   "date": "19/12/2026",
+   "kickoff": "15:30",
+   "kickoff_iso": "2026-12-19T15:30:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.611,
+   "probs": {
+    "1": 0.611,
+    "X": 0.214,
+    "2": 0.175
+   },
+   "odds": {
+    "1": 1.35,
+    "X": 3.9,
+    "2": 4.9,
+    "alt": 1.98,
+    "ust": 1.43
+   },
+   "pick_odd": 1.35,
+   "alt_ust": null,
+   "kg_var": 0.5241,
+   "xg": {
+    "home": 1.9592745660136963,
+    "away": 0.941937193241541
+   },
+   "form": null,
+   "model": "app",
+   "source": "oto",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": false,
+   "publication_basis": "latest_model",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": null,
+   "factors": [
+    "📈 Sıra: 6. vs 24. (24 takım, 34–14 puan)",
+    "🏟 İç saha 1.8 p/m (4 maç) vs dış saha 1.2 p/m (4 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": {
+    "expected": 11.2,
+    "line": 10.5,
+    "pick": "Üst",
+    "prob": 0.5486,
+    "odd": 1.6,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "cards": {
+    "expected": 4.3,
+    "line": 4.5,
+    "pick": "Alt",
+    "prob": 0.5726,
+    "odd": 1.46,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "status": "bekliyor",
+   "live": null,
+   "result": null
+  },
   {
    "match_id": 4542790,
    "iddaa": 3392720,
@@ -548,7 +621,7 @@
  ],
  "stats": {
   "settled": 6247,
-  "pending": 4,
+  "pending": 5,
   "void": 611,
   "overall": {
    "n": 12382,
