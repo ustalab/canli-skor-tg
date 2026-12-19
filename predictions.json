@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-19T16:05:49+03:00",
+ "generated_at": "2026-12-19T16:15:17+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -79,7 +79,7 @@
    },
    "status": "canli",
    "live": {
-    "minute": "36",
+    "minute": "IY",
     "score": "1-0"
    },
    "result": null
@@ -215,9 +215,88 @@
    },
    "status": "canli",
    "live": {
-    "minute": "5",
+    "minute": "25",
     "score": "0-1"
    },
+   "result": null
+  },
+  {
+   "match_id": 4495556,
+   "iddaa": 3391699,
+   "home": "Elversberg",
+   "away": "Hamburg",
+   "league": "Almanya · Bundesliga",
+   "date": "19/12/2026",
+   "kickoff": "17:30",
+   "kickoff_iso": "2026-12-19T17:30:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6074,
+   "probs": {
+    "1": 0.6074,
+    "X": 0.1825,
+    "2": 0.2102
+   },
+   "odds": {
+    "1": 1.47,
+    "X": 3.7,
+    "2": 3.95,
+    "alt": 2.19,
+    "ust": 1.35
+   },
+   "pick_odd": 1.47,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.7632,
+    "odd": 1.35
+   },
+   "kg_var": 0.7093,
+   "xg": {
+    "home": 2.5388301173402867,
+    "away": 1.4700723116925445
+   },
+   "form": null,
+   "model": "app",
+   "source": "oto",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": false,
+   "publication_basis": "latest_model",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": null,
+   "factors": [
+    "📊 H2H son 4 (ev açısından): 2G 1B 1M",
+    "⚽ H2H gol ort. 2.5",
+    "📈 Sıra: 8. vs 14. (18 takım, 19–16 puan)",
+    "🏟 İç saha 1.8 p/m (5 maç) vs dış saha 0.8 p/m (4 maç)",
+    "🚑 Eksik: ev 1 (1 sakat) · dep 5 (5 sakat)"
+   ],
+   "corners": {
+    "expected": 10.9,
+    "line": 10.5,
+    "pick": "Üst",
+    "prob": 0.5114,
+    "odd": 1.63,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "cards": {
+    "expected": 4.5,
+    "line": 4.5,
+    "pick": "Alt",
+    "prob": 0.5394,
+    "odd": 1.52,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "status": "bekliyor",
+   "live": null,
    "result": null
   },
   {
@@ -627,7 +706,7 @@
  ],
  "stats": {
   "settled": 6247,
-  "pending": 5,
+  "pending": 6,
   "void": 611,
   "overall": {
    "n": 12382,
