@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-19T15:36:42+03:00",
+ "generated_at": "2026-12-19T16:05:49+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -79,8 +79,8 @@
    },
    "status": "canli",
    "live": {
-    "minute": "7",
-    "score": "0-0"
+    "minute": "36",
+    "score": "1-0"
    },
    "result": null
   },
@@ -142,14 +142,14 @@
      "p1": 0.6166666986548249,
      "px": 0.19368042318873235,
      "p2": 0.18965287815644266,
-     "odd_1": 1.34,
-     "odd_x": 4.04,
-     "odd_2": 4.8,
-     "pick_odd": 1.34,
+     "odd_1": 1.39,
+     "odd_x": 3.87,
+     "odd_2": 4.53,
+     "pick_odd": 1.39,
      "au_pick": "Üst",
      "au_prob": 0.6746057089102221,
-     "odd_alt": 2.22,
-     "odd_ust": 1.33,
+     "odd_alt": 2.13,
+     "odd_ust": 1.37,
      "au_odd": 1.36,
      "kg_prob": 0.6264581734687859,
      "model": "app",
@@ -182,7 +182,7 @@
      "kart_odd": null,
      "kart_src": "model"
     },
-    "updated_at": 1797682653.3339736
+    "updated_at": 1797684489.092667
    },
    "factors": [
     "📈 Sıra: 8. vs 13. (18 takım, 24–15 puan)",
@@ -213,8 +213,11 @@
     "actual": null,
     "hit": null
    },
-   "status": "bekliyor",
-   "live": null,
+   "status": "canli",
+   "live": {
+    "minute": "5",
+    "score": "0-1"
+   },
    "result": null
   },
   {
