@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-20T00:55:23+03:00",
+ "generated_at": "2026-12-20T01:06:28+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -9,48 +9,48 @@
  },
  "predictions": [],
  "stats": {
-  "settled": 6253,
-  "pending": 1,
+  "settled": 6254,
+  "pending": 0,
   "void": 611,
   "overall": {
-   "n": 12393,
-   "hits": 6880,
+   "n": 12395,
+   "hits": 6882,
    "rate": 0.5552,
    "roi": -0.163,
    "profit": -1886.07,
-   "roi_n": 11570
+   "roi_n": 11572
   },
   "ms1x2": {
-   "n": 6253,
-   "hits": 3260,
-   "rate": 0.5213,
-   "roi": -0.1543,
+   "n": 6254,
+   "hits": 3261,
+   "rate": 0.5214,
+   "roi": -0.1542,
    "profit": -964.53,
-   "roi_n": 6253
+   "roi_n": 6254
   },
   "alt_ust": {
-   "n": 6140,
-   "hits": 3620,
+   "n": 6141,
+   "hits": 3621,
    "rate": 0.5896,
    "roi": -0.1733,
    "profit": -921.54,
-   "roi_n": 5317
+   "roi_n": 5318
   },
   "korner": {
-   "n": 2778,
+   "n": 2779,
    "hits": 1509,
-   "rate": 0.5432,
-   "roi": -0.127,
-   "profit": -130.18,
-   "roi_n": 1025
+   "rate": 0.543,
+   "roi": -0.1279,
+   "profit": -131.18,
+   "roi_n": 1026
   },
   "kart": {
-   "n": 1802,
+   "n": 1803,
    "hits": 986,
-   "rate": 0.5472,
-   "roi": -0.1843,
-   "profit": -114.61,
-   "roi_n": 622
+   "rate": 0.5469,
+   "roi": -0.1856,
+   "profit": -115.61,
+   "roi_n": 623
   },
   "bands": [
    {
@@ -73,12 +73,12 @@
    },
    {
     "label": "%55–65",
-    "n": 631,
-    "hits": 455,
-    "rate": 0.7211,
-    "roi": -0.141,
+    "n": 632,
+    "hits": 456,
+    "rate": 0.7215,
+    "roi": -0.1407,
     "profit": -88.94,
-    "roi_n": 631
+    "roi_n": 632
    },
    {
     "label": "≥ %65",
@@ -108,69 +108,209 @@
     "roi_n": 512
    },
    "app": {
-    "n": 413,
-    "hits": 264,
-    "rate": 0.6392,
-    "roi": -0.1001,
+    "n": 414,
+    "hits": 265,
+    "rate": 0.6401,
+    "roi": -0.0999,
     "profit": -41.35,
-    "roi_n": 413
+    "roi_n": 414
    }
   },
   "last7": {
    "ms1x2": {
-    "n": 17,
-    "hits": 10,
-    "rate": 0.5882,
-    "roi": -0.2865,
+    "n": 18,
+    "hits": 11,
+    "rate": 0.6111,
+    "roi": -0.2706,
     "profit": -4.87,
-    "roi_n": 17
+    "roi_n": 18
    },
    "alt_ust": {
-    "n": 14,
-    "hits": 9,
-    "rate": 0.6429,
-    "roi": -0.205,
+    "n": 15,
+    "hits": 10,
+    "rate": 0.6667,
+    "roi": -0.1913,
     "profit": -2.87,
-    "roi_n": 14
+    "roi_n": 15
    }
   },
   "channel": {
    "ms1x2": {
-    "n": 403,
-    "hits": 257,
-    "rate": 0.6377,
-    "roi": -0.0978,
+    "n": 404,
+    "hits": 258,
+    "rate": 0.6386,
+    "roi": -0.0975,
     "profit": -39.41,
-    "roi_n": 403
+    "roi_n": 404
    },
    "alt_ust": {
-    "n": 399,
-    "hits": 265,
-    "rate": 0.6642,
-    "roi": -0.1024,
+    "n": 400,
+    "hits": 266,
+    "rate": 0.665,
+    "roi": -0.1021,
     "profit": -38.9,
-    "roi_n": 380
+    "roi_n": 381
    },
    "korner": {
-    "n": 271,
+    "n": 272,
     "hits": 147,
-    "rate": 0.5424,
-    "roi": -0.1569,
-    "profit": -34.84,
-    "roi_n": 222
+    "rate": 0.5404,
+    "roi": -0.1607,
+    "profit": -35.84,
+    "roi_n": 223
    },
    "kart": {
-    "n": 251,
+    "n": 252,
     "hits": 137,
-    "rate": 0.5458,
-    "roi": -0.1394,
-    "profit": -21.75,
-    "roi_n": 156
+    "rate": 0.5437,
+    "roi": -0.1449,
+    "profit": -22.75,
+    "roi_n": 157
    },
    "days": 57
   }
  },
  "history": [
+  {
+   "match_id": 4492423,
+   "iddaa": 3392284,
+   "home": "Barcelona",
+   "away": "Real Sociedad",
+   "league": "İspanya · LaLiga",
+   "date": "19/12/2026",
+   "kickoff": "23:00",
+   "kickoff_iso": "2026-12-19T23:00:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6491,
+   "probs": {
+    "1": 0.6491,
+    "X": 0.1644,
+    "2": 0.1865
+   },
+   "odds": {
+    "1": 1.0,
+    "X": 8.24,
+    "2": 12.0,
+    "alt": 4.52,
+    "ust": 1.0
+   },
+   "pick_odd": 1.0,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.8163,
+    "odd": 1.0
+   },
+   "kg_var": 0.742,
+   "xg": {
+    "home": 2.8666143790849676,
+    "away": 1.5453089492207142
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4492423,
+     "iddaa": 3392284,
+     "home": "Barcelona",
+     "away": "Real Sociedad",
+     "league": "İspanya · LaLiga",
+     "match_date": "19/12/2026",
+     "kickoff": "23:00",
+     "kickoff_ts": 1797710400.0,
+     "pick": "1",
+     "confidence": 0.6490777881460679,
+     "p1": 0.6490777881460679,
+     "px": 0.16442502743095372,
+     "p2": 0.18649718442297838,
+     "odd_1": 1.0,
+     "odd_x": 8.16,
+     "odd_2": 12.1,
+     "pick_odd": 1.0,
+     "au_pick": "Üst",
+     "au_prob": 0.8162701366676366,
+     "odd_alt": 4.3,
+     "odd_ust": 1.0,
+     "au_odd": 1.0,
+     "kg_prob": 0.7419946305608722,
+     "model": "app",
+     "source": "oto",
+     "live": 0,
+     "p_over": 0.8162701366676366,
+     "factors": "📊 H2H son 5 (ev açısından): 4G 0B 1M | ⚽ H2H gol ort. 2.2 | 📈 Sıra: 1. vs 6. (20 takım, 48–25 puan) | 🏟 İç saha 3.0 p/m (5 maç) vs dış saha 0.8 p/m (4 maç) | 🚑 Eksik: ev 4 (4 sakat) · dep 3 (3 sakat)",
+     "form_home": "GGGGG",
+     "form_away": "MMGGG",
+     "ppg_home": 3.0,
+     "ppg_away": 1.3,
+     "gf_home": 3.4,
+     "ga_home": 0.8,
+     "gf_away": 1.5,
+     "ga_away": 2.0,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 2.8666143790849676,
+     "xg_away": 1.5453089492207142,
+     "kor_exp": 10.9,
+     "kor_line": 10.5,
+     "kor_pick": "Üst",
+     "kor_prob": 0.5211,
+     "kor_odd": 1.5,
+     "kor_src": "model+oran",
+     "kart_exp": 4.1,
+     "kart_line": 3.5,
+     "kart_pick": "Üst",
+     "kart_prob": 0.546,
+     "kart_odd": 1.74,
+     "kart_src": "model+oran"
+    },
+    "updated_at": 1797710992.847628
+   },
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 4G 0B 1M",
+    "⚽ H2H gol ort. 2.2",
+    "📈 Sıra: 1. vs 6. (20 takım, 48–25 puan)",
+    "🏟 İç saha 3.0 p/m (5 maç) vs dış saha 0.8 p/m (4 maç)",
+    "🚑 Eksik: ev 5 (5 sakat) · dep 2 (2 sakat)"
+   ],
+   "corners": {
+    "expected": 10.9,
+    "line": 10.5,
+    "pick": "Üst",
+    "prob": 0.5147,
+    "odd": 1.53,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": 10,
+    "hit": false
+   },
+   "cards": {
+    "expected": 4.1,
+    "line": 3.5,
+    "pick": "Üst",
+    "prob": 0.557,
+    "odd": 1.67,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": 3,
+    "hit": false
+   },
+   "status": "bitti",
+   "live": null,
+   "result": {
+    "score": "3-0",
+    "outcome": "1",
+    "hit_1x2": true,
+    "hit_au": true
+   }
+  },
   {
    "match_id": 4475198,
    "iddaa": 3391916,
@@ -3034,146 +3174,6 @@
     "outcome": "2",
     "hit_1x2": true,
     "hit_au": true
-   }
-  },
-  {
-   "match_id": 4488920,
-   "iddaa": 3364001,
-   "home": "Southampton",
-   "away": "Burnley",
-   "league": "İngiltere · Championship",
-   "date": "09/12/2026",
-   "kickoff": "23:00",
-   "kickoff_iso": "2026-12-09T23:00:00+03:00",
-   "pick": "1",
-   "pick_label": "MS 1 (ev)",
-   "confidence": 0.6415,
-   "probs": {
-    "1": 0.6415,
-    "X": 0.1792,
-    "2": 0.1793
-   },
-   "odds": {
-    "1": 1.42,
-    "X": 3.77,
-    "2": 4.26,
-    "alt": 2.15,
-    "ust": 1.35
-   },
-   "pick_odd": 1.42,
-   "alt_ust": {
-    "pick": "Üst",
-    "p_over": 0.7293,
-    "odd": 1.35
-   },
-   "kg_var": 0.6634,
-   "xg": {
-    "home": 2.508446325396281,
-    "away": 1.2805970630618266
-   },
-   "form": null,
-   "model": "app",
-   "source": "kanal",
-   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
-   "data_status": "hazır",
-   "first_published": true,
-   "publication_basis": "first_published",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": {
-    "record": {
-     "match_id": 4488920,
-     "iddaa": 3364001,
-     "home": "Southampton",
-     "away": "Burnley",
-     "league": "İngiltere · Championship",
-     "match_date": "09/12/2026",
-     "kickoff": "23:00",
-     "kickoff_ts": 1796846400.0,
-     "pick": "1",
-     "confidence": 0.6414541408565414,
-     "p1": 0.6414541408565414,
-     "px": 0.1792118601100506,
-     "p2": 0.1793339990334081,
-     "odd_1": 1.46,
-     "odd_x": 3.72,
-     "odd_2": 4.04,
-     "pick_odd": 1.46,
-     "au_pick": "Üst",
-     "au_prob": 0.7293290482425396,
-     "odd_alt": 2.14,
-     "odd_ust": 1.36,
-     "au_odd": 1.35,
-     "kg_prob": 0.663351281429211,
-     "model": "app",
-     "source": "oto",
-     "live": 0,
-     "p_over": 0.7293290482425396,
-     "factors": "📊 H2H son 5 (ev açısından): 2G 1B 2M | ⚽ H2H gol ort. 2.6 | 📈 Sıra: 7. vs 22. (24 takım, 31–15 puan) | 🏟 İç saha 2.5 p/m (4 maç) vs dış saha 1.0 p/m (4 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
-     "form_home": "MGBGM",
-     "form_away": "MBMGB",
-     "ppg_home": 1.8,
-     "ppg_away": 0.8,
-     "gf_home": 1.5,
-     "ga_home": 1.0,
-     "gf_away": 1.3,
-     "ga_away": 1.9,
-     "n_home": 10,
-     "n_away": 10,
-     "xg_home": 2.508446325396281,
-     "xg_away": 1.2805970630618266,
-     "kor_exp": 10.7,
-     "kor_line": 10.5,
-     "kor_pick": "Alt",
-     "kor_prob": 0.5069,
-     "kor_odd": 1.57,
-     "kor_src": "model+oran",
-     "kart_exp": 4.1,
-     "kart_line": 3.5,
-     "kart_pick": "Üst",
-     "kart_prob": 0.5471,
-     "kart_odd": 1.59,
-     "kart_src": "model+oran"
-    },
-    "updated_at": 1796844410.3951027
-   },
-   "factors": [
-    "📊 H2H son 5 (ev açısından): 2G 1B 2M",
-    "⚽ H2H gol ort. 2.6",
-    "📈 Sıra: 7. vs 22. (24 takım, 31–15 puan)",
-    "🏟 İç saha 2.5 p/m (4 maç) vs dış saha 1.0 p/m (4 maç)",
-    "🚑 Eksik: kayıtlı sakat/cezalı yok"
-   ],
-   "corners": {
-    "expected": 10.6,
-    "line": 10.5,
-    "pick": "Alt",
-    "prob": 0.5189,
-    "odd": 1.51,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 11,
-    "hit": false
-   },
-   "cards": {
-    "expected": 4.3,
-    "line": 3.5,
-    "pick": "Üst",
-    "prob": 0.5876,
-    "odd": 1.41,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 5,
-    "hit": true
-   },
-   "status": "bitti",
-   "live": null,
-   "result": {
-    "score": "1-1",
-    "outcome": "X",
-    "hit_1x2": false,
-    "hit_au": false
    }
   }
  ],
