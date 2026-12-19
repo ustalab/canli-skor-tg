@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-19T17:55:56+03:00",
+ "generated_at": "2026-12-19T18:05:13+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -200,8 +200,8 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 8,
+    "hit": true
    },
    "cards": {
     "expected": 4.0,
@@ -212,12 +212,17 @@
     "source": "model",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 5,
+    "hit": false
    },
-   "status": "bekliyor",
+   "status": "bitti",
    "live": null,
-   "result": null
+   "result": {
+    "score": "1-1",
+    "outcome": "X",
+    "hit_1x2": false,
+    "hit_au": false
+   }
   },
   {
    "match_id": 4495556,
@@ -296,7 +301,7 @@
    },
    "status": "canli",
    "live": {
-    "minute": "26",
+    "minute": "34",
     "score": "0-0"
    },
    "result": null
@@ -376,8 +381,11 @@
     "actual": null,
     "hit": null
    },
-   "status": "bekliyor",
-   "live": null,
+   "status": "canli",
+   "live": {
+    "minute": "4",
+    "score": "0-0"
+   },
    "result": null
   },
   {
@@ -439,8 +447,8 @@
      "px": 0.19400259639265882,
      "p2": 0.19503208093588467,
      "odd_1": 1.06,
-     "odd_x": 6.94,
-     "odd_2": 11.6,
+     "odd_x": 7.0,
+     "odd_2": 12.65,
      "pick_odd": 1.06,
      "au_pick": "Üst",
      "au_prob": 0.6819063179910783,
@@ -449,10 +457,10 @@
      "au_odd": 1.23,
      "kg_prob": 0.6355568630380484,
      "model": "app",
-     "source": "kanal",
+     "source": "oto",
      "live": 0,
      "p_over": 0.6819063179910783,
-     "factors": "📊 H2H son 5 (ev açısından): 5G 0B 0M | ⚽ H2H gol ort. 2.6 | 📈 Sıra: 1. vs 15. (18 takım, 38–13 puan) | 🏟 İç saha 3.0 p/m (6 maç) vs dış saha 0.8 p/m (5 maç)",
+     "factors": "📊 H2H son 5 (ev açısından): 5G 0B 0M | ⚽ H2H gol ort. 2.6 | 📈 Sıra: 1. vs 15. (18 takım, 38–13 puan) | 🏟 İç saha 3.0 p/m (6 maç) vs dış saha 0.8 p/m (5 maç) | 🚑 Eksik: ev 2 (2 sakat) · dep 2 (2 sakat)",
      "form_home": "GBGBG",
      "form_away": "MMGBM",
      "ppg_home": 2.6,
@@ -478,7 +486,7 @@
      "kart_odd": null,
      "kart_src": "model"
     },
-    "updated_at": 1797671104.7214918
+    "updated_at": 1797692703.3108208
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 5G 0B 0M",
