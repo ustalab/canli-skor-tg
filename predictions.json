@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-20T19:35:17+03:00",
+ "generated_at": "2026-12-20T20:25:15+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -235,8 +235,8 @@
    "cards": null,
    "status": "canli",
    "live": {
-    "minute": "3",
-    "score": "0-0"
+    "minute": "IY",
+    "score": "2-1"
    },
    "result": null
   }
