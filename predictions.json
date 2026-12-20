@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-20T21:36:23+03:00",
+ "generated_at": "2026-12-20T21:47:56+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -261,9 +261,9 @@
    },
    "odds": {
     "1": 1.0,
-    "X": 10.1,
+    "X": 10.15,
     "2": 17.15,
-    "alt": 3.94,
+    "alt": 3.93,
     "ust": 1.05
    },
    "pick_odd": 1.0,
@@ -293,8 +293,30 @@
     "🏟 İç saha 2.2 p/m (6 maç) vs dış saha 1.5 p/m (4 maç)",
     "🚑 Eksik: ev 6 (6 sakat) · dep 3 (3 sakat)"
    ],
-   "corners": null,
-   "cards": null,
+   "corners": {
+    "expected": 11.2,
+    "line": 11.5,
+    "pick": "Alt",
+    "prob": 0.5606,
+    "odd": 1.55,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "cards": {
+    "expected": 3.5,
+    "line": 3.5,
+    "pick": "Alt",
+    "prob": 0.5619,
+    "odd": null,
+    "source": "model",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
    "status": "bekliyor",
    "live": null,
    "result": null
