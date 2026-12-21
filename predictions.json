@@ -1,13 +1,176 @@
 {
  "version": 2,
- "generated_at": "2026-12-21T23:25:45+03:00",
+ "generated_at": "2026-12-22T00:16:55+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
  "model": {
   "text": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson (k=5). 1X2 ≥%60, A/Ü ≥%58. Korner/kart deneysel; ana güvene dahil değil."
  },
- "predictions": [
+ "predictions": [],
+ "stats": {
+  "settled": 6258,
+  "pending": 0,
+  "void": 611,
+  "overall": {
+   "n": 12403,
+   "hits": 6889,
+   "rate": 0.5554,
+   "roi": -0.1629,
+   "profit": -1886.02,
+   "roi_n": 11580
+  },
+  "ms1x2": {
+   "n": 6258,
+   "hits": 3265,
+   "rate": 0.5217,
+   "roi": -0.1541,
+   "profit": -964.22,
+   "roi_n": 6258
+  },
+  "alt_ust": {
+   "n": 6145,
+   "hits": 3624,
+   "rate": 0.5897,
+   "roi": -0.1732,
+   "profit": -921.8,
+   "roi_n": 5322
+  },
+  "korner": {
+   "n": 2781,
+   "hits": 1510,
+   "rate": 0.543,
+   "roi": -0.128,
+   "profit": -131.61,
+   "roi_n": 1028
+  },
+  "kart": {
+   "n": 1805,
+   "hits": 988,
+   "rate": 0.5474,
+   "roi": -0.1856,
+   "profit": -115.61,
+   "roi_n": 623
+  },
+  "bands": [
+   {
+    "label": "< %45",
+    "n": 3973,
+    "hits": 1768,
+    "rate": 0.445,
+    "roi": -0.1686,
+    "profit": -670.04,
+    "roi_n": 3973
+   },
+   {
+    "label": "%45–55",
+    "n": 1466,
+    "hits": 909,
+    "rate": 0.6201,
+    "roi": -0.1338,
+    "profit": -196.21,
+    "roi_n": 1466
+   },
+   {
+    "label": "%55–65",
+    "n": 634,
+    "hits": 458,
+    "rate": 0.7224,
+    "roi": -0.1398,
+    "profit": -88.63,
+    "roi_n": 634
+   },
+   {
+    "label": "≥ %65",
+    "n": 185,
+    "hits": 130,
+    "rate": 0.7027,
+    "roi": -0.0505,
+    "profit": -9.34,
+    "roi_n": 185
+   }
+  ],
+  "model": {
+   "form": {
+    "n": 5328,
+    "hits": 2745,
+    "rate": 0.5152,
+    "roi": -0.1537,
+    "profit": -818.78,
+    "roi_n": 5328
+   },
+   "oran": {
+    "n": 512,
+    "hits": 251,
+    "rate": 0.4902,
+    "roi": -0.2039,
+    "profit": -104.4,
+    "roi_n": 512
+   },
+   "app": {
+    "n": 418,
+    "hits": 269,
+    "rate": 0.6435,
+    "roi": -0.0982,
+    "profit": -41.04,
+    "roi_n": 418
+   }
+  },
+  "last7": {
+   "ms1x2": {
+    "n": 12,
+    "hits": 7,
+    "rate": 0.5833,
+    "roi": -0.3525,
+    "profit": -4.23,
+    "roi_n": 12
+   },
+   "alt_ust": {
+    "n": 11,
+    "hits": 6,
+    "rate": 0.5455,
+    "roi": -0.3173,
+    "profit": -3.49,
+    "roi_n": 11
+   }
+  },
+  "channel": {
+   "ms1x2": {
+    "n": 407,
+    "hits": 261,
+    "rate": 0.6413,
+    "roi": -0.0961,
+    "profit": -39.1,
+    "roi_n": 407
+   },
+   "alt_ust": {
+    "n": 403,
+    "hits": 269,
+    "rate": 0.6675,
+    "roi": -0.0994,
+    "profit": -38.16,
+    "roi_n": 384
+   },
+   "korner": {
+    "n": 273,
+    "hits": 148,
+    "rate": 0.5421,
+    "roi": -0.1575,
+    "profit": -35.27,
+    "roi_n": 224
+   },
+   "kart": {
+    "n": 253,
+    "hits": 138,
+    "rate": 0.5455,
+    "roi": -0.1449,
+    "profit": -22.75,
+    "roi_n": 157
+   },
+   "days": 59
+  }
+ },
+ "history": [
   {
    "match_id": 4517087,
    "iddaa": 3392024,
@@ -124,8 +287,8 @@
     "source": "model+oran",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 8,
+    "hit": true
    },
    "cards": {
     "expected": 4.8,
@@ -136,180 +299,18 @@
     "source": "model",
     "experimental": true,
     "label": "deneysel",
-    "actual": null,
-    "hit": null
+    "actual": 0,
+    "hit": true
    },
-   "status": "canli",
-   "live": {
-    "minute": "81",
-    "score": "1-5"
-   },
-   "result": null
-  }
- ],
- "stats": {
-  "settled": 6257,
-  "pending": 1,
-  "void": 611,
-  "overall": {
-   "n": 12401,
-   "hits": 6887,
-   "rate": 0.5554,
-   "roi": -0.1629,
-   "profit": -1886.13,
-   "roi_n": 11578
-  },
-  "ms1x2": {
-   "n": 6257,
-   "hits": 3264,
-   "rate": 0.5217,
-   "roi": -0.1541,
-   "profit": -964.22,
-   "roi_n": 6257
-  },
-  "alt_ust": {
-   "n": 6144,
-   "hits": 3623,
-   "rate": 0.5897,
-   "roi": -0.1733,
-   "profit": -921.91,
-   "roi_n": 5321
-  },
-  "korner": {
-   "n": 2780,
-   "hits": 1509,
-   "rate": 0.5428,
-   "roi": -0.1287,
-   "profit": -132.18,
-   "roi_n": 1027
-  },
-  "kart": {
-   "n": 1804,
-   "hits": 987,
-   "rate": 0.5471,
-   "roi": -0.1856,
-   "profit": -115.61,
-   "roi_n": 623
-  },
-  "bands": [
-   {
-    "label": "< %45",
-    "n": 3973,
-    "hits": 1768,
-    "rate": 0.445,
-    "roi": -0.1686,
-    "profit": -670.04,
-    "roi_n": 3973
-   },
-   {
-    "label": "%45–55",
-    "n": 1466,
-    "hits": 909,
-    "rate": 0.6201,
-    "roi": -0.1338,
-    "profit": -196.21,
-    "roi_n": 1466
-   },
-   {
-    "label": "%55–65",
-    "n": 634,
-    "hits": 458,
-    "rate": 0.7224,
-    "roi": -0.1398,
-    "profit": -88.63,
-    "roi_n": 634
-   },
-   {
-    "label": "≥ %65",
-    "n": 184,
-    "hits": 129,
-    "rate": 0.7011,
-    "roi": -0.0508,
-    "profit": -9.34,
-    "roi_n": 184
-   }
-  ],
-  "model": {
-   "form": {
-    "n": 5328,
-    "hits": 2745,
-    "rate": 0.5152,
-    "roi": -0.1537,
-    "profit": -818.78,
-    "roi_n": 5328
-   },
-   "oran": {
-    "n": 512,
-    "hits": 251,
-    "rate": 0.4902,
-    "roi": -0.2039,
-    "profit": -104.4,
-    "roi_n": 512
-   },
-   "app": {
-    "n": 417,
-    "hits": 268,
-    "rate": 0.6427,
-    "roi": -0.0984,
-    "profit": -41.04,
-    "roi_n": 417
+   "status": "bitti",
+   "live": null,
+   "result": {
+    "score": "2-5",
+    "outcome": "2",
+    "hit_1x2": true,
+    "hit_au": true
    }
   },
-  "last7": {
-   "ms1x2": {
-    "n": 11,
-    "hits": 6,
-    "rate": 0.5455,
-    "roi": -0.3845,
-    "profit": -4.23,
-    "roi_n": 11
-   },
-   "alt_ust": {
-    "n": 10,
-    "hits": 5,
-    "rate": 0.5,
-    "roi": -0.36,
-    "profit": -3.6,
-    "roi_n": 10
-   }
-  },
-  "channel": {
-   "ms1x2": {
-    "n": 406,
-    "hits": 260,
-    "rate": 0.6404,
-    "roi": -0.0963,
-    "profit": -39.1,
-    "roi_n": 406
-   },
-   "alt_ust": {
-    "n": 402,
-    "hits": 268,
-    "rate": 0.6667,
-    "roi": -0.0999,
-    "profit": -38.27,
-    "roi_n": 383
-   },
-   "korner": {
-    "n": 272,
-    "hits": 147,
-    "rate": 0.5404,
-    "roi": -0.1607,
-    "profit": -35.84,
-    "roi_n": 223
-   },
-   "kart": {
-    "n": 252,
-    "hits": 137,
-    "rate": 0.5437,
-    "roi": -0.1449,
-    "profit": -22.75,
-    "roi_n": 157
-   },
-   "days": 58
-  }
- },
- "history": [
   {
    "match_id": 4481633,
    "iddaa": 3391760,
@@ -3076,193 +3077,16 @@
     "hit_1x2": true,
     "hit_au": true
    }
-  },
-  {
-   "match_id": 4480789,
-   "iddaa": 3368594,
-   "home": "Genk",
-   "away": "OH Leuven",
-   "league": "Belçika · Pro Lig",
-   "date": "11/12/2026",
-   "kickoff": "22:45",
-   "kickoff_iso": "2026-12-11T22:45:00+03:00",
-   "pick": "1",
-   "pick_label": "MS 1 (ev)",
-   "confidence": 0.6228,
-   "probs": {
-    "1": 0.6228,
-    "X": 0.2,
-    "2": 0.1773
-   },
-   "odds": {
-    "1": 1.4,
-    "X": 3.83,
-    "2": 4.46,
-    "alt": 2.1,
-    "ust": 1.38
-   },
-   "pick_odd": 1.4,
-   "alt_ust": {
-    "pick": "Üst",
-    "p_over": 0.6223,
-    "odd": 1.38
-   },
-   "kg_var": 0.5774,
-   "xg": {
-    "home": 2.151042998027614,
-    "away": 1.0597131074054151
-   },
-   "form": null,
-   "model": "app",
-   "source": "kanal",
-   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
-   "data_status": "hazır",
-   "first_published": true,
-   "publication_basis": "first_published",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": {
-    "record": {
-     "match_id": 4480789,
-     "iddaa": 3368594,
-     "home": "Genk",
-     "away": "OH Leuven",
-     "league": "Belçika · Pro Lig",
-     "match_date": "11/12/2026",
-     "kickoff": "22:45",
-     "kickoff_ts": 1797018300.0,
-     "pick": "1",
-     "confidence": 0.62275652982663,
-     "p1": 0.62275652982663,
-     "px": 0.19997504132748783,
-     "p2": 0.17726842884588218,
-     "odd_1": 1.38,
-     "odd_x": 3.83,
-     "odd_2": 4.64,
-     "pick_odd": 1.38,
-     "au_pick": "Üst",
-     "au_prob": 0.6223365552169565,
-     "odd_alt": 2.04,
-     "odd_ust": 1.41,
-     "au_odd": 1.38,
-     "kg_prob": 0.5774081623917094,
-     "model": "app",
-     "source": "oto",
-     "live": 0,
-     "p_over": 0.6223365552169565,
-     "factors": "📊 H2H son 5 (ev açısından): 3G 1B 1M | ⚽ H2H gol ort. 2.4 | 📈 Sıra: 7. vs 14. (18 takım, 19–13 puan) | 🏟 İç saha 1.8 p/m (5 maç) vs dış saha 1.8 p/m (4 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
-     "form_home": "MMGBG",
-     "form_away": "GGMBG",
-     "ppg_home": 1.6,
-     "ppg_away": 1.9,
-     "gf_home": 1.9,
-     "ga_home": 1.1,
-     "gf_away": 1.5,
-     "ga_away": 0.9,
-     "n_home": 10,
-     "n_away": 10,
-     "xg_home": 2.151042998027614,
-     "xg_away": 1.0597131074054151,
-     "kor_exp": 11.0,
-     "kor_line": 10.5,
-     "kor_pick": "Üst",
-     "kor_prob": 0.5285,
-     "kor_odd": 1.58,
-     "kor_src": "model+oran",
-     "kart_exp": 5.3,
-     "kart_line": 5.5,
-     "kart_pick": "Alt",
-     "kart_prob": 0.5782,
-     "kart_odd": null,
-     "kart_src": "model"
-    },
-    "updated_at": 1797017621.7043526
-   },
-   "factors": [
-    "📊 H2H son 5 (ev açısından): 3G 1B 1M",
-    "⚽ H2H gol ort. 2.4",
-    "📈 Sıra: 7. vs 14. (18 takım, 19–13 puan)",
-    "🏟 İç saha 1.8 p/m (5 maç) vs dış saha 1.8 p/m (4 maç)",
-    "🚑 Eksik: kayıtlı sakat/cezalı yok"
-   ],
-   "corners": {
-    "expected": 11.2,
-    "line": 10.5,
-    "pick": "Üst",
-    "prob": 0.5496,
-    "odd": 1.48,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 13,
-    "hit": true
-   },
-   "cards": {
-    "expected": 5.3,
-    "line": 5.5,
-    "pick": "Alt",
-    "prob": 0.5782,
-    "odd": null,
-    "source": "model",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 3,
-    "hit": true
-   },
-   "status": "bitti",
-   "live": null,
-   "result": {
-    "score": "0-2",
-    "outcome": "2",
-    "hit_1x2": false,
-    "hit_au": false
-   }
   }
  ],
  "simulation": {
-  "day": "2026-12-21",
+  "day": "2026-12-22",
   "runs": 10000,
   "model": "Bağımsız Poisson; seçimdeki aynı gol beklentileri",
   "assumption": "Maçlar bağımsız varsayılır. Kupon yalnız MS 1X2 seçimlerini içerir; garanti değildir.",
-  "matches": [
-   {
-    "match_id": 4517087,
-    "home": "Rio Ave",
-    "away": "Benfica",
-    "pick": "2",
-    "top_scores": [
-     {
-      "score": "1-2",
-      "prob": 0.0905
-     },
-     {
-      "score": "1-3",
-      "prob": 0.0784
-     },
-     {
-      "score": "1-1",
-      "prob": 0.0781
-     }
-    ],
-    "probs": {
-     "1": 0.1654,
-     "X": 0.1797,
-     "2": 0.6549
-    },
-    "p_over25": 0.7027,
-    "p_under25": 0.2973,
-    "kg_var": 0.6326
-   }
-  ],
+  "matches": [],
   "missing": [],
-  "coupon": {
-   "legs": 1,
-   "market": "1X2",
-   "all_hit": 0.6549,
-   "hit_distribution": {
-    "0": 0.3451,
-    "1": 0.6549
-   }
-  }
+  "coupon": null
  },
  "historical_note": "Eski kanal A/Ü olasılıkları saklanmadığından güvenilir eşik backtesti yapılamaz; geçmiş ilk sürümler geri kurulamaz."
 }
