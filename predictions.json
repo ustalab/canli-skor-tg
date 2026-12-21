@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-21T21:35:40+03:00",
+ "generated_at": "2026-12-21T22:05:28+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -67,13 +67,13 @@
      "px": 0.1789278959117987,
      "p2": 0.654992768743625,
      "odd_1": 17.15,
-     "odd_x": 10.5,
+     "odd_x": 10.25,
      "odd_2": 1.0,
      "pick_odd": 1.0,
      "au_pick": "Üst",
      "au_prob": 0.7051320618740076,
-     "odd_alt": 3.62,
-     "odd_ust": 1.08,
+     "odd_alt": 3.53,
+     "odd_ust": 1.09,
      "au_odd": 1.11,
      "kg_prob": 0.6339497425162192,
      "model": "app",
@@ -106,7 +106,7 @@
      "kart_odd": null,
      "kart_src": "model"
     },
-    "updated_at": 1797877556.0252328
+    "updated_at": 1797878333.7646894
    },
    "factors": [
     "📊 H2H son 5 (ev açısından): 0G 2B 3M",
@@ -139,8 +139,11 @@
     "actual": null,
     "hit": null
    },
-   "status": "bekliyor",
-   "live": null,
+   "status": "canli",
+   "live": {
+    "minute": "18",
+    "score": "1-0"
+   },
    "result": null
   }
  ],
@@ -254,20 +257,20 @@
   },
   "last7": {
    "ms1x2": {
-    "n": 13,
-    "hits": 7,
-    "rate": 0.5385,
-    "roi": -0.3654,
-    "profit": -4.75,
-    "roi_n": 13
+    "n": 12,
+    "hits": 6,
+    "rate": 0.5,
+    "roi": -0.4358,
+    "profit": -5.23,
+    "roi_n": 12
    },
    "alt_ust": {
-    "n": 12,
-    "hits": 7,
-    "rate": 0.5833,
-    "roi": -0.2483,
-    "profit": -2.98,
-    "roi_n": 12
+    "n": 11,
+    "hits": 6,
+    "rate": 0.5455,
+    "roi": -0.2818,
+    "profit": -3.1,
+    "roi_n": 11
    }
   },
   "channel": {
