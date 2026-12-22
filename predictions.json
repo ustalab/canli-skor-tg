@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-23T01:25:54+03:00",
+ "generated_at": "2026-12-23T02:06:56+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -9,45 +9,45 @@
  },
  "predictions": [],
  "stats": {
-  "settled": 6258,
-  "pending": 1,
+  "settled": 6259,
+  "pending": 0,
   "void": 611,
   "overall": {
-   "n": 12403,
-   "hits": 6889,
-   "rate": 0.5554,
-   "roi": -0.1629,
-   "profit": -1886.02,
-   "roi_n": 11580
+   "n": 12405,
+   "hits": 6891,
+   "rate": 0.5555,
+   "roi": -0.1628,
+   "profit": -1885.83,
+   "roi_n": 11582
   },
   "ms1x2": {
-   "n": 6258,
-   "hits": 3265,
-   "rate": 0.5217,
+   "n": 6259,
+   "hits": 3266,
+   "rate": 0.5218,
    "roi": -0.1541,
    "profit": -964.22,
-   "roi_n": 6258
+   "roi_n": 6259
   },
   "alt_ust": {
-   "n": 6145,
-   "hits": 3624,
-   "rate": 0.5897,
-   "roi": -0.1732,
-   "profit": -921.8,
-   "roi_n": 5322
+   "n": 6146,
+   "hits": 3625,
+   "rate": 0.5898,
+   "roi": -0.1731,
+   "profit": -921.61,
+   "roi_n": 5323
   },
   "korner": {
-   "n": 2781,
-   "hits": 1510,
-   "rate": 0.543,
-   "roi": -0.128,
-   "profit": -131.61,
-   "roi_n": 1028
+   "n": 2782,
+   "hits": 1511,
+   "rate": 0.5431,
+   "roi": -0.1274,
+   "profit": -131.14,
+   "roi_n": 1029
   },
   "kart": {
-   "n": 1805,
+   "n": 1806,
    "hits": 988,
-   "rate": 0.5474,
+   "rate": 0.5471,
    "roi": -0.1856,
    "profit": -115.61,
    "roi_n": 623
@@ -73,12 +73,12 @@
    },
    {
     "label": "%55–65",
-    "n": 634,
-    "hits": 458,
-    "rate": 0.7224,
-    "roi": -0.1398,
+    "n": 635,
+    "hits": 459,
+    "rate": 0.7228,
+    "roi": -0.1396,
     "profit": -88.63,
-    "roi_n": 634
+    "roi_n": 635
    },
    {
     "label": "≥ %65",
@@ -108,69 +108,208 @@
     "roi_n": 512
    },
    "app": {
-    "n": 418,
-    "hits": 269,
-    "rate": 0.6435,
-    "roi": -0.0982,
+    "n": 419,
+    "hits": 270,
+    "rate": 0.6444,
+    "roi": -0.0979,
     "profit": -41.04,
-    "roi_n": 418
+    "roi_n": 419
    }
   },
   "last7": {
    "ms1x2": {
+    "n": 13,
+    "hits": 8,
+    "rate": 0.6154,
+    "roi": -0.3254,
+    "profit": -4.23,
+    "roi_n": 13
+   },
+   "alt_ust": {
     "n": 12,
     "hits": 7,
     "rate": 0.5833,
-    "roi": -0.3525,
-    "profit": -4.23,
+    "roi": -0.275,
+    "profit": -3.3,
     "roi_n": 12
-   },
-   "alt_ust": {
-    "n": 11,
-    "hits": 6,
-    "rate": 0.5455,
-    "roi": -0.3173,
-    "profit": -3.49,
-    "roi_n": 11
    }
   },
   "channel": {
    "ms1x2": {
-    "n": 407,
-    "hits": 261,
-    "rate": 0.6413,
-    "roi": -0.0961,
+    "n": 408,
+    "hits": 262,
+    "rate": 0.6422,
+    "roi": -0.0958,
     "profit": -39.1,
-    "roi_n": 407
+    "roi_n": 408
    },
    "alt_ust": {
-    "n": 403,
-    "hits": 269,
-    "rate": 0.6675,
-    "roi": -0.0994,
-    "profit": -38.16,
-    "roi_n": 384
+    "n": 404,
+    "hits": 270,
+    "rate": 0.6683,
+    "roi": -0.0986,
+    "profit": -37.97,
+    "roi_n": 385
    },
    "korner": {
-    "n": 273,
-    "hits": 148,
-    "rate": 0.5421,
-    "roi": -0.1575,
-    "profit": -35.27,
-    "roi_n": 224
+    "n": 274,
+    "hits": 149,
+    "rate": 0.5438,
+    "roi": -0.1547,
+    "profit": -34.8,
+    "roi_n": 225
    },
    "kart": {
-    "n": 253,
+    "n": 254,
     "hits": 138,
-    "rate": 0.5455,
+    "rate": 0.5433,
     "roi": -0.1449,
     "profit": -22.75,
     "roi_n": 157
    },
-   "days": 59
+   "days": 60
   }
  },
  "history": [
+  {
+   "match_id": 4517089,
+   "iddaa": 3392022,
+   "home": "Sporting CP",
+   "away": "Estoril",
+   "league": "Portekiz · Premier Lig",
+   "date": "22/12/2026",
+   "kickoff": "23:45",
+   "kickoff_iso": "2026-12-22T23:45:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6437,
+   "probs": {
+    "1": 0.6437,
+    "X": 0.1922,
+    "2": 0.1641
+   },
+   "odds": {
+    "1": 1.0,
+    "X": 6.82,
+    "2": 11.55,
+    "alt": 2.76,
+    "ust": 1.19
+   },
+   "pick_odd": 1.0,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.635,
+    "odd": 1.19
+   },
+   "kg_var": 0.5769,
+   "xg": {
+    "home": 2.233398185148186,
+    "away": 1.0388514922577425
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4517089,
+     "iddaa": 3392022,
+     "home": "Sporting CP",
+     "away": "Estoril",
+     "league": "Portekiz · Premier Lig",
+     "match_date": "22/12/2026",
+     "kickoff": "23:45",
+     "kickoff_ts": 1797972300.0,
+     "pick": "1",
+     "confidence": 0.6437088214518757,
+     "p1": 0.6437088214518757,
+     "px": 0.19219138511930056,
+     "p2": 0.16409979342882378,
+     "odd_1": 1.0,
+     "odd_x": 6.9,
+     "odd_2": 12.15,
+     "pick_odd": 1.0,
+     "au_pick": "Üst",
+     "au_prob": 0.6349700278726235,
+     "odd_alt": 2.6,
+     "odd_ust": 1.23,
+     "au_odd": 1.19,
+     "kg_prob": 0.5768965116066039,
+     "model": "app",
+     "source": "oto",
+     "live": 0,
+     "p_over": 0.6349700278726235,
+     "factors": "📊 H2H son 5 (ev açısından): 5G 0B 0M | ⚽ H2H gol ort. 2.4 | 📈 Sıra: 3. vs 18. (18 takım, 30–6 puan) | 🏟 İç saha 2.6 p/m (5 maç) vs dış saha 0.2 p/m (5 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
+     "form_home": "MGBGG",
+     "form_away": "MMMBG",
+     "ppg_home": 2.3,
+     "ppg_away": 0.5,
+     "gf_home": 2.4,
+     "ga_home": 0.7,
+     "gf_away": 0.9,
+     "ga_away": 2.0,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 2.233398185148186,
+     "xg_away": 1.0388514922577425,
+     "kor_exp": 10.2,
+     "kor_line": 10.5,
+     "kor_pick": "Alt",
+     "kor_prob": 0.558,
+     "kor_odd": 1.61,
+     "kor_src": "model+oran",
+     "kart_exp": 4.9,
+     "kart_line": 4.5,
+     "kart_pick": "Üst",
+     "kart_prob": 0.524,
+     "kart_odd": null,
+     "kart_src": "model"
+    },
+    "updated_at": 1797971758.7078092
+   },
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 5G 0B 0M",
+    "⚽ H2H gol ort. 2.4",
+    "📈 Sıra: 3. vs 18. (18 takım, 30–6 puan)",
+    "🏟 İç saha 2.6 p/m (5 maç) vs dış saha 0.2 p/m (5 maç)"
+   ],
+   "corners": {
+    "expected": 9.9,
+    "line": 9.5,
+    "pick": "Üst",
+    "prob": 0.5182,
+    "odd": 1.47,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": 11,
+    "hit": true
+   },
+   "cards": {
+    "expected": 4.6,
+    "line": 4.5,
+    "pick": "Alt",
+    "prob": 0.5287,
+    "odd": null,
+    "source": "model",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": 7,
+    "hit": false
+   },
+   "status": "bitti",
+   "live": null,
+   "result": {
+    "score": "3-1",
+    "outcome": "1",
+    "hit_1x2": true,
+    "hit_au": true
+   }
+  },
   {
    "match_id": 4517087,
    "iddaa": 3392024,
@@ -2991,88 +3130,6 @@
    "live": null,
    "result": {
     "score": "2-1",
-    "outcome": "1",
-    "hit_1x2": true,
-    "hit_au": true
-   }
-  },
-  {
-   "match_id": 4488928,
-   "iddaa": 3372929,
-   "home": "Queens Park Rangers",
-   "away": "Watford",
-   "league": "İngiltere · Championship",
-   "date": "12/12/2026",
-   "kickoff": "15:30",
-   "kickoff_iso": "2026-12-12T15:30:00+03:00",
-   "pick": "1",
-   "pick_label": "MS 1 (ev)",
-   "confidence": 0.6364,
-   "probs": {
-    "1": 0.6364,
-    "X": 0.2025,
-    "2": 0.1611
-   },
-   "odds": {
-    "1": 1.29,
-    "X": 4.04,
-    "2": 5.51,
-    "alt": 1.93,
-    "ust": 1.47
-   },
-   "pick_odd": 1.29,
-   "alt_ust": {
-    "pick": "Üst",
-    "p_over": 0.5804,
-    "odd": 1.47
-   },
-   "kg_var": 0.5325,
-   "xg": {
-    "home": 2.0773145738908396,
-    "away": 0.9385418767954037
-   },
-   "form": null,
-   "model": "app",
-   "source": "oto",
-   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
-   "data_status": "hazır",
-   "first_published": false,
-   "publication_basis": "latest_model",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": null,
-   "factors": [
-    "📈 Sıra: 10. vs 21. (24 takım, 29–17 puan)",
-    "🏟 İç saha 1.6 p/m (5 maç) vs dış saha 0.4 p/m (5 maç)",
-    "🚑 Eksik: kayıtlı sakat/cezalı yok"
-   ],
-   "corners": {
-    "expected": 10.2,
-    "line": 10.5,
-    "pick": "Alt",
-    "prob": 0.5593,
-    "odd": 1.47,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 9,
-    "hit": true
-   },
-   "cards": {
-    "expected": 4.9,
-    "line": 4.5,
-    "pick": "Üst",
-    "prob": 0.5251,
-    "odd": 1.5,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 3,
-    "hit": false
-   },
-   "status": "bitti",
-   "live": null,
-   "result": {
-    "score": "3-2",
     "outcome": "1",
     "hit_1x2": true,
     "hit_au": true
