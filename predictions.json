@@ -1,149 +1,13 @@
 {
  "version": 2,
- "generated_at": "2026-12-28T23:23:37+03:00",
+ "generated_at": "2026-12-29T00:23:37+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
  "model": {
   "text": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson (k=5). 1X2 ≥%60, A/Ü ≥%58. Korner/kart deneysel; ana güvene dahil değil."
  },
- "predictions": [
-  {
-   "match_id": 4517095,
-   "iddaa": 3409910,
-   "home": "Porto",
-   "away": "Nacional",
-   "league": "Portekiz · Premier Lig",
-   "date": "28/12/2026",
-   "kickoff": "23:45",
-   "kickoff_iso": "2026-12-28T23:45:00+03:00",
-   "pick": "1",
-   "pick_label": "MS 1 (ev)",
-   "confidence": 0.6261,
-   "probs": {
-    "1": 0.6261,
-    "X": 0.2026,
-    "2": 0.1712
-   },
-   "odds": {
-    "1": 1.0,
-    "X": 9.6,
-    "2": 17.15,
-    "alt": 2.81,
-    "ust": 1.18
-   },
-   "pick_odd": 1.0,
-   "alt_ust": {
-    "pick": "Üst",
-    "p_over": 0.5989,
-    "odd": 1.18
-   },
-   "kg_var": 0.5549,
-   "xg": {
-    "home": 2.0994907818930044,
-    "away": 1.0008129629629627
-   },
-   "form": null,
-   "model": "app",
-   "source": "kanal",
-   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
-   "data_status": "hazır",
-   "first_published": true,
-   "publication_basis": "first_published",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": {
-    "record": {
-     "match_id": 4517095,
-     "iddaa": 3409910,
-     "home": "Porto",
-     "away": "Nacional",
-     "league": "Portekiz · Premier Lig",
-     "match_date": "28/12/2026",
-     "kickoff": "23:45",
-     "kickoff_ts": 1798490700.0,
-     "pick": "1",
-     "confidence": 0.6261206874488218,
-     "p1": 0.6261206874488218,
-     "px": 0.20263753300620496,
-     "p2": 0.1712417795449733,
-     "odd_1": 1.0,
-     "odd_x": 8.47,
-     "odd_2": 17.15,
-     "pick_odd": 1.0,
-     "au_pick": "Üst",
-     "au_prob": 0.5989025981841294,
-     "odd_alt": 2.58,
-     "odd_ust": 1.23,
-     "au_odd": 1.18,
-     "kg_prob": 0.5549362294996941,
-     "model": "app",
-     "source": "oto",
-     "live": 0,
-     "p_over": 0.5989025981841294,
-     "factors": "📊 H2H son 5 (ev açısından): 4G 0B 1M | ⚽ H2H gol ort. 2.4 | 📈 Sıra: 1. vs 11. (18 takım, 43–17 puan) | 🏟 İç saha 2.5 p/m (4 maç) vs dış saha 1.2 p/m (5 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
-     "form_home": "BGGGG",
-     "form_away": "GGMGB",
-     "ppg_home": 2.6,
-     "ppg_away": 1.3,
-     "gf_home": 2.3,
-     "ga_home": 1.1,
-     "gf_away": 0.8,
-     "ga_away": 1.5,
-     "n_home": 10,
-     "n_away": 10,
-     "xg_home": 2.0994907818930044,
-     "xg_away": 1.0008129629629627,
-     "kor_exp": 10.5,
-     "kor_line": 10.5,
-     "kor_pick": "Alt",
-     "kor_prob": 0.5307,
-     "kor_odd": 1.65,
-     "kor_src": "model+oran",
-     "kart_exp": 5.6,
-     "kart_line": 5.5,
-     "kart_pick": "Alt",
-     "kart_prob": 0.5236,
-     "kart_odd": null,
-     "kart_src": "model"
-    },
-    "updated_at": 1798489396.6126664
-   },
-   "factors": [
-    "📊 H2H son 5 (ev açısından): 4G 0B 1M",
-    "⚽ H2H gol ort. 2.4",
-    "📈 Sıra: 1. vs 11. (18 takım, 43–17 puan)",
-    "🏟 İç saha 2.5 p/m (4 maç) vs dış saha 1.2 p/m (5 maç)",
-    "🚑 Eksik: kayıtlı sakat/cezalı yok"
-   ],
-   "corners": {
-    "expected": 10.4,
-    "line": 10.5,
-    "pick": "Alt",
-    "prob": 0.5372,
-    "odd": 1.61,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": null,
-    "hit": null
-   },
-   "cards": {
-    "expected": 5.8,
-    "line": 5.5,
-    "pick": "Üst",
-    "prob": 0.5051,
-    "odd": null,
-    "source": "model",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": null,
-    "hit": null
-   },
-   "status": "bekliyor",
-   "live": null,
-   "result": null
-  }
- ],
+ "predictions": [],
  "stats": {
   "settled": 6259,
   "pending": 1,
@@ -3273,50 +3137,13 @@
   }
  ],
  "simulation": {
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "runs": 10000,
   "model": "Bağımsız Poisson; seçimdeki aynı gol beklentileri",
   "assumption": "Maçlar bağımsız varsayılır. Kupon yalnız MS 1X2 seçimlerini içerir; garanti değildir.",
-  "matches": [
-   {
-    "match_id": 4517095,
-    "home": "Porto",
-    "away": "Nacional",
-    "pick": "1",
-    "top_scores": [
-     {
-      "score": "2-0",
-      "prob": 0.1011
-     },
-     {
-      "score": "2-1",
-      "prob": 0.0978
-     },
-     {
-      "score": "1-0",
-      "prob": 0.0971
-     }
-    ],
-    "probs": {
-     "1": 0.6259,
-     "X": 0.2047,
-     "2": 0.1694
-    },
-    "p_over25": 0.5968,
-    "p_under25": 0.4032,
-    "kg_var": 0.5544
-   }
-  ],
+  "matches": [],
   "missing": [],
-  "coupon": {
-   "legs": 1,
-   "market": "1X2",
-   "all_hit": 0.6259,
-   "hit_distribution": {
-    "0": 0.3741,
-    "1": 0.6259
-   }
-  }
+  "coupon": null
  },
  "historical_note": "Eski kanal A/Ü olasılıkları saklanmadığından güvenilir eşik backtesti yapılamaz; geçmiş ilk sürümler geri kurulamaz."
 }
