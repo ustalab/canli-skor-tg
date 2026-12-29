@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-30T00:24:44+03:00",
+ "generated_at": "2026-12-30T00:55:41+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -9,24 +9,24 @@
  },
  "predictions": [],
  "stats": {
-  "settled": 6260,
-  "pending": 2,
+  "settled": 6261,
+  "pending": 1,
   "void": 611,
   "overall": {
-   "n": 12407,
+   "n": 12408,
    "hits": 6893,
-   "rate": 0.5556,
-   "roi": -0.1628,
-   "profit": -1885.65,
-   "roi_n": 11584
+   "rate": 0.5555,
+   "roi": -0.1629,
+   "profit": -1886.65,
+   "roi_n": 11585
   },
   "ms1x2": {
-   "n": 6260,
+   "n": 6261,
    "hits": 3267,
-   "rate": 0.5219,
-   "roi": -0.154,
-   "profit": -964.22,
-   "roi_n": 6260
+   "rate": 0.5218,
+   "roi": -0.1542,
+   "profit": -965.22,
+   "roi_n": 6261
   },
   "alt_ust": {
    "n": 6147,
@@ -37,20 +37,20 @@
    "roi_n": 5324
   },
   "korner": {
-   "n": 2783,
-   "hits": 1512,
-   "rate": 0.5433,
-   "roi": -0.1267,
-   "profit": -130.53,
-   "roi_n": 1030
+   "n": 2784,
+   "hits": 1513,
+   "rate": 0.5435,
+   "roi": -0.1261,
+   "profit": -130.04,
+   "roi_n": 1031
   },
   "kart": {
-   "n": 1807,
-   "hits": 988,
-   "rate": 0.5468,
-   "roi": -0.1856,
-   "profit": -115.61,
-   "roi_n": 623
+   "n": 1808,
+   "hits": 989,
+   "rate": 0.547,
+   "roi": -0.1846,
+   "profit": -115.2,
+   "roi_n": 624
   },
   "bands": [
    {
@@ -73,12 +73,12 @@
    },
    {
     "label": "%55–65",
-    "n": 636,
+    "n": 637,
     "hits": 460,
-    "rate": 0.7233,
-    "roi": -0.1394,
-    "profit": -88.63,
-    "roi_n": 636
+    "rate": 0.7221,
+    "roi": -0.1407,
+    "profit": -89.63,
+    "roi_n": 637
    },
    {
     "label": "≥ %65",
@@ -108,22 +108,22 @@
     "roi_n": 512
    },
    "app": {
-    "n": 420,
+    "n": 421,
     "hits": 271,
-    "rate": 0.6452,
-    "roi": -0.0977,
-    "profit": -41.04,
-    "roi_n": 420
+    "rate": 0.6437,
+    "roi": -0.0999,
+    "profit": -42.04,
+    "roi_n": 421
    }
   },
   "last7": {
    "ms1x2": {
-    "n": 1,
+    "n": 2,
     "hits": 1,
-    "rate": 1.0,
-    "roi": 0.0,
-    "profit": 0.0,
-    "roi_n": 1
+    "rate": 0.5,
+    "roi": -0.5,
+    "profit": -1.0,
+    "roi_n": 2
    },
    "alt_ust": {
     "n": 1,
@@ -136,12 +136,12 @@
   },
   "channel": {
    "ms1x2": {
-    "n": 409,
+    "n": 410,
     "hits": 263,
-    "rate": 0.643,
-    "roi": -0.0956,
-    "profit": -39.1,
-    "roi_n": 409
+    "rate": 0.6415,
+    "roi": -0.0978,
+    "profit": -40.1,
+    "roi_n": 410
    },
    "alt_ust": {
     "n": 405,
@@ -152,25 +152,159 @@
     "roi_n": 386
    },
    "korner": {
-    "n": 275,
-    "hits": 150,
-    "rate": 0.5455,
-    "roi": -0.1513,
-    "profit": -34.19,
-    "roi_n": 226
+    "n": 276,
+    "hits": 151,
+    "rate": 0.5471,
+    "roi": -0.1485,
+    "profit": -33.7,
+    "roi_n": 227
    },
    "kart": {
-    "n": 255,
-    "hits": 138,
-    "rate": 0.5412,
-    "roi": -0.1449,
-    "profit": -22.75,
-    "roi_n": 157
+    "n": 256,
+    "hits": 139,
+    "rate": 0.543,
+    "roi": -0.1414,
+    "profit": -22.34,
+    "roi_n": 158
    },
-   "days": 61
+   "days": 62
   }
  },
  "history": [
+  {
+   "match_id": 4488967,
+   "iddaa": 3414408,
+   "home": "West Bromwich",
+   "away": "Preston North End",
+   "league": "İngiltere · Championship",
+   "date": "29/12/2026",
+   "kickoff": "22:45",
+   "kickoff_iso": "2026-12-29T22:45:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6001,
+   "probs": {
+    "1": 0.6001,
+    "X": 0.2138,
+    "2": 0.1861
+   },
+   "odds": {
+    "1": 1.26,
+    "X": 4.14,
+    "2": 5.97,
+    "alt": 1.85,
+    "ust": 1.51
+   },
+   "pick_odd": 1.26,
+   "alt_ust": null,
+   "kg_var": 0.5461,
+   "xg": {
+    "home": 1.978479375696767,
+    "away": 1.0043634336677816
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4488967,
+     "iddaa": 3414408,
+     "home": "West Bromwich",
+     "away": "Preston North End",
+     "league": "İngiltere · Championship",
+     "match_date": "29/12/2026",
+     "kickoff": "22:45",
+     "kickoff_ts": 1798573500.0,
+     "pick": "1",
+     "confidence": 0.6000830788604683,
+     "p1": 0.6000830788604683,
+     "px": 0.21381650047583795,
+     "p2": 0.18610042066369378,
+     "odd_1": 1.29,
+     "odd_x": 3.92,
+     "odd_2": 5.75,
+     "pick_odd": 1.29,
+     "au_pick": null,
+     "au_prob": null,
+     "odd_alt": 1.66,
+     "odd_ust": 1.67,
+     "au_odd": null,
+     "kg_prob": 0.5460915754372735,
+     "model": "app",
+     "source": "oto",
+     "live": 0,
+     "p_over": 0.5729550202595369,
+     "factors": "📈 Sıra: 3. vs 24. (24 takım, 43–16 puan) | 🏟 İç saha 2.2 p/m (5 maç) vs dış saha 1.5 p/m (4 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
+     "form_home": "GBMGB",
+     "form_away": "BMMBB",
+     "ppg_home": 1.9,
+     "ppg_away": 1.1,
+     "gf_home": 1.5,
+     "ga_home": 0.6,
+     "gf_away": 1.3,
+     "ga_away": 1.2,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 1.978479375696767,
+     "xg_away": 1.0043634336677816,
+     "kor_exp": 11.0,
+     "kor_line": 10.5,
+     "kor_pick": "Üst",
+     "kor_prob": 0.5266,
+     "kor_odd": 1.56,
+     "kor_src": "model+oran",
+     "kart_exp": 4.4,
+     "kart_line": 3.5,
+     "kart_pick": "Üst",
+     "kart_prob": 0.6083,
+     "kart_odd": 1.41,
+     "kart_src": "model+oran"
+    },
+    "updated_at": 1798572894.4539168
+   },
+   "factors": [
+    "📈 Sıra: 3. vs 24. (24 takım, 43–16 puan)",
+    "🏟 İç saha 2.2 p/m (5 maç) vs dış saha 1.5 p/m (4 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": {
+    "expected": 11.1,
+    "line": 10.5,
+    "pick": "Üst",
+    "prob": 0.5404,
+    "odd": 1.49,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": 15,
+    "hit": true
+   },
+   "cards": {
+    "expected": 4.4,
+    "line": 3.5,
+    "pick": "Üst",
+    "prob": 0.609,
+    "odd": 1.41,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": 4,
+    "hit": true
+   },
+   "status": "bitti",
+   "live": null,
+   "result": {
+    "score": "0-6",
+    "outcome": "2",
+    "hit_1x2": false,
+    "hit_au": null
+   }
+  },
   {
    "match_id": 4517095,
    "iddaa": 3409910,
@@ -3049,146 +3183,6 @@
     "outcome": "1",
     "hit_1x2": true,
     "hit_au": null
-   }
-  },
-  {
-   "match_id": 4492415,
-   "iddaa": 3374381,
-   "home": "Malaga",
-   "away": "Barcelona",
-   "league": "İspanya · LaLiga",
-   "date": "12/12/2026",
-   "kickoff": "20:30",
-   "kickoff_iso": "2026-12-12T20:30:00+03:00",
-   "pick": "2",
-   "pick_label": "MS 2 (dep)",
-   "confidence": 0.68,
-   "probs": {
-    "1": 0.1571,
-    "X": 0.1629,
-    "2": 0.68
-   },
-   "odds": {
-    "1": 10.9,
-    "X": 7.41,
-    "2": 1.0,
-    "alt": 3.86,
-    "ust": 1.06
-   },
-   "pick_odd": 1.0,
-   "alt_ust": {
-    "pick": "Üst",
-    "p_over": 0.7686,
-    "odd": 1.06
-   },
-   "kg_var": 0.6797,
-   "xg": {
-    "home": 1.2949381036673933,
-    "away": 2.7514474571078438
-   },
-   "form": null,
-   "model": "app",
-   "source": "kanal",
-   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
-   "data_status": "hazır",
-   "first_published": true,
-   "publication_basis": "first_published",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": {
-    "record": {
-     "match_id": 4492415,
-     "iddaa": 3374381,
-     "home": "Malaga",
-     "away": "Barcelona",
-     "league": "İspanya · LaLiga",
-     "match_date": "12/12/2026",
-     "kickoff": "20:30",
-     "kickoff_ts": 1797096600.0,
-     "pick": "2",
-     "confidence": 0.6800258257413753,
-     "p1": 0.15706352569652382,
-     "px": 0.1629106485621009,
-     "p2": 0.6800258257413753,
-     "odd_1": 14.0,
-     "odd_x": 8.57,
-     "odd_2": 1.0,
-     "pick_odd": 1.0,
-     "au_pick": "Üst",
-     "au_prob": 0.7686148354240061,
-     "odd_alt": 4.07,
-     "odd_ust": 1.0,
-     "au_odd": 1.06,
-     "kg_prob": 0.6797352472599316,
-     "model": "app",
-     "source": "oto",
-     "live": 0,
-     "p_over": 0.7686148354240061,
-     "factors": "📊 H2H son 5 (ev açısından): 2G 0B 3M | ⚽ H2H gol ort. 1.8 | 📈 Sıra: 20. vs 1. (20 takım, 5–45 puan) | 🏟 İç saha 0.2 p/m (4 maç) vs dış saha 3.0 p/m (3 maç) | 🚑 Eksik: ev 4 (4 sakat) · dep 6 (6 sakat)",
-     "form_home": "MMMGM",
-     "form_away": "GGGGG",
-     "ppg_home": 0.8,
-     "ppg_away": 2.7,
-     "gf_home": 1.5,
-     "ga_home": 2.2,
-     "gf_away": 3.2,
-     "ga_away": 1.1,
-     "n_home": 10,
-     "n_away": 10,
-     "xg_home": 1.2949381036673933,
-     "xg_away": 2.7514474571078438,
-     "kor_exp": 9.8,
-     "kor_line": 9.5,
-     "kor_pick": "Üst",
-     "kor_prob": 0.5086,
-     "kor_odd": 1.47,
-     "kor_src": "model+oran",
-     "kart_exp": 3.9,
-     "kart_line": 3.5,
-     "kart_pick": "Üst",
-     "kart_prob": 0.5173,
-     "kart_odd": 1.83,
-     "kart_src": "model+oran"
-    },
-    "updated_at": 1797096199.9289515
-   },
-   "factors": [
-    "📊 H2H son 5 (ev açısından): 2G 0B 3M",
-    "⚽ H2H gol ort. 1.8",
-    "📈 Sıra: 20. vs 1. (20 takım, 5–45 puan)",
-    "🏟 İç saha 0.2 p/m (4 maç) vs dış saha 3.0 p/m (3 maç)",
-    "🚑 Eksik: ev 4 (4 sakat) · dep 6 (6 sakat)"
-   ],
-   "corners": {
-    "expected": 9.8,
-    "line": 9.5,
-    "pick": "Üst",
-    "prob": 0.5051,
-    "odd": 1.48,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 7,
-    "hit": false
-   },
-   "cards": {
-    "expected": 4.0,
-    "line": 3.5,
-    "pick": "Üst",
-    "prob": 0.5345,
-    "odd": 1.72,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 4,
-    "hit": true
-   },
-   "status": "bitti",
-   "live": null,
-   "result": {
-    "score": "0-6",
-    "outcome": "2",
-    "hit_1x2": true,
-    "hit_au": true
    }
   }
  ],
