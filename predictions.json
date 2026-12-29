@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-30T00:55:41+03:00",
+ "generated_at": "2026-12-30T01:23:37+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
@@ -9,48 +9,48 @@
  },
  "predictions": [],
  "stats": {
-  "settled": 6261,
-  "pending": 1,
+  "settled": 6262,
+  "pending": 0,
   "void": 611,
   "overall": {
-   "n": 12408,
-   "hits": 6893,
+   "n": 12410,
+   "hits": 6894,
    "rate": 0.5555,
    "roi": -0.1629,
-   "profit": -1886.65,
-   "roi_n": 11585
+   "profit": -1887.47,
+   "roi_n": 11587
   },
   "ms1x2": {
-   "n": 6261,
+   "n": 6262,
    "hits": 3267,
-   "rate": 0.5218,
-   "roi": -0.1542,
-   "profit": -965.22,
-   "roi_n": 6261
+   "rate": 0.5217,
+   "roi": -0.1543,
+   "profit": -966.22,
+   "roi_n": 6262
   },
   "alt_ust": {
-   "n": 6147,
-   "hits": 3626,
+   "n": 6148,
+   "hits": 3627,
    "rate": 0.5899,
-   "roi": -0.1731,
-   "profit": -921.43,
-   "roi_n": 5324
+   "roi": -0.173,
+   "profit": -921.25,
+   "roi_n": 5325
   },
   "korner": {
-   "n": 2784,
+   "n": 2785,
    "hits": 1513,
-   "rate": 0.5435,
-   "roi": -0.1261,
-   "profit": -130.04,
-   "roi_n": 1031
+   "rate": 0.5433,
+   "roi": -0.127,
+   "profit": -131.04,
+   "roi_n": 1032
   },
   "kart": {
-   "n": 1808,
-   "hits": 989,
-   "rate": 0.547,
-   "roi": -0.1846,
-   "profit": -115.2,
-   "roi_n": 624
+   "n": 1809,
+   "hits": 990,
+   "rate": 0.5473,
+   "roi": -0.1836,
+   "profit": -114.78,
+   "roi_n": 625
   },
   "bands": [
    {
@@ -73,12 +73,12 @@
    },
    {
     "label": "%55–65",
-    "n": 637,
+    "n": 638,
     "hits": 460,
-    "rate": 0.7221,
-    "roi": -0.1407,
-    "profit": -89.63,
-    "roi_n": 637
+    "rate": 0.721,
+    "roi": -0.1421,
+    "profit": -90.63,
+    "roi_n": 638
    },
    {
     "label": "≥ %65",
@@ -108,69 +108,209 @@
     "roi_n": 512
    },
    "app": {
-    "n": 421,
+    "n": 422,
     "hits": 271,
-    "rate": 0.6437,
-    "roi": -0.0999,
-    "profit": -42.04,
-    "roi_n": 421
+    "rate": 0.6422,
+    "roi": -0.102,
+    "profit": -43.04,
+    "roi_n": 422
    }
   },
   "last7": {
    "ms1x2": {
-    "n": 2,
+    "n": 3,
     "hits": 1,
-    "rate": 0.5,
-    "roi": -0.5,
-    "profit": -1.0,
-    "roi_n": 2
+    "rate": 0.3333,
+    "roi": -0.6667,
+    "profit": -2.0,
+    "roi_n": 3
    },
    "alt_ust": {
-    "n": 1,
-    "hits": 1,
+    "n": 2,
+    "hits": 2,
     "rate": 1.0,
     "roi": 0.18,
-    "profit": 0.18,
-    "roi_n": 1
+    "profit": 0.36,
+    "roi_n": 2
    }
   },
   "channel": {
    "ms1x2": {
-    "n": 410,
+    "n": 411,
     "hits": 263,
-    "rate": 0.6415,
-    "roi": -0.0978,
-    "profit": -40.1,
-    "roi_n": 410
+    "rate": 0.6399,
+    "roi": -0.1,
+    "profit": -41.1,
+    "roi_n": 411
    },
    "alt_ust": {
-    "n": 405,
-    "hits": 271,
-    "rate": 0.6691,
-    "roi": -0.0979,
-    "profit": -37.79,
-    "roi_n": 386
+    "n": 406,
+    "hits": 272,
+    "rate": 0.67,
+    "roi": -0.0972,
+    "profit": -37.61,
+    "roi_n": 387
    },
    "korner": {
-    "n": 276,
+    "n": 277,
     "hits": 151,
-    "rate": 0.5471,
-    "roi": -0.1485,
-    "profit": -33.7,
-    "roi_n": 227
+    "rate": 0.5451,
+    "roi": -0.1522,
+    "profit": -34.7,
+    "roi_n": 228
    },
    "kart": {
-    "n": 256,
-    "hits": 139,
-    "rate": 0.543,
-    "roi": -0.1414,
-    "profit": -22.34,
-    "roi_n": 158
+    "n": 257,
+    "hits": 140,
+    "rate": 0.5447,
+    "roi": -0.1379,
+    "profit": -21.92,
+    "roi_n": 159
    },
    "days": 62
   }
  },
  "history": [
+  {
+   "match_id": 4488957,
+   "iddaa": 3414405,
+   "home": "Birmingham",
+   "away": "Cardiff City",
+   "league": "İngiltere · Championship",
+   "date": "29/12/2026",
+   "kickoff": "23:00",
+   "kickoff_iso": "2026-12-29T23:00:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6094,
+   "probs": {
+    "1": 0.6094,
+    "X": 0.2028,
+    "2": 0.1879
+   },
+   "odds": {
+    "1": 1.65,
+    "X": 3.67,
+    "2": 3.09,
+    "alt": 2.8,
+    "ust": 1.18
+   },
+   "pick_odd": 1.65,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.6273,
+    "odd": 1.18
+   },
+   "kg_var": 0.5886,
+   "xg": {
+    "home": 2.1328570791527315,
+    "away": 1.1019085841694538
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4488957,
+     "iddaa": 3414405,
+     "home": "Birmingham",
+     "away": "Cardiff City",
+     "league": "İngiltere · Championship",
+     "match_date": "29/12/2026",
+     "kickoff": "23:00",
+     "kickoff_ts": 1798574400.0,
+     "pick": "1",
+     "confidence": 0.6093673744313367,
+     "p1": 0.6093673744313367,
+     "px": 0.2027514607758604,
+     "p2": 0.18788116479280295,
+     "odd_1": 1.86,
+     "odd_x": 3.5,
+     "odd_2": 2.65,
+     "pick_odd": 1.86,
+     "au_pick": "Üst",
+     "au_prob": 0.6273045663387293,
+     "odd_alt": 2.62,
+     "odd_ust": 1.22,
+     "au_odd": 1.18,
+     "kg_prob": 0.5886348015906131,
+     "model": "app",
+     "source": "oto",
+     "live": 0,
+     "p_over": 0.6273045663387293,
+     "factors": "📊 H2H son 5 (ev açısından): 1G 0B 4M | ⚽ H2H gol ort. 1.2 | 📈 Sıra: 5. vs 16. (24 takım, 39–28 puan) | 🏟 İç saha 1.4 p/m (5 maç) vs dış saha 1.0 p/m (4 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
+     "form_home": "MBGMG",
+     "form_away": "GBGGM",
+     "ppg_home": 1.6,
+     "ppg_away": 1.4,
+     "gf_home": 1.6,
+     "ga_home": 1.3,
+     "gf_away": 2.1,
+     "ga_away": 2.2,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 2.1328570791527315,
+     "xg_away": 1.1019085841694538,
+     "kor_exp": 11.0,
+     "kor_line": 10.5,
+     "kor_pick": "Üst",
+     "kor_prob": 0.5266,
+     "kor_odd": 1.54,
+     "kor_src": "model+oran",
+     "kart_exp": 4.1,
+     "kart_line": 4.5,
+     "kart_pick": "Alt",
+     "kart_prob": 0.6067,
+     "kart_odd": 1.37,
+     "kart_src": "model+oran"
+    },
+    "updated_at": 1798574119.0873823
+   },
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 1G 0B 4M",
+    "⚽ H2H gol ort. 1.2",
+    "📈 Sıra: 5. vs 16. (24 takım, 39–28 puan)",
+    "🏟 İç saha 1.4 p/m (5 maç) vs dış saha 1.0 p/m (4 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": {
+    "expected": 10.9,
+    "line": 10.5,
+    "pick": "Üst",
+    "prob": 0.5118,
+    "odd": 1.62,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": 8,
+    "hit": false
+   },
+   "cards": {
+    "expected": 4.2,
+    "line": 4.5,
+    "pick": "Alt",
+    "prob": 0.5954,
+    "odd": 1.42,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": 4,
+    "hit": true
+   },
+   "status": "bitti",
+   "live": null,
+   "result": {
+    "score": "3-4",
+    "outcome": "2",
+    "hit_1x2": false,
+    "hit_au": true
+   }
+  },
   {
    "match_id": 4488967,
    "iddaa": 3414408,
@@ -3047,142 +3187,6 @@
     "outcome": "1",
     "hit_1x2": true,
     "hit_au": true
-   }
-  },
-  {
-   "match_id": 4542786,
-   "iddaa": 3375898,
-   "home": "Kocaelispor",
-   "away": "Gençlerbirliği",
-   "league": "Türkiye · Süper Lig",
-   "date": "13/12/2026",
-   "kickoff": "13:30",
-   "kickoff_iso": "2026-12-13T13:30:00+03:00",
-   "pick": "1",
-   "pick_label": "MS 1 (ev)",
-   "confidence": 0.6243,
-   "probs": {
-    "1": 0.6243,
-    "X": 0.2084,
-    "2": 0.1673
-   },
-   "odds": {
-    "1": 1.63,
-    "X": 3.1,
-    "2": 3.79,
-    "alt": 1.53,
-    "ust": 1.82
-   },
-   "pick_odd": 1.63,
-   "alt_ust": null,
-   "kg_var": 0.5267,
-   "xg": {
-    "home": 2.0151340659340664,
-    "away": 0.9357934565434566
-   },
-   "form": null,
-   "model": "app",
-   "source": "kanal",
-   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
-   "data_status": "hazır",
-   "first_published": true,
-   "publication_basis": "first_published",
-   "confidence_type": "model_probability_not_calibrated_guarantee",
-   "latest_revision": {
-    "record": {
-     "match_id": 4542786,
-     "iddaa": 3375898,
-     "home": "Kocaelispor",
-     "away": "Gençlerbirliği",
-     "league": "Türkiye · Süper Lig",
-     "match_date": "13/12/2026",
-     "kickoff": "13:30",
-     "kickoff_ts": 1797157800.0,
-     "pick": "1",
-     "confidence": 0.6242876991950398,
-     "p1": 0.6242876991950398,
-     "px": 0.2083664916287192,
-     "p2": 0.16734580917624095,
-     "odd_1": 1.66,
-     "odd_x": 3.06,
-     "odd_2": 3.64,
-     "pick_odd": 1.66,
-     "au_pick": null,
-     "au_prob": null,
-     "odd_alt": 1.6,
-     "odd_ust": 1.73,
-     "au_odd": null,
-     "kg_prob": 0.5267141621062403,
-     "model": "app",
-     "source": "oto",
-     "live": 0,
-     "p_over": 0.5657262213307542,
-     "factors": "📊 H2H son 5 (ev açısından): 3G 0B 2M | ⚽ H2H gol ort. 1.8 | 📈 Sıra: 8. vs 12. (18 takım, 24–15 puan) | 🏟 İç saha 1.6 p/m (5 maç) vs dış saha 0.8 p/m (4 maç) | 🚑 Eksik: ev 4 (3 sakat, 1 cezalı) · dep 4 (3 sakat, 1 diğer)",
-     "form_home": "GBGGB",
-     "form_away": "MGMGB",
-     "ppg_home": 1.8,
-     "ppg_away": 1.4,
-     "gf_home": 1.9,
-     "ga_home": 0.9,
-     "gf_away": 1.7,
-     "ga_away": 1.2,
-     "n_home": 10,
-     "n_away": 10,
-     "xg_home": 2.0151340659340664,
-     "xg_away": 0.9357934565434566,
-     "kor_exp": 8.9,
-     "kor_line": 8.5,
-     "kor_pick": "Üst",
-     "kor_prob": 0.5213,
-     "kor_odd": 1.47,
-     "kor_src": "model+oran",
-     "kart_exp": 4.8,
-     "kart_line": 4.5,
-     "kart_pick": "Alt",
-     "kart_prob": 0.5047,
-     "kart_odd": null,
-     "kart_src": "model"
-    },
-    "updated_at": 1797158222.767593
-   },
-   "factors": [
-    "📊 H2H son 5 (ev açısından): 3G 0B 2M",
-    "⚽ H2H gol ort. 1.8",
-    "📈 Sıra: 8. vs 12. (18 takım, 24–15 puan)",
-    "🏟 İç saha 1.6 p/m (5 maç) vs dış saha 0.8 p/m (4 maç)",
-    "🚑 Eksik: ev 4 (3 sakat, 1 cezalı) · dep 4 (3 sakat, 1 diğer)"
-   ],
-   "corners": {
-    "expected": 8.9,
-    "line": 8.5,
-    "pick": "Üst",
-    "prob": 0.5213,
-    "odd": 1.47,
-    "source": "model+oran",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 8,
-    "hit": false
-   },
-   "cards": {
-    "expected": 4.8,
-    "line": 4.5,
-    "pick": "Alt",
-    "prob": 0.5047,
-    "odd": null,
-    "source": "model",
-    "experimental": true,
-    "label": "deneysel",
-    "actual": 7,
-    "hit": false
-   },
-   "status": "bitti",
-   "live": null,
-   "result": {
-    "score": "2-1",
-    "outcome": "1",
-    "hit_1x2": true,
-    "hit_au": null
    }
   }
  ],
