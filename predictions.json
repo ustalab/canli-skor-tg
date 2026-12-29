@@ -1,16 +1,281 @@
 {
  "version": 2,
- "generated_at": "2026-12-29T11:44:02+03:00",
+ "generated_at": "2026-12-29T12:03:37+03:00",
  "timezone": "Europe/Istanbul",
  "source": "ESPN (iç/dış saha + puan durumu + Poisson); Maçkolik (oran/skor + deneysel korner/kart)",
  "bot": "https://t.me/mackolik_canli_skor_bot",
  "model": {
   "text": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson (k=5). 1X2 ≥%60, A/Ü ≥%58. Korner/kart deneysel; ana güvene dahil değil."
  },
- "predictions": [],
+ "predictions": [
+  {
+   "match_id": 4488967,
+   "iddaa": 3414408,
+   "home": "West Bromwich",
+   "away": "Preston North End",
+   "league": "İngiltere · Championship",
+   "date": "29/12/2026",
+   "kickoff": "22:45",
+   "kickoff_iso": "2026-12-29T22:45:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6001,
+   "probs": {
+    "1": 0.6001,
+    "X": 0.2138,
+    "2": 0.1861
+   },
+   "odds": {
+    "1": 1.26,
+    "X": 4.14,
+    "2": 5.97,
+    "alt": 1.85,
+    "ust": 1.51
+   },
+   "pick_odd": 1.26,
+   "alt_ust": null,
+   "kg_var": 0.5461,
+   "xg": {
+    "home": 1.978479375696767,
+    "away": 1.0043634336677816
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4488967,
+     "iddaa": 3414408,
+     "home": "West Bromwich",
+     "away": "Preston North End",
+     "league": "İngiltere · Championship",
+     "match_date": "29/12/2026",
+     "kickoff": "22:45",
+     "kickoff_ts": 1798573500.0,
+     "pick": "1",
+     "confidence": 0.6000830788604683,
+     "p1": 0.6000830788604683,
+     "px": 0.21381650047583795,
+     "p2": 0.18610042066369378,
+     "odd_1": 1.26,
+     "odd_x": 4.14,
+     "odd_2": 5.97,
+     "pick_odd": 1.26,
+     "au_pick": null,
+     "au_prob": null,
+     "odd_alt": 1.85,
+     "odd_ust": 1.51,
+     "au_odd": null,
+     "kg_prob": 0.5460915754372735,
+     "model": "app",
+     "source": "kanal",
+     "live": 0,
+     "p_over": 0.5729550202595369,
+     "factors": "📈 Sıra: 3. vs 24. (24 takım, 43–16 puan) | 🏟 İç saha 2.2 p/m (5 maç) vs dış saha 1.5 p/m (4 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
+     "form_home": "GBMGB",
+     "form_away": "BMMBB",
+     "ppg_home": 1.9,
+     "ppg_away": 1.1,
+     "gf_home": 1.5,
+     "ga_home": 0.6,
+     "gf_away": 1.3,
+     "ga_away": 1.2,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 1.978479375696767,
+     "xg_away": 1.0043634336677816,
+     "kor_exp": 11.1,
+     "kor_line": 10.5,
+     "kor_pick": "Üst",
+     "kor_prob": 0.5404,
+     "kor_odd": 1.49,
+     "kor_src": "model+oran",
+     "kart_exp": 4.4,
+     "kart_line": 3.5,
+     "kart_pick": "Üst",
+     "kart_prob": 0.609,
+     "kart_odd": 1.41,
+     "kart_src": "model+oran"
+    },
+    "updated_at": 1798534930.6899867
+   },
+   "factors": [
+    "📈 Sıra: 3. vs 24. (24 takım, 43–16 puan)",
+    "🏟 İç saha 2.2 p/m (5 maç) vs dış saha 1.5 p/m (4 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": {
+    "expected": 11.1,
+    "line": 10.5,
+    "pick": "Üst",
+    "prob": 0.5404,
+    "odd": 1.49,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "cards": {
+    "expected": 4.4,
+    "line": 3.5,
+    "pick": "Üst",
+    "prob": 0.609,
+    "odd": 1.41,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "status": "bekliyor",
+   "live": null,
+   "result": null
+  },
+  {
+   "match_id": 4488957,
+   "iddaa": 3414405,
+   "home": "Birmingham",
+   "away": "Cardiff City",
+   "league": "İngiltere · Championship",
+   "date": "29/12/2026",
+   "kickoff": "23:00",
+   "kickoff_iso": "2026-12-29T23:00:00+03:00",
+   "pick": "1",
+   "pick_label": "MS 1 (ev)",
+   "confidence": 0.6094,
+   "probs": {
+    "1": 0.6094,
+    "X": 0.2028,
+    "2": 0.1879
+   },
+   "odds": {
+    "1": 1.65,
+    "X": 3.67,
+    "2": 3.09,
+    "alt": 2.8,
+    "ust": 1.18
+   },
+   "pick_odd": 1.65,
+   "alt_ust": {
+    "pick": "Üst",
+    "p_over": 0.6273,
+    "odd": 1.18
+   },
+   "kg_var": 0.5886,
+   "xg": {
+    "home": 2.1328570791527315,
+    "away": 1.1019085841694538
+   },
+   "form": null,
+   "model": "app",
+   "source": "kanal",
+   "model_label": "ESPN iç/dış saha + puan durumu + büzülmüş Poisson",
+   "data_status": "hazır",
+   "first_published": true,
+   "publication_basis": "first_published",
+   "confidence_type": "model_probability_not_calibrated_guarantee",
+   "latest_revision": {
+    "record": {
+     "match_id": 4488957,
+     "iddaa": 3414405,
+     "home": "Birmingham",
+     "away": "Cardiff City",
+     "league": "İngiltere · Championship",
+     "match_date": "29/12/2026",
+     "kickoff": "23:00",
+     "kickoff_ts": 1798574400.0,
+     "pick": "1",
+     "confidence": 0.6093673744313367,
+     "p1": 0.6093673744313367,
+     "px": 0.2027514607758604,
+     "p2": 0.18788116479280295,
+     "odd_1": 1.65,
+     "odd_x": 3.67,
+     "odd_2": 3.09,
+     "pick_odd": 1.65,
+     "au_pick": "Üst",
+     "au_prob": 0.6273045663387293,
+     "odd_alt": 2.8,
+     "odd_ust": 1.18,
+     "au_odd": 1.18,
+     "kg_prob": 0.5886348015906131,
+     "model": "app",
+     "source": "kanal",
+     "live": 0,
+     "p_over": 0.6273045663387293,
+     "factors": "📊 H2H son 5 (ev açısından): 1G 0B 4M | ⚽ H2H gol ort. 1.2 | 📈 Sıra: 5. vs 16. (24 takım, 39–28 puan) | 🏟 İç saha 1.4 p/m (5 maç) vs dış saha 1.0 p/m (4 maç) | 🚑 Eksik: kayıtlı sakat/cezalı yok",
+     "form_home": "MBGMG",
+     "form_away": "GBGGM",
+     "ppg_home": 1.6,
+     "ppg_away": 1.4,
+     "gf_home": 1.6,
+     "ga_home": 1.3,
+     "gf_away": 2.1,
+     "ga_away": 2.2,
+     "n_home": 10,
+     "n_away": 10,
+     "xg_home": 2.1328570791527315,
+     "xg_away": 1.1019085841694538,
+     "kor_exp": 10.9,
+     "kor_line": 10.5,
+     "kor_pick": "Üst",
+     "kor_prob": 0.5118,
+     "kor_odd": 1.62,
+     "kor_src": "model+oran",
+     "kart_exp": 4.2,
+     "kart_line": 4.5,
+     "kart_pick": "Alt",
+     "kart_prob": 0.5954,
+     "kart_odd": 1.42,
+     "kart_src": "model+oran"
+    },
+    "updated_at": 1798534930.69404
+   },
+   "factors": [
+    "📊 H2H son 5 (ev açısından): 1G 0B 4M",
+    "⚽ H2H gol ort. 1.2",
+    "📈 Sıra: 5. vs 16. (24 takım, 39–28 puan)",
+    "🏟 İç saha 1.4 p/m (5 maç) vs dış saha 1.0 p/m (4 maç)",
+    "🚑 Eksik: kayıtlı sakat/cezalı yok"
+   ],
+   "corners": {
+    "expected": 10.9,
+    "line": 10.5,
+    "pick": "Üst",
+    "prob": 0.5118,
+    "odd": 1.62,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "cards": {
+    "expected": 4.2,
+    "line": 4.5,
+    "pick": "Alt",
+    "prob": 0.5954,
+    "odd": 1.42,
+    "source": "model+oran",
+    "experimental": true,
+    "label": "deneysel",
+    "actual": null,
+    "hit": null
+   },
+   "status": "bekliyor",
+   "live": null,
+   "result": null
+  }
+ ],
  "stats": {
   "settled": 6260,
-  "pending": 0,
+  "pending": 2,
   "void": 611,
   "overall": {
    "n": 12407,
@@ -3197,9 +3462,75 @@
   "runs": 10000,
   "model": "Bağımsız Poisson; seçimdeki aynı gol beklentileri",
   "assumption": "Maçlar bağımsız varsayılır. Kupon yalnız MS 1X2 seçimlerini içerir; garanti değildir.",
-  "matches": [],
+  "matches": [
+   {
+    "match_id": 4488967,
+    "home": "West Bromwich",
+    "away": "Preston North End",
+    "pick": "1",
+    "top_scores": [
+     {
+      "score": "1-0",
+      "prob": 0.1042
+     },
+     {
+      "score": "2-1",
+      "prob": 0.1024
+     },
+     {
+      "score": "2-0",
+      "prob": 0.1003
+     }
+    ],
+    "probs": {
+     "1": 0.6067,
+     "X": 0.2092,
+     "2": 0.1841
+    },
+    "p_over25": 0.5651,
+    "p_under25": 0.43489999999999995,
+    "kg_var": 0.5394
+   },
+   {
+    "match_id": 4488957,
+    "home": "Birmingham",
+    "away": "Cardiff City",
+    "pick": "1",
+    "top_scores": [
+     {
+      "score": "2-1",
+      "prob": 0.1047
+     },
+     {
+      "score": "1-0",
+      "prob": 0.0869
+     },
+     {
+      "score": "2-0",
+      "prob": 0.0867
+     }
+    ],
+    "probs": {
+     "1": 0.6139,
+     "X": 0.1991,
+     "2": 0.187
+    },
+    "p_over25": 0.6372,
+    "p_under25": 0.3628,
+    "kg_var": 0.5868
+   }
+  ],
   "missing": [],
-  "coupon": null
+  "coupon": {
+   "legs": 2,
+   "market": "1X2",
+   "all_hit": 0.3748,
+   "hit_distribution": {
+    "0": 0.1542,
+    "1": 0.471,
+    "2": 0.3748
+   }
+  }
  },
  "historical_note": "Eski kanal A/Ü olasılıkları saklanmadığından güvenilir eşik backtesti yapılamaz; geçmiş ilk sürümler geri kurulamaz."
 }
